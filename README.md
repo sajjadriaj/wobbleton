@@ -7,7 +7,7 @@
   No subscription. No ads. No accounts. No internet.
 </p>
 
-<h3 align="center"><a href="https://sajjadriaj.github.io/wobbleton/">▶ Play it now</a></h3>
+<h3 align="center"><a href="https://sajjadriaj.github.io/wobbleton/">▶ Play it now</a> &nbsp;·&nbsp; <a href="https://github.com/sajjadriaj/wobbleton/releases/latest/download/Wobbleton.apk">⬇ Get the Android app</a></h3>
 
 <table>
   <tr>
@@ -31,22 +31,24 @@
 
 The Android app asks for **zero permissions**, so it cannot go online. Nothing is tracked.
 
-## Play
+## Install
 
-In a browser:
+**Android or Fire tablet:** download [Wobbleton.apk](https://github.com/sajjadriaj/wobbleton/releases/latest/download/Wobbleton.apk) on the tablet, open it, and allow installing from that app when asked. Needs Android 5.1 or newer.
 
-```bash
-python3 -m http.server -d web 8000   # open localhost:8000
-```
+**From source:** `python3 -m http.server -d web 8000`, then open `localhost:8000`.
 
-On an Android or Fire tablet (needs JDK 21 and Android SDK 35):
+<details>
+<summary>Build the Android app yourself</summary>
+
+Needs JDK 21 and Android SDK 35.
 
 ```bash
 VERSION=10 bash android/build.sh
 adb install -r Wobbleton.apk
 ```
 
-The first build creates your signing key, `android/wobbleton.keystore`. Back it up: updates need the same key.
+The first build creates your own signing key, `android/wobbleton.keystore`. Back it up: updates need the same key.
+</details>
 
 ## Under the hood
 
