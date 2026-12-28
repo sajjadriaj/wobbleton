@@ -121,7 +121,7 @@ function starShape(x, y, r, col) { c.beginPath(); for (let i = 0; i < 10; i++) {
 /** End of a game: a star, a dance, then play again or go home. */
 function win(line, again) {
   const s = scene, hats = hatsWon(); save.stars++; keep(); const fresh = hatsWon() > hats; if (fresh) { save.hat = hatsWon() - 1; keep(); }
-  if (playing) { save.done = save.done || {}; save.done[playing.id + tier(playing.id)] = 1; keep(); } const more = playing && tier(playing.id) < 2 ? playing : null, gap = more ? 190 : 110;
+  if (playing) { save.done = save.done || {}; save.done[playing.id + tier(playing.id)] = 1; keep(); } const more = playing && !isSmart(playing.id) && tier(playing.id) < 2 ? playing : null, gap = more ? 190 : 110;
   s.won = .001; s.buttons = []; sfx.win(); rain(); if (!saga) say([].concat(line, 'star', fresh ? 'newhat' : []));
   if (saga) { sagaWin(line, fresh); return; }
   if (more) button(s, { name: 'harder', x: W / 2, y: 686, r: 74, fn: () => play(more.id, tier(more.id) + 1, more.open), draw: b => { glow(0, 0, 150, '255,240,150', .8); roundIcon('#ff7a59', icons.next)(b); } });
@@ -137,13 +137,13 @@ function drawWin(t, dt) {
 // ── Main loop ──
 function fit() { const d = window.devicePixelRatio || 1, h = Math.min(innerHeight * d, 900); W = Math.round(H * Math.max(1.2, innerWidth / Math.max(1, innerHeight))); K = h / H; cv.width = Math.round(W * K); cv.height = Math.round(h); for (const k in sprites) delete sprites[k]; }
 fit(); addEventListener('resize', () => { const w = W; fit(); if (W !== w && scene) { scene = null; coming = null; wipe = 0; enter(Home); } });
-function enter(make) { talk++; hush(); talking = false; bits = []; idle = 0; const s = scene = { buttons: [], timers: [], t: 0 }; Object.assign(s, make(s)); if (s.start) s.start(); }
+function enter(make) { talk++; hush(); talking = false; bits = []; idle = 0; missed = 0; cheerUp = 0; const s = scene = { buttons: [], timers: [], t: 0 }; Object.assign(s, make(s)); if (s.start) s.start(); }
 let last = 0;
 function frame(now) {
   requestAnimationFrame(frame);
   const dt = Math.min(.05, (now - last) / 1000 || 0) * FAST; last = now; if (!scene) return;
   for (let left = dt; left > 0; left -= .05) step(Math.min(.05, left));
-  c.setTransform(K, 0, 0, K, 0, 0); const s = scene; c.save(); s.draw(s.t, dt); c.restore(); drawButtons(dt); if (s.won) { drawWin(s.t, dt); drawButtons(dt); } drawBits(dt);
+  c.setTransform(K, 0, 0, K, 0, 0); const s = scene; c.save(); s.draw(s.t, dt); c.restore(); drawButtons(dt); if (s.won) { drawWin(s.t, dt); drawButtons(dt); } drawBits(dt); drawCheer(dt);
   const h = !s.won && !coming && idle > 7 && s.hint && s.hint(); if (h) { const p = (s.t * 1.2) % 1; c.lineWidth = 9; c.strokeStyle = 'rgba(255,255,255,' + (1 - p) + ')'; circle(h.x, h.y, 40 + 50 * p); c.stroke(); hand(h.x + 12, h.y + 18 + 12 * sin(s.t * 6)); }
   if (wipe) { const r = Math.hypot(W, H) / 2; c.fillStyle = '#ffc42e'; c.beginPath(); c.rect(0, 0, W, H); c.arc(W / 2, H / 2, coming ? r * (1 - wipe) : r * wipe, 0, TAU, true); c.fill(); }
 }

@@ -103,8 +103,8 @@ const Rocket = s => {
   homeButton(s); const TOTAL = 5, most = [5, 8, 10, 10, 15, 20][clamp(level('rocket'), 0, 5)]; let q = 0, a, b, sum, take, crew, hot = -1, fly = 0, slips = 0, know = false;
   const spot = (i, all) => all <= 5 ? { x: W * .36 + (i - (all - 1) / 2) * 138, y: 500 } : { x: (all > 10 ? W * .08 : W * .36 - 230) + (i % 5) * (all > 10 ? 86 : 115) + (all > 10 && i >= 10 ? 440 : 0), y: 420 + (Math.floor(i / 5) % 2) * 150 }, big = () => crew.length <= 5 ? 1.15 : crew.length <= 10 ? .95 : .74;
   function ask() {
-    take = level('rocket') > 1 && q % 2 === 1; hot = -1; fly = 0; know = false; s.lock = 1; s.buttons = s.buttons.filter(z => !z.answer);
-    if (take) { a = Math.floor(rnd(3, Math.min(10, most) + 1)); b = Math.floor(rnd(1, a)); sum = a - b; } else { sum = Math.floor(rnd(Math.max(2, most / 3), most + 1)); a = Math.max(1, Math.min(10, Math.floor(rnd(Math.max(1, sum - 10), sum)))); b = sum - a; }
+    graded('rocket', !q); take = q % 2 === 1; hot = -1; fly = 0; know = false; s.lock = 1; s.buttons = s.buttons.filter(z => !z.answer);
+    if (take) { a = Math.floor(rnd(3, most + 1)); b = Math.floor(rnd(1, a)); sum = a - b; } else { sum = Math.floor(rnd(Math.max(2, most / 3), most + 1)); a = Math.max(1, Math.min(10, Math.floor(rnd(Math.max(1, sum - 10), sum)))); b = sum - a; }
     crew = Array.from({ length: take ? a : sum }, (_, i) => { const p = spot(i, take ? a : sum); return { i, x: p.x - 700, y: p.y, tx: p.x, ty: p.y, late: !take && i >= a, off: take && i >= a - b, col: !take && i >= a ? 2 : 0 }; });
     say(q ? [nums(a)] : ['g_rocket', nums(a)], () => { crew.forEach(m => { if (m.late) m.come = 1; if (m.off) m.away = .01; }); mumbleTalk(); say([take ? 'minus' : 'plus', nums(b), take ? 'left' : 'rocketgo'], () => { s.lock = 0; }); answers(s, choices3(sum, most), sum, 700, right, wrong); });
   }
@@ -141,9 +141,9 @@ function rocket(x, y, k, crew, fire) {
 
 /** Egg Nest: how many more to make five, then ten. Full nest: they all hatch. */
 const Nest = s => {
-  homeButton(s); const TOTAL = 5, lv = level('nest'); let q = 0, whole, have, fill = 0, hatch = 0, hot = -1, slips = 0, know = false, seen = -1;
+  homeButton(s); const TOTAL = 5; let lv = level('nest'), q = 0, whole, have, fill = 0, hatch = 0, hot = -1, slips = 0, know = false, seen = -1;
   const cell = i => ({ x: W / 2 + (whole === 20 ? (i % 10 - 4.5) * 92 : (i % 5 - 2) * 128), y: whole === 5 ? 440 : i < whole / 2 ? 370 : 510 });
-  function ask() { whole = lv === 0 ? 5 : lv > 2 ? 20 : 10; let h; do h = Math.floor(rnd(whole === 5 ? 1 : whole === 20 ? 10 : 2, whole)); while (h === seen); seen = have = h; fill = hatch = 0; know = false; hot = -1; s.lock = 1; s.buttons = s.buttons.filter(z => !z.answer);
+  function ask() { graded('nest', !q); lv = level('nest'); whole = lv === 0 ? 5 : lv > 2 ? 20 : 10; let h; do h = Math.floor(rnd(whole === 5 ? 1 : whole === 20 ? 10 : 2, whole)); while (h === seen); seen = have = h; fill = hatch = 0; know = false; hot = -1; s.lock = 1; s.buttons = s.buttons.filter(z => !z.answer);
     say([nums(have), whole === 5 ? 'five_go' : whole === 20 ? 'twenty_go' : 'ten_go'], () => { s.lock = 0; }); answers(s, choices3(whole - have, whole), whole - have, 700, right, wrong); }
   function wrong() { slips++; s.lock = 1; say('countall', () => countAloud(s, whole - have, i => { hot = i < 0 ? -1 : have + i; if (i >= 0) sfx.pop(); }, () => { s.lock = 0; })); }
   function right() { know = true; fill = .01; say([praise(), nums(have), 'plus', nums(whole - have), 'equals', nums(whole), 'hatch'], () => { hatch = .01; mumbleTalk('m7'); burst(W / 2, 430, 40, ['#fff', '#ffe9c7']); after(2.2, () => { if (++q < TOTAL) ask(); else { win([], Nest); } }); }); }
@@ -167,8 +167,8 @@ function egg(x, y, col, dot, rot) { at(x, y, 1, () => { c.beginPath(); c.moveTo(
 /** Snack Party: equal groups. 3 groups of 2 is 2, 4, 6. */
 const SNACKS = ['apple', 'pie', 'egg', 'cake', 'corn', 'lemon', 'pizza', 'nut'];
 const Groups = s => {
-  homeButton(s); const TOTAL = 5, lv = level('party'), each = [[2], [2, 3], [2, 3, 5], [2, 3, 4, 5], [3, 4, 5, 6]][clamp(lv, 0, 4)]; let q = 0, p, n, food, eaten = 0, hot = -1, slips = 0, know = false, was = '';
-  function ask() { do { p = Math.floor(rnd(2, lv > 1 ? 5.99 : 4.99)); n = pickOf(each); } while (p + 'x' + n === was); was = p + 'x' + n; food = pickOf(SNACKS); eaten = 0; hot = -1; know = false; s.lock = 1; s.buttons = s.buttons.filter(z => !z.answer);
+  homeButton(s); const TOTAL = 5; let lv, each, q = 0, p, n, food, eaten = 0, hot = -1, slips = 0, know = false, was = '';
+  function ask() { graded('party', !q); lv = level('party'); each = [[2], [2, 3], [2, 3, 5], [2, 3, 4, 5], [3, 4, 5, 6]][clamp(lv, 0, 4)]; do { p = Math.floor(rnd(2, lv > 1 ? 5.99 : 4.99)); n = pickOf(each); } while (p + 'x' + n === was); was = p + 'x' + n; food = pickOf(SNACKS); eaten = 0; hot = -1; know = false; s.lock = 1; s.buttons = s.buttons.filter(z => !z.answer);
     say([nums(p), 'groups', nums(n), 'altogether'], () => { s.lock = 0; }); answers(s, shuffle([p * n, ...wrongs(p * n, n, 40)]), p * n, 700, right, wrong); }
   const skip = done => { let i = 0; (function one() { if (i >= p) { hot = p; done(); return; } hot = i++; sfx.pop(); say(nums(n * i), () => scene === s && one()); })(); };
   function wrong() { slips++; s.lock = 1; say('countall', () => skip(() => { s.lock = 0; hot = -1; })); }

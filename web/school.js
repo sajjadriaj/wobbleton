@@ -5,26 +5,26 @@ const TIERS = ['Easy', 'Medium', 'Hard'];
 const LV = { hop: [0, 1, 2], dash: [0, 1, 2], rocket: [0, 2, 5], nest: [0, 2, 3], party: [0, 2, 4], shoals: [0, 1, 3], clock: [0, 1, 2], shapes: [0, 1, 2], share: [0, 1, 2], pattern: [0, 1, 2], first: [0, 1, 2], spell: [0, 2, 4], read: [0, 2, 4], vowel: [0, 1, 2], rhyme: [0, 1, 2], sentence: [0, 1, 2], pop: [0, 1, 2] };
 let playing = null; // { id, open } while a game with levels is on
 let saga = null; // { q, ch, i, lv, bg } while a game is part of a story
-const tier = id => saga ? saga.lv : (save.tier || (save.tier = {}))[id] || 0, level = id => LV[id][tier(id)], isDone = (id, t) => (save.done || (save.done = {}))[id + t];
+const tier = id => { if (saga) return saga.lv; const t = (save.tier || (save.tier = {}))[id] || 0; return t === SMART ? Math.floor(skill(id).r) : t; }, level = id => LV[id][tier(id)], isDone = (id, t) => (save.done || (save.done = {}))[id + t];
 const play = (id, t, open) => { save.tier = save.tier || {}; save.tier[id] = t; keep(); playing = { id, open }; go(open()); };
 /** Easy, Medium or Hard? Three big cards. A tick shows what is finished; the next one to try glows. */
 const Levels = (id, name, line, open) => s => {
-  homeButton(s); playing = null; const w = Math.min(340, (W - 140) / 3), h = 470, COLS = ['#7ed492', '#ffc65c', '#ff8f7d']; let next = [0, 1, 2].find(t => !isDone(id, t)); if (next === undefined) next = 2;
-  const ART3 = [t => mumble(0, 66, 1.35, 1, { open: .5 }), t => boing(0, 70, .95, { arms: .5, open: .5, hat: -1 }), t => tamu(0, 66, .72, { open: .5, look: -1 })];
-  TIERS.forEach((n, i) => button(s, { name: n, x: W / 2 + (i - 1) * (w + 34), y: 440, w, h, fn: () => { say('lv' + i); after(.35, () => play(id, i, open)); }, draw: () => {
-    if (i === next) glow(0, 0, 330 + 20 * sin(time * 4), '255,240,150', .8); at(0, float(time + i, 2, i === next ? 7 : 2), 1, () => { clay(d => rr(-w / 2, -h / 2 + d * .2, w, h, 56), COLS[i], 235); ART3[i](time); for (let k = 0; k <= i; k++) starShape((k - i / 2) * 58, -h / 2 + 62, 20, '#fff'); sign('ui-label', 0, h / 2 - 68, w - 40, 96); text(n, 0, h / 2 - 68, 52, INK);
+  homeButton(s); playing = null; const w = Math.min(280, (W - 150) / 4), h = 440, X = i => W / 2 + (i - 1.5) * (w + 26), COLS = ['#7ed492', '#ffc65c', '#ff8f7d', '#8fb8ff']; const next = SMART;
+  const ART3 = [t => mumble(0, 66, 1.35, 1, { open: .5 }), t => boing(0, 70, .95, { arms: .5, open: .5, hat: -1 }), t => tamu(0, 66, .62, { open: .5, look: -1 }), t => friend('olo', 0, 66, 1, { joy: 1 })];
+  TIERS.concat('Smart').forEach((n, i) => button(s, { name: n, x: X(i), y: 440, w, h, fn: () => { say('lv' + i); after(.35, () => play(id, i, open)); }, draw: () => {
+    if (i === next) glow(0, 0, 330 + 20 * sin(time * 4), '255,240,150', .8); at(0, float(time + i, 2, i === next ? 7 : 2), 1, () => { clay(d => rr(-w / 2, -h / 2 + d * .2, w, h, 56), COLS[i], 235); ART3[i](time); const lit = i < SMART ? i + 1 : Math.floor(skill(id).r) + 1, all = i < SMART ? lit : 3; for (let k = 0; k < all; k++) starShape((k - (all - 1) / 2) * 58, -h / 2 + 62, 20, k < lit ? '#fff' : 'rgba(255,255,255,.35)'); sign('ui-label', 0, h / 2 - 68, w - 40, 96); text(n, 0, h / 2 - 68, 52, INK);
       if (isDone(id, i)) at(w / 2 - 40, -h / 2 + 44, 1, () => { badge('ui-tick', 0, 0, 74); }); }); } }));
-  return { isLevels: true, start() { say([].concat(line && line[1] === '_' && line[0] === 'g' ? line : [], 'lvgo')); }, hint: () => ({ x: W / 2 + (next - 1) * (w + 34), y: 440 }), draw(t) { hills(0, ['day', 'warm', 'pink'][id.length % 3]); plate(name, W / 2, 90, 64, 'ui-wood'); } };
+  return { isLevels: true, start() { say([].concat(line && line[1] === '_' && line[0] === 'g' ? line : [], 'lvgo')); }, hint: () => ({ x: X(next), y: 440 }), draw(t) { hills(0, ['day', 'warm', 'pink'][id.length % 3]); plate(name, W / 2, 90, 64, 'ui-wood'); } };
 };
 
 /** Gives things one by one in a mixed order, and starts again when all were used. */
 const deck = list => { let left = []; return () => { if (!left.length) left = shuffle(list); return left.pop(); }; };
 /** A question on top, answers to tap below. o: ask(level, number) -> { say, yes, opts, right, ... }, opt(value, joy, width), draw(question, t, joy) */
 const quiz = o => { const make = s => {
-  homeButton(s); const lv = level(o.id), TOTAL = o.total || 6, ask1 = o.ask(lv); let q = 0, it = null, joy = 0;
+  homeButton(s); let lv = level(o.id), ask1 = o.ask(lv); const TOTAL = o.total || 6; let q = 0, it = null, joy = 0;
   button(s, { x: W - 70, y: 150, r: 38, fn: () => { if (!joy) say(it.say); }, draw: roundIcon('#2f9bff', icons.ear) });
   function ask() {
-    it = ask1(q); joy = 0; s.lock = 0; s.buttons = s.buttons.filter(b => !b.answer); const n = it.opts.length, w = Math.min(o.w || 210, (W - 80) / n - 22), h = o.h || 170;
+    graded(o.id, !q); if (level(o.id) !== lv) { lv = level(o.id); ask1 = o.ask(lv); } it = ask1(q); joy = 0; s.lock = 0; s.buttons = s.buttons.filter(b => !b.answer); const n = it.opts.length, w = Math.min(o.w || 210, (W - 80) / n - 22), h = o.h || 170;
     it.opts.forEach((v, i) => button(s, { answer: 1, right: v === it.right, quiet: 1, x: W / 2 + (i - (n - 1) / 2) * (w + 26), y: o.y || 672, w, h, wob: 0, fn: b => tap(b, v), draw: b => { const good = joy && b.right; at(sin(b.wob * 40) * 12 * b.wob, good ? -Math.abs(sin(time * 7)) * 22 : float(time + i, 2.4, 4), 1, () => { c.globalAlpha = b.gone ? .3 : joy && !b.right ? .45 : 1; if (o.plain) clay(d => rr(-w / 2, -h / 2 + d * .6, w, h, 44), good ? '#19b5a5' : PAL[(i * 2 + 4) % 10], h / 2); else { rr(-w / 2, -h / 2 + 8, w, h, 44, 'rgba(43,45,91,.18)'); rr(-w / 2, -h / 2, w, h, 44, good ? '#d9fbe9' : '#fff'); } o.opt(v, w, h); c.globalAlpha = 1; }); } }));
     say(it.say);
   }
@@ -61,9 +61,9 @@ const Sentence = quiz({ id: 'sentence', w: 270, h: 256, y: 590, total: 5,
 /** Word pop: hear a word, pop its bubble. */
 const SIGHT = ['the and is it in on go me we he up my'.split(' '), 'you she was are they said look here come like play with'.split(' '), 'where what when because friend would could laugh night people water little'.split(' ')];
 const WordPop = s => {
-  homeButton(s); const lv = level('pop'), TOTAL = 8, next = deck(SIGHT[lv]), n = 4 + lv; let q = 0, want = '', bub = [], lock = 1, joy = 0;
+  homeButton(s); const TOTAL = 8; let lv = level('pop'), next = deck(SIGHT[lv]), n = 4 + lv, q = 0, want = '', bub = [], lock = 1, joy = 0;
   const lane = i => W * (.5 + (i - (n - 1) / 2) * .8 / n);
-  function ask() { want = next(); lock = 0; joy = 0; const w = shuffle([want].concat(shuffle(SIGHT[lv].filter(z => z !== want)).slice(0, n - 1))); bub = w.map((z, i) => ({ w: z, x: lane(i), y: 700 + (i * 3 % n) * 105, v: 74 + lv * 12 + rnd(0, 16), i, pop: 0, wob: 0 })); say(['popgo', 'q_' + want]); }
+  function ask() { graded('pop', !q); if (level('pop') !== lv) { lv = level('pop'); next = deck(SIGHT[lv]); n = 4 + lv; } want = next(); lock = 0; joy = 0; const w = shuffle([want].concat(shuffle(SIGHT[lv].filter(z => z !== want)).slice(0, n - 1))); bub = w.map((z, i) => ({ w: z, x: lane(i), y: 700 + (i * 3 % n) * 105, v: 74 + lv * 12 + rnd(0, 16), i, pop: 0, wob: 0 })); say(['popgo', 'q_' + want]); }
   button(s, { x: W - 70, y: 150, r: 38, fn: () => { if (!lock) say('q_' + want); }, draw: roundIcon('#2f9bff', icons.ear) });
   return { start: ask, hint: () => { const b = !lock && bub.find(z => z.w === want); return b && b.y < 760 && b.y > 60 ? { x: b.x, y: b.y } : null; },
     down(x, y) { if (lock) return; const b = bub.find(z => !z.pop && Math.hypot(z.x - x, z.y - y) < 98); if (!b) return; if (b.w !== want) { b.wob = 1; sfx.bad(); say(['q_' + b.w, 'no2', 'q_' + want]); return; } lock = 1; joy = 1; b.pop = .01; sfx.pop(); sfx.good(); burst(b.x, b.y, 30, ['#d8f7ff', '#fff', '#ffd84d']); say(['q_' + want, praise()], () => after(.3, () => { if (++q < TOTAL) ask(); else win([], WordPop); })); },

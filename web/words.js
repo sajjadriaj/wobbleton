@@ -13,7 +13,7 @@ const Spell = s => {
   button(s, { x: W / 2 + 200, y: 130, r: 40, fn: () => { if (!cheer) say('w_' + word); }, draw: roundIcon('#2f9bff', icons.ear) });
   const size = () => Math.min(120, (W - 60) / 8 - 24), slot = i => ({ x: W / 2 + (i - (word.length - 1) / 2) * (size() + 16), y: 500 });
   function ask() {
-    word = nextWord('spell'); got = 0; cheer = 0; const extra = shuffle('abcdefghijklmnoprstuw'.split('').filter(z => !word.includes(z))).slice(0, level('spell') < 1 ? 0 : level('spell') < 3 ? 1 : 2), all = shuffle(word.split('').concat(extra));
+    graded('spell', !q); word = nextWord('spell'); got = 0; cheer = 0; const extra = shuffle('abcdefghijklmnoprstuw'.split('').filter(z => !word.includes(z))).slice(0, level('spell') < 1 ? 0 : level('spell') < 3 ? 1 : 2), all = shuffle(word.split('').concat(extra));
     tiles = all.map((ch, i) => { const x = W / 2 + (i - (all.length - 1) / 2) * (size() + 24); return { ch, x, y: 690, hx: x, hy: 690, col: PAL[(i * 3 + q) % 10], wob: 0 }; }); say(['spellgo', 'w_' + word]);
   }
   return {
@@ -40,7 +40,7 @@ const Read = s => {
   homeButton(s); const TOTAL = 6; let q = 0, word = '', opts = [], fed = 0, meal = null, slips = 0, no = 0, chew = 0;
   button(s, { x: W / 2 + 250, y: 150, r: 40, fn: () => { if (!meal) say([...letters(word), 'w_' + word]); }, draw: roundIcon('#2f9bff', icons.ear) });
   function ask() {
-    word = nextWord('read'); meal = null; fed = 0; const same = WORDS.find(l => l.includes(word)).filter(z => z !== word), near1 = same.filter(z => z[0] === word[0]), more = shuffle(same);
+    graded('read', !q); word = nextWord('read'); meal = null; fed = 0; const same = WORDS.find(l => l.includes(word)).filter(z => z !== word), near1 = same.filter(z => z[0] === word[0]), more = shuffle(same);
     const pickW = level('read') > 0 && near1.length ? [pickOf(near1)] : []; for (const z of more) if (pickW.length < 2 && !pickW.includes(z)) pickW.push(z); opts = shuffle([word, ...pickW]).map(w => ({ w, wob: 0 })); say(q ? 'readnext' : 'readgo');
   }
   const px = i => W / 2 + (i - 1) * 270;

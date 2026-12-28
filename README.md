@@ -35,3 +35,12 @@ Pictures: Microsoft Fluent Emoji (MIT). Font: Fredoka (OFL). Voice: Kokoro (Apac
 - `web/puzzles.js`: Sequence, Odd one out, Grid, Shadows, Shape builder, Jigsaw, Maze, each with three levels. New sequences: add a rule to `RULES`. New pictures to build: add shapes to `MADE` and the name to `PLANS`. New jigsaws: add a scene to `VIEWS`.
 - `tools/note.py` makes the marimba note the Mumbles sing in Band and Copy me. All sounds in the app are MusicGen.
 - Tests for some games only: `GAMES=maze,build ONLY=levels2 python3 tools/play.py`.
+
+## Version 7: Dino Land, World, Lab, Reading, Cartoons
+- **Second home map** (`SPOTS2`, `homePage` in `main.js`): arrow or swipe. Places with more than 10 cards have pages (`PAGE`).
+- **Smart level** (`brain.js`): every game with Easy, Medium and Hard also has Smart. It keeps one number per game in `save.skill` and moves the level after each answer.
+- New games: `numbers.js` (subtraction, shop, balance, story sums, Number Mountain), `reader.js` (sentences, listening, four books), `dinos.js`, `world.js`, `cosmos.js`, `chem.js`, `nature.js`. New cartoons t7 to t13: `films.js`.
+- `geo.js` and `flags/` come from `tools/geo.py` (Natural Earth shapes, flag-icons). Russia is cut at 60 degrees east. Islands across the date line are dropped, because they would draw a line over the map.
+- Big backdrops are `far-*` (loaded when needed); cards use the small `th-*` copies.
+- New spoken lines live in `tools/lines7.json`. Record: `OUT=<folder> ONLY=7 CAP=<credits> python3 tools/voice_el.py`, then copy `voice/*.mp3` and `lines.js` into `web/`.
+- Tests: `ONLY=` `rooms`, `new0`, `new1`, `smart`, `films`, `levels0..2` (with `GAMES=`), `saga0..3`, `speed`. `tools/sheet.py` puts screenshots on one page.

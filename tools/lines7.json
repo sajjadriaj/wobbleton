@@ -1,0 +1,2892 @@
+{
+"vv_dino": [
+"Dino Land!",
+null,
+null
+],
+"vv_world": [
+"The big wide world!",
+null,
+null
+],
+"vv_lab": [
+"The Lab! Let's mix and make!",
+null,
+null
+],
+"vv_reading": [
+"Reading time!",
+null,
+null
+],
+"vv_films": [
+"Cartoon time!",
+null,
+null
+],
+"lv3": [
+"Smart! I will pick just the right level for you.",
+null,
+null
+],
+"g_climb": [
+"Number Mountain!",
+null,
+null
+],
+"g_thief": [
+"Mango Thief!",
+null,
+null
+],
+"g_hopline": [
+"Frog Hops!",
+null,
+null
+],
+"g_shop": [
+"The Shop!",
+null,
+null
+],
+"g_balance": [
+"Balance!",
+null,
+null
+],
+"g_storysum": [
+"Sums in a Story!",
+null,
+null
+],
+"g_listen": [
+"Listen and Build!",
+null,
+null
+],
+"g_mixup": [
+"Mixed-up Words!",
+null,
+null
+],
+"g_gap": [
+"Finish the Sentence!",
+null,
+null
+],
+"g_silly": [
+"Real or Silly?",
+null,
+null
+],
+"g_doit": [
+"Read and Do!",
+null,
+null
+],
+"g_bones": [
+"Build a Skeleton!",
+null,
+null
+],
+"g_eats": [
+"Dino Dinner!",
+null,
+null
+],
+"g_dsize": [
+"Big or Small?",
+null,
+null
+],
+"g_dshadow": [
+"Dino Shadows!",
+null,
+null
+],
+"g_dinorun": [
+"Dino Run!",
+null,
+null
+],
+"g_conts": [
+"Continent Puzzle!",
+null,
+null
+],
+"g_where": [
+"Where Is It?",
+null,
+null
+],
+"g_flags": [
+"Flags!",
+null,
+null
+],
+"g_homes": [
+"Animal Homes!",
+null,
+null
+],
+"g_marks": [
+"Famous Places!",
+null,
+null
+],
+"g_skyquiz": [
+"Space Quiz!",
+null,
+null
+],
+"g_porder": [
+"Planet Line-up!",
+null,
+null
+],
+"g_dots": [
+"Star Pictures!",
+null,
+null
+],
+"g_moonq": [
+"Moon Shapes!",
+null,
+null
+],
+"g_mole": [
+"Molecule Maker!",
+null,
+null
+],
+"g_matter": [
+"Solid, Liquid, Gas!",
+null,
+null
+],
+"g_atomb": [
+"Atom Builder!",
+null,
+null
+],
+"g_magnetq": [
+"Magnets!",
+null,
+null
+],
+"g_bodyq": [
+"My Body!",
+null,
+null
+],
+"g_weather": [
+"Weather!",
+null,
+null
+],
+"nm_climb": [
+"Let's climb Number Mountain!",
+null,
+null
+],
+"nm_what": [
+"what number",
+null,
+null
+],
+"nm_times": [
+"times",
+null,
+null
+],
+"nm_share": [
+"shared by",
+null,
+null
+],
+"nm_help": [
+"Look at the dots. They can help you.",
+null,
+null
+],
+"nm_top": [
+"You reached the top of Number Mountain!",
+null,
+null
+],
+"th_has": [
+"mangoes! Momo takes away",
+null,
+null
+],
+"th_hid": [
+"mangoes on the shelf. Momo took some. Now there are",
+null,
+null
+],
+"th_how": [
+"How many did Momo take?",
+null,
+null
+],
+"hl_on": [
+"Moss is on",
+null,
+null
+],
+"hl_back": [
+"Now he hops back",
+null,
+null
+],
+"hl_fwd": [
+"He hops forward",
+null,
+null
+],
+"hl_where": [
+"Where does he land?",
+null,
+null
+],
+"sp_go": [
+"Welcome to my shop! Pay with your coins.",
+null,
+null
+],
+"sp_cost": [
+"This one costs",
+null,
+null
+],
+"sp_much": [
+"Oops, that is too much!",
+null,
+null
+],
+"sp_thanks": [
+"Thank you! Here you are.",
+null,
+null
+],
+"ba_go": [
+"Make both sides the same. What is missing?",
+null,
+null
+],
+"ba_yes": [
+"Yes! Now both sides are the same.",
+null,
+null
+],
+"ss_a1": [
+"Tamu finds",
+null,
+null
+],
+"ss_a2": [
+"shells. Then he finds",
+null,
+null
+],
+"ss_a3": [
+"more. How many shells now?",
+null,
+null
+],
+"ss_b1": [
+"Rafi has",
+null,
+null
+],
+"ss_b2": [
+"balloons. Oh no! Away fly",
+null,
+null
+],
+"ss_b3": [
+"How many are left?",
+null,
+null
+],
+"ss_c1": [
+"Nila has",
+null,
+null
+],
+"ss_c2": [
+"stars. Moss has",
+null,
+null
+],
+"ss_c3": [
+"How many more does Nila have?",
+null,
+null
+],
+"ss_d1": [
+"On a log sit",
+null,
+null
+],
+"ss_d2": [
+"frogs. Into the water jump",
+null,
+null
+],
+"ss_d3": [
+"How many are still on the log?",
+null,
+null
+],
+"ss_e1": [
+"Boing has",
+null,
+null
+],
+"ss_e2": [
+"boxes. The cakes in each box are",
+null,
+null
+],
+"ss_e3": [
+"How many cakes altogether?",
+null,
+null
+],
+"rd_listen": [
+"Listen. Then tap the words in order!",
+null,
+null
+],
+"rd_mix": [
+"These words are mixed up! Put them in order.",
+null,
+null
+],
+"rd_gap": [
+"Read it. Which word fits?",
+null,
+null
+],
+"rd_silly": [
+"Read the sentence. Is it real, or is it silly?",
+null,
+null
+],
+"rd_big": [
+"big",
+null,
+null
+],
+"rd_small": [
+"small",
+null,
+null
+],
+"rd_not": [
+"that is not",
+null,
+null
+],
+"rd_shelf": [
+"Pick a book, and read it with me!",
+null,
+null
+],
+"rd_book": [
+"Read the page. Tap a word if you need help.",
+null,
+null
+],
+"ra0_0": [
+"I can see a cat.",
+null,
+null
+],
+"ra0_1": [
+"The dog is big.",
+null,
+null
+],
+"ra0_2": [
+"A frog can jump.",
+null,
+null
+],
+"ra0_3": [
+"The sun is hot.",
+null,
+null
+],
+"ra0_4": [
+"I have a red hat.",
+null,
+null
+],
+"ra0_5": [
+"We like to play.",
+null,
+null
+],
+"ra0_6": [
+"The fish can swim.",
+null,
+null
+],
+"ra0_7": [
+"My cup is full.",
+null,
+null
+],
+"ra0_8": [
+"Look at the moon.",
+null,
+null
+],
+"ra0_9": [
+"The pig is pink.",
+null,
+null
+],
+"ra0_10": [
+"He has a blue ball.",
+null,
+null
+],
+"ra0_11": [
+"She can run fast.",
+null,
+null
+],
+"rs0_0": [
+"A bird can fly.",
+null,
+null
+],
+"rs0_1": [
+"A cow can drive.",
+null,
+null
+],
+"rs0_2": [
+"Ice is cold.",
+null,
+null
+],
+"rs0_3": [
+"A fish has shoes.",
+null,
+null
+],
+"rs0_4": [
+"A dog can run.",
+null,
+null
+],
+"rs0_5": [
+"The sun is wet.",
+null,
+null
+],
+"rs0_6": [
+"I can eat an egg.",
+null,
+null
+],
+"rs0_7": [
+"A cat can read.",
+null,
+null
+],
+"ra1_0": [
+"The little duck can swim well.",
+null,
+null
+],
+"ra1_1": [
+"I put my socks in the box.",
+null,
+null
+],
+"ra1_2": [
+"The cat drinks some cold milk.",
+null,
+null
+],
+"ra1_3": [
+"We go to school by bus.",
+null,
+null
+],
+"ra1_4": [
+"A bird sits in the tree.",
+null,
+null
+],
+"ra1_5": [
+"My mum can bake good bread.",
+null,
+null
+],
+"ra1_6": [
+"The cake is on the table.",
+null,
+null
+],
+"ra1_7": [
+"A small boat is on the sea.",
+null,
+null
+],
+"ra1_8": [
+"The kids play in the rain.",
+null,
+null
+],
+"ra1_9": [
+"The bee looks for a flower.",
+null,
+null
+],
+"ra1_10": [
+"I can hop on one leg.",
+null,
+null
+],
+"ra1_11": [
+"The big bear is very sleepy.",
+null,
+null
+],
+"rs1_0": [
+"You can swim in the sea.",
+null,
+null
+],
+"rs1_1": [
+"My sock likes to eat cake.",
+null,
+null
+],
+"rs1_2": [
+"A hen can lay an egg.",
+null,
+null
+],
+"rs1_3": [
+"The tree went to school today.",
+null,
+null
+],
+"rs1_4": [
+"We sleep in a bed.",
+null,
+null
+],
+"rs1_5": [
+"A pig can fly a plane.",
+null,
+null
+],
+"rs1_6": [
+"Rain comes from the clouds.",
+null,
+null
+],
+"rs1_7": [
+"The moon is made of milk.",
+null,
+null
+],
+"ra2_0": [
+"The moon looks bright in the dark sky.",
+null,
+null
+],
+"ra2_1": [
+"My red kite flies high above the hill.",
+null,
+null
+],
+"ra2_2": [
+"The train goes over the long bridge.",
+null,
+null
+],
+"ra2_3": [
+"We found three shells on the sandy beach.",
+null,
+null
+],
+"ra2_4": [
+"The big whale jumps out of the water.",
+null,
+null
+],
+"ra2_5": [
+"After dinner I help to wash the plates.",
+null,
+null
+],
+"ra2_6": [
+"A brown bear loves to eat sweet honey.",
+null,
+null
+],
+"ra2_7": [
+"Dad reads me a book before I sleep.",
+null,
+null
+],
+"ra2_8": [
+"The frog hid under a big green leaf.",
+null,
+null
+],
+"ra2_9": [
+"The horse runs fast across the field.",
+null,
+null
+],
+"ra2_10": [
+"When it rains we wear our yellow boots.",
+null,
+null
+],
+"ra2_11": [
+"The little mouse is looking for some cheese.",
+null,
+null
+],
+"rs2_0": [
+"A baby frog lives in the water first.",
+null,
+null
+],
+"rs2_1": [
+"The elephant is hiding inside my pocket.",
+null,
+null
+],
+"rs2_2": [
+"Plants need water and light to grow.",
+null,
+null
+],
+"rs2_3": [
+"My shoes sing a song every morning.",
+null,
+null
+],
+"rs2_4": [
+"You can see many stars at night.",
+null,
+null
+],
+"rs2_5": [
+"The bus drinks tea with the driver.",
+null,
+null
+],
+"rs2_6": [
+"Bees visit flowers to find sweet food.",
+null,
+null
+],
+"rs2_7": [
+"A snail won the race against the train.",
+null,
+null
+],
+"rt0": [
+"Dot Wants to Fly.",
+null,
+null
+],
+"rk0_0": [
+"Dot is a little dinosaur.",
+"[warmly]",
+null
+],
+"rk0_1": [
+"She looks up. She wants to fly!",
+"[warmly]",
+null
+],
+"rk0_2": [
+"Dot jumps and jumps and jumps.",
+"[warmly]",
+null
+],
+"rk0_3": [
+"Bump! Dot sits on the grass.",
+"[warmly]",
+null
+],
+"rk0_4": [
+"I can help you, says a big flyer.",
+"[warmly]",
+null
+],
+"rk0_5": [
+"Up, up, up! Dot can fly!",
+"[warmly]",
+null
+],
+"rq0_0": [
+"Where did Dot fly at the end? High up in the...",
+null,
+null
+],
+"rq0_1": [
+"Who else can fly?",
+null,
+null
+],
+"rt1": [
+"The Big Red Bus.",
+null,
+null
+],
+"rk1_0": [
+"The big red bus goes up the hill.",
+"[warmly]",
+null
+],
+"rk1_1": [
+"A hen gets on the bus.",
+"[warmly]",
+null
+],
+"rk1_2": [
+"A cow gets on the bus.",
+"[warmly]",
+null
+],
+"rk1_3": [
+"A very big bear gets on the bus!",
+"[warmly]",
+null
+],
+"rk1_4": [
+"Pop! Now the bus can not go.",
+"[warmly]",
+null
+],
+"rk1_5": [
+"They all get off and walk home.",
+"[warmly]",
+null
+],
+"rq1_0": [
+"Who got on the bus first?",
+null,
+null
+],
+"rq1_1": [
+"Who was very big?",
+null,
+null
+],
+"rt2": [
+"Moss Can Not Sleep.",
+null,
+null
+],
+"rk2_0": [
+"It is night. Moss can not sleep.",
+"[warmly]",
+null
+],
+"rk2_1": [
+"He plays his drum. That is too loud!",
+"[warmly]",
+null
+],
+"rk2_2": [
+"Count the stars, says the wise owl.",
+"[warmly]",
+null
+],
+"rk2_3": [
+"One star, two stars, three stars, four!",
+"[warmly]",
+null
+],
+"rk2_4": [
+"Moss counts and counts and counts.",
+"[warmly]",
+null
+],
+"rk2_5": [
+"Good night, Moss. Sleep well!",
+"[warmly]",
+null
+],
+"rq2_0": [
+"What did Moss count?",
+null,
+null
+],
+"rq2_1": [
+"What did Moss play?",
+null,
+null
+],
+"rt3": [
+"The Lost Kite.",
+null,
+null
+],
+"rk3_0": [
+"Rafi has a new kite.",
+"[warmly]",
+null
+],
+"rk3_1": [
+"The wind blows. The kite flies away!",
+"[warmly]",
+null
+],
+"rk3_2": [
+"Now the kite is in a tall tree.",
+"[warmly]",
+null
+],
+"rk3_3": [
+"Momo the monkey climbs up the tree.",
+"[warmly]",
+null
+],
+"rk3_4": [
+"Here is your kite, Rafi!",
+"[warmly]",
+null
+],
+"rk3_5": [
+"Now they fly the kite together.",
+"[warmly]",
+null
+],
+"rq3_0": [
+"Where did the kite get stuck?",
+null,
+null
+],
+"rq3_1": [
+"Who helped Rafi?",
+null,
+null
+],
+"dn_trex": [
+"T-Rex!",
+null,
+null
+],
+"dn_trike": [
+"Triceratops!",
+null,
+null
+],
+"dn_stego": [
+"Stegosaurus!",
+null,
+null
+],
+"dn_brachio": [
+"Brachiosaurus!",
+null,
+null
+],
+"dn_raptor": [
+"Velociraptor!",
+null,
+null
+],
+"dn_ankylo": [
+"Ankylosaurus!",
+null,
+null
+],
+"dn_spino": [
+"Spinosaurus!",
+null,
+null
+],
+"dn_para": [
+"Parasaurolophus!",
+null,
+null
+],
+"dn_ptera": [
+"Pteranodon!",
+null,
+null
+],
+"df_trex": [
+"Its teeth were as long as bananas!",
+null,
+null
+],
+"df_trike": [
+"It had three horns on its face.",
+null,
+null
+],
+"df_stego": [
+"It had plates on its back, and spikes on its tail.",
+null,
+null
+],
+"df_brachio": [
+"It was as tall as a house with four floors!",
+null,
+null
+],
+"df_raptor": [
+"It had feathers, and was as big as a turkey.",
+null,
+null
+],
+"df_ankylo": [
+"Its tail was like a big hammer!",
+null,
+null
+],
+"df_spino": [
+"It had a sail on its back, and it ate fish.",
+null,
+null
+],
+"df_para": [
+"Its long crest may have tooted like a horn!",
+null,
+null
+],
+"df_ptera": [
+"It is a flying reptile, not a dinosaur.",
+null,
+null
+],
+"dp_go": [
+"Welcome to Dino Park! Tap a dinosaur to meet it.",
+null,
+null
+],
+"dg_go": [
+"Something is hiding in the sand! Brush it with your finger.",
+null,
+null
+],
+"dg_more": [
+"Let's dig here too!",
+null,
+null
+],
+"dg_trex": [
+"You found a T-Rex skeleton!",
+null,
+null
+],
+"dg_trike": [
+"You found a Triceratops skeleton!",
+null,
+null
+],
+"dg_stego": [
+"You found a Stegosaurus skeleton!",
+null,
+null
+],
+"dg_ammonite": [
+"An ammonite! It lived in the sea long ago.",
+null,
+null
+],
+"dg_dinoegg": [
+"Wow, a dinosaur egg!",
+null,
+null
+],
+"bn_go": [
+"Put the bones together!",
+null,
+null
+],
+"bn_yes": [
+"It is alive! It is a",
+null,
+null
+],
+"de_go": [
+"What did it eat?",
+null,
+null
+],
+"de_plant": [
+"Yes! It ate plants.",
+null,
+null
+],
+"de_meat": [
+"Yes! It ate meat.",
+null,
+null
+],
+"de_fish": [
+"Yes! It ate fish.",
+null,
+null
+],
+"ds_big": [
+"Which one is the biggest?",
+null,
+null
+],
+"ds_small": [
+"Which one is the smallest?",
+null,
+null
+],
+"dr_go": [
+"Run, Dot, run! Tap to jump, and catch the leaves.",
+null,
+null
+],
+"wd_globe": [
+"Spin the Earth with your finger, and tap the land!",
+null,
+null
+],
+"wd_find": [
+"Can you find",
+null,
+null
+],
+"wd_sea": [
+"That is the sea. Tap the land!",
+null,
+null
+],
+"wd_puzzle": [
+"Drag each continent to its place!",
+null,
+null
+],
+"wd_done": [
+"You put the whole world together!",
+null,
+null
+],
+"wd_boat": [
+"Let's sail the five oceans!",
+null,
+null
+],
+"wd_sail": [
+"Sail to the",
+null,
+null
+],
+"wd_land": [
+"That is land! Boats need water.",
+null,
+null
+],
+"wd_where": [
+"Where is",
+null,
+null
+],
+"wd_flag": [
+"Find the flag of",
+null,
+null
+],
+"wd_lives": [
+"Where does it live?",
+null,
+null
+],
+"wd_mark": [
+"Which country is it in?",
+null,
+null
+],
+"fp_go": [
+"Paint the flag of",
+null,
+null
+],
+"fp_pick": [
+"Pick a colour first!",
+null,
+null
+],
+"wt_go": [
+"Let's fly around the world!",
+null,
+null
+],
+"wt_next": [
+"Tap the map! Next stop,",
+null,
+null
+],
+"wt_here": [
+"We are in",
+null,
+null
+],
+"wt_flag": [
+"Which flag is it?",
+null,
+null
+],
+"wt_stamp": [
+"A new stamp for your passport!",
+null,
+null
+],
+"cc_asia": [
+"Asia!",
+null,
+null
+],
+"cc_africa": [
+"Africa!",
+null,
+null
+],
+"cc_europe": [
+"Europe!",
+null,
+null
+],
+"cc_northamerica": [
+"North America!",
+null,
+null
+],
+"cc_southamerica": [
+"South America!",
+null,
+null
+],
+"cc_oceania": [
+"Australia and Oceania!",
+null,
+null
+],
+"cc_antarctica": [
+"Antarctica!",
+null,
+null
+],
+"cx_asia": [
+"It is the biggest continent.",
+null,
+null
+],
+"cx_africa": [
+"Lions, zebras and elephants live here.",
+null,
+null
+],
+"cx_europe": [
+"It has many small countries.",
+null,
+null
+],
+"cx_northamerica": [
+"It goes from icy lands to warm beaches.",
+null,
+null
+],
+"cx_southamerica": [
+"It has the biggest rainforest.",
+null,
+null
+],
+"cx_oceania": [
+"Kangaroos hop here!",
+null,
+null
+],
+"cx_antarctica": [
+"It is the coldest place on Earth.",
+null,
+null
+],
+"oc_pacific": [
+"Pacific Ocean!",
+null,
+null
+],
+"oc_atlantic": [
+"Atlantic Ocean!",
+null,
+null
+],
+"oc_indian": [
+"Indian Ocean!",
+null,
+null
+],
+"oc_arctic": [
+"Arctic Ocean!",
+null,
+null
+],
+"oc_southern": [
+"Southern Ocean!",
+null,
+null
+],
+"ox_pacific": [
+"It is the biggest ocean of all.",
+null,
+null
+],
+"ox_atlantic": [
+"It is between America and Africa.",
+null,
+null
+],
+"ox_indian": [
+"It is warm, and full of life.",
+null,
+null
+],
+"ox_arctic": [
+"It is the smallest, and very icy.",
+null,
+null
+],
+"ox_southern": [
+"It goes all around Antarctica.",
+null,
+null
+],
+"cn_bangladesh": [
+"Bangladesh!",
+null,
+null
+],
+"cn_india": [
+"India!",
+null,
+null
+],
+"cn_nepal": [
+"Nepal!",
+null,
+null
+],
+"cn_china": [
+"China!",
+null,
+null
+],
+"cn_japan": [
+"Japan!",
+null,
+null
+],
+"cn_indonesia": [
+"Indonesia!",
+null,
+null
+],
+"cn_saudi": [
+"Saudi Arabia!",
+null,
+null
+],
+"cn_turkey": [
+"Turkey!",
+null,
+null
+],
+"cn_egypt": [
+"Egypt!",
+null,
+null
+],
+"cn_kenya": [
+"Kenya!",
+null,
+null
+],
+"cn_nigeria": [
+"Nigeria!",
+null,
+null
+],
+"cn_southafrica": [
+"South Africa!",
+null,
+null
+],
+"cn_morocco": [
+"Morocco!",
+null,
+null
+],
+"cn_uk": [
+"The United Kingdom!",
+null,
+null
+],
+"cn_france": [
+"France!",
+null,
+null
+],
+"cn_italy": [
+"Italy!",
+null,
+null
+],
+"cn_spain": [
+"Spain!",
+null,
+null
+],
+"cn_germany": [
+"Germany!",
+null,
+null
+],
+"cn_norway": [
+"Norway!",
+null,
+null
+],
+"cn_switzerland": [
+"Switzerland!",
+null,
+null
+],
+"cn_usa": [
+"The USA!",
+null,
+null
+],
+"cn_canada": [
+"Canada!",
+null,
+null
+],
+"cn_mexico": [
+"Mexico!",
+null,
+null
+],
+"cn_jamaica": [
+"Jamaica!",
+null,
+null
+],
+"cn_brazil": [
+"Brazil!",
+null,
+null
+],
+"cn_argentina": [
+"Argentina!",
+null,
+null
+],
+"cn_peru": [
+"Peru!",
+null,
+null
+],
+"cn_australia": [
+"Australia!",
+null,
+null
+],
+"cn_newzealand": [
+"New Zealand!",
+null,
+null
+],
+"cf_bangladesh": [
+"Royal Bengal tigers live here.",
+null,
+null
+],
+"cf_india": [
+"Peacocks dance here.",
+null,
+null
+],
+"cf_nepal": [
+"The highest mountain is here.",
+null,
+null
+],
+"cf_china": [
+"Giant pandas live here.",
+null,
+null
+],
+"cf_japan": [
+"It has very fast trains.",
+null,
+null
+],
+"cf_indonesia": [
+"It has thousands of islands.",
+null,
+null
+],
+"cf_saudi": [
+"It has huge sandy deserts.",
+null,
+null
+],
+"cf_turkey": [
+"It is in both Asia and Europe.",
+null,
+null
+],
+"cf_egypt": [
+"The Pyramids are here.",
+null,
+null
+],
+"cf_kenya": [
+"Many lions live here.",
+null,
+null
+],
+"cf_nigeria": [
+"More people live here than anywhere else in Africa.",
+null,
+null
+],
+"cf_southafrica": [
+"Penguins live on its beaches!",
+null,
+null
+],
+"cf_morocco": [
+"It has mountains and a big desert.",
+null,
+null
+],
+"cf_uk": [
+"Big Ben rings here.",
+null,
+null
+],
+"cf_france": [
+"The Eiffel Tower is here.",
+null,
+null
+],
+"cf_italy": [
+"It looks like a boot, and pizza comes from here!",
+null,
+null
+],
+"cf_spain": [
+"Flamenco dancing comes from here.",
+null,
+null
+],
+"cf_germany": [
+"It has old castles and big forests.",
+null,
+null
+],
+"cf_norway": [
+"You can see lights dance in the sky.",
+null,
+null
+],
+"cf_switzerland": [
+"It has snowy mountains and yummy chocolate.",
+null,
+null
+],
+"cf_usa": [
+"The Statue of Liberty is here.",
+null,
+null
+],
+"cf_canada": [
+"Polar bears live in the north.",
+null,
+null
+],
+"cf_mexico": [
+"Tacos come from here!",
+null,
+null
+],
+"cf_jamaica": [
+"It is a sunny island with great music.",
+null,
+null
+],
+"cf_brazil": [
+"The great Amazon rainforest is here.",
+null,
+null
+],
+"cf_argentina": [
+"Tango dancing comes from here.",
+null,
+null
+],
+"cf_peru": [
+"Fluffy llamas live here.",
+null,
+null
+],
+"cf_australia": [
+"Kangaroos live here.",
+null,
+null
+],
+"cf_newzealand": [
+"Kiwi birds live here.",
+null,
+null
+],
+"an_kangaroo": [
+"A kangaroo!",
+null,
+null
+],
+"an_panda": [
+"A panda!",
+null,
+null
+],
+"an_penguin": [
+"An emperor penguin!",
+null,
+null
+],
+"an_elephant": [
+"An African elephant!",
+null,
+null
+],
+"an_llama": [
+"It is a llama!",
+null,
+null
+],
+"an_polarbear": [
+"A polar bear!",
+null,
+null
+],
+"an_tiger": [
+"A tiger!",
+null,
+null
+],
+"an_lion": [
+"A lion!",
+null,
+null
+],
+"an_zebra": [
+"A zebra!",
+null,
+null
+],
+"an_monkey": [
+"A little monkey from the Amazon!",
+null,
+null
+],
+"mk_eiffel": [
+"The Eiffel Tower!",
+null,
+null
+],
+"mk_pyramid": [
+"The Pyramids!",
+null,
+null
+],
+"mk_taj": [
+"The Taj Mahal!",
+null,
+null
+],
+"mk_wall": [
+"The Great Wall!",
+null,
+null
+],
+"mk_liberty": [
+"The Statue of Liberty!",
+null,
+null
+],
+"mk_bigben": [
+"Big Ben!",
+null,
+null
+],
+"mk_opera": [
+"The Sydney Opera House!",
+null,
+null
+],
+"mk_colosseum": [
+"The Colosseum!",
+null,
+null
+],
+"mk_christ": [
+"Christ the Redeemer!",
+null,
+null
+],
+"mk_fuji": [
+"Mount Fuji!",
+null,
+null
+],
+"mk_parliament": [
+"The National Parliament House!",
+null,
+null
+],
+"sn_nebula": [
+"nebula!",
+null,
+null
+],
+"sn_galaxy": [
+"galaxy!",
+null,
+null
+],
+"sn_blackhole": [
+"black hole!",
+null,
+null
+],
+"sn_giant": [
+"red giant!",
+null,
+null
+],
+"sn_cluster": [
+"star cluster!",
+null,
+null
+],
+"sn_comet": [
+"comet!",
+null,
+null
+],
+"sn_asteroid": [
+"asteroid!",
+null,
+null
+],
+"sn_satellite": [
+"satellite!",
+null,
+null
+],
+"sn_station": [
+"space station!",
+null,
+null
+],
+"sf_nebula": [
+"A nebula is a cloud where stars are born.",
+null,
+null
+],
+"sf_galaxy": [
+"A galaxy has billions of stars. We live in one!",
+null,
+null
+],
+"sf_blackhole": [
+"A black hole pulls so hard that even light can not get out.",
+null,
+null
+],
+"sf_giant": [
+"An old star that grew very, very big.",
+null,
+null
+],
+"sf_cluster": [
+"A family of stars that were born together.",
+null,
+null
+],
+"sf_comet": [
+"A ball of ice and dust with a bright tail.",
+null,
+null
+],
+"sf_asteroid": [
+"A big rock that flies around the Sun.",
+null,
+null
+],
+"sf_satellite": [
+"It flies around Earth, and helps us talk and see the weather.",
+null,
+null
+],
+"sf_station": [
+"Astronauts live and work here.",
+null,
+null
+],
+"pn_mercury": [
+"Mercury!",
+null,
+null
+],
+"pn_venus": [
+"Venus!",
+null,
+null
+],
+"pn_earth": [
+"Earth!",
+null,
+null
+],
+"pn_mars": [
+"Mars!",
+null,
+null
+],
+"pn_jupiter": [
+"Jupiter!",
+null,
+null
+],
+"pn_saturn": [
+"Saturn!",
+null,
+null
+],
+"pn_uranus": [
+"Uranus!",
+null,
+null
+],
+"pn_neptune": [
+"Neptune!",
+null,
+null
+],
+"tl_go": [
+"Move the telescope. What is hiding in the dark?",
+null,
+null
+],
+"tl_win": [
+"You are a real space explorer!",
+null,
+null
+],
+"tl_which": [
+"Which one is the",
+null,
+null
+],
+"sl_go": [
+"How does a star live? Tap the pictures in order.",
+null,
+null
+],
+"sl_1": [
+"First, a cloud of gas and dust.",
+null,
+null
+],
+"sl_2": [
+"Then a bright star is born!",
+null,
+null
+],
+"sl_3": [
+"It gets old, and grows into a red giant.",
+null,
+null
+],
+"sl_4": [
+"At the end, a tiny white dwarf is left.",
+null,
+null
+],
+"sl_win": [
+"That takes billions of years!",
+null,
+null
+],
+"po_go": [
+"Put the planets in order. Start next to the Sun!",
+null,
+null
+],
+"po_yes": [
+"All the planets are in line!",
+null,
+null
+],
+"ct_go": [
+"Tap the stars in order. What picture is it?",
+null,
+null
+],
+"ct_two": [
+"Now count in twos!",
+null,
+null
+],
+"ct_yes": [
+"You made",
+null,
+null
+],
+"ct_dipper": [
+"the Big Dipper!",
+null,
+null
+],
+"ct_cassiopeia": [
+"Cassiopeia, the queen!",
+null,
+null
+],
+"ct_swan": [
+"the Swan!",
+null,
+null
+],
+"ct_lion": [
+"the Lion!",
+null,
+null
+],
+"ct_orion": [
+"Orion, the hunter!",
+null,
+null
+],
+"mn_new": [
+"new moon!",
+null,
+null
+],
+"mn_crescent": [
+"crescent moon!",
+null,
+null
+],
+"mn_half": [
+"half moon!",
+null,
+null
+],
+"mn_full": [
+"full moon!",
+null,
+null
+],
+"mf_new": [
+"Yes! We can not see its bright side.",
+null,
+null
+],
+"mf_crescent": [
+"Yes! It looks like a smile.",
+null,
+null
+],
+"mf_half": [
+"Yes! Half of it is bright.",
+null,
+null
+],
+"mf_full": [
+"Yes! It is big and round.",
+null,
+null
+],
+"cm_go": [
+"Everything is made of tiny atoms.",
+null,
+null
+],
+"cm_make": [
+"Let's make",
+null,
+null
+],
+"cm_no": [
+"We do not need that one now.",
+null,
+null
+],
+"cm_yes": [
+"You made",
+null,
+null
+],
+"ml_water": [
+"water!",
+null,
+null
+],
+"ml_oxygen": [
+"oxygen!",
+null,
+null
+],
+"ml_co2": [
+"carbon dioxide!",
+null,
+null
+],
+"ml_salt": [
+"salt!",
+null,
+null
+],
+"ml_hydrogen": [
+"hydrogen gas!",
+null,
+null
+],
+"ml_ammonia": [
+"ammonia!",
+null,
+null
+],
+"ml_methane": [
+"methane!",
+null,
+null
+],
+"mx_water": [
+"We drink it every day.",
+null,
+null
+],
+"mx_oxygen": [
+"We need it to breathe.",
+null,
+null
+],
+"mx_co2": [
+"It makes the bubbles in fizzy drinks.",
+null,
+null
+],
+"mx_salt": [
+"It makes our food tasty.",
+null,
+null
+],
+"mx_hydrogen": [
+"It is the lightest gas.",
+null,
+null
+],
+"mx_ammonia": [
+"It helps farmers feed their plants.",
+null,
+null
+],
+"mx_methane": [
+"Cows burp it out!",
+null,
+null
+],
+"at_H": [
+"Hydrogen!",
+null,
+null
+],
+"at_O": [
+"Oxygen!",
+null,
+null
+],
+"at_C": [
+"Carbon!",
+null,
+null
+],
+"at_N": [
+"Nitrogen!",
+null,
+null
+],
+"at_Na": [
+"Sodium!",
+null,
+null
+],
+"at_Cl": [
+"This is chlorine!",
+null,
+null
+],
+"el_H": [
+"hydrogen!",
+null,
+null
+],
+"el_He": [
+"helium!",
+null,
+null
+],
+"el_Li": [
+"lithium!",
+null,
+null
+],
+"el_C": [
+"carbon!",
+null,
+null
+],
+"el_N": [
+"nitrogen!",
+null,
+null
+],
+"el_O": [
+"oxygen!",
+null,
+null
+],
+"el_Ne": [
+"neon!",
+null,
+null
+],
+"ex_H": [
+"It is the smallest atom.",
+null,
+null
+],
+"ex_He": [
+"It makes balloons float.",
+null,
+null
+],
+"ex_Li": [
+"It is in batteries.",
+null,
+null
+],
+"ex_C": [
+"It is in every living thing.",
+null,
+null
+],
+"ex_N": [
+"Most of the air is made of it.",
+null,
+null
+],
+"ex_O": [
+"We breathe it in.",
+null,
+null
+],
+"ex_Ne": [
+"It glows in bright signs.",
+null,
+null
+],
+"ab_go": [
+"Let's build",
+null,
+null
+],
+"ab_need": [
+"Protons needed:",
+null,
+null
+],
+"ab_many": [
+"Too many! Take some away.",
+null,
+null
+],
+"ab_few": [
+"Not enough yet. Add more!",
+null,
+null
+],
+"ab_yes": [
+"You built",
+null,
+null
+],
+"pt_go": [
+"Pick two things, and mix them! What will happen?",
+null,
+null
+],
+"st_vinegar": [
+"Vinegar.",
+null,
+null
+],
+"st_soda": [
+"Baking soda.",
+null,
+null
+],
+"st_cabbage": [
+"Purple cabbage juice.",
+null,
+null
+],
+"st_oil": [
+"Oil.",
+null,
+null
+],
+"st_water": [
+"Water.",
+null,
+null
+],
+"pt_fizz": [
+"Fizz! They make lots of gas bubbles!",
+null,
+null
+],
+"pt_pink": [
+"Look! The purple juice turned pink!",
+null,
+null
+],
+"pt_teal": [
+"Wow! Now it is blue and green!",
+null,
+null
+],
+"pt_layers": [
+"Oil floats on water. They do not mix!",
+null,
+null
+],
+"pt_none": [
+"Nothing much happens. Try two others!",
+null,
+null
+],
+"pt_win": [
+"Great work, scientist! Always mix with a grown-up.",
+null,
+null
+],
+"hs_go": [
+"Slide to make it hot or cold!",
+null,
+null
+],
+"hs_ice": [
+"Make ice!",
+null,
+null
+],
+"hs_water": [
+"Make water!",
+null,
+null
+],
+"hs_steam": [
+"Make steam!",
+null,
+null
+],
+"hx_ice": [
+"Ice! The tiny bits hold on tight.",
+null,
+null
+],
+"hx_water": [
+"Water! The tiny bits slide around.",
+null,
+null
+],
+"hx_steam": [
+"Steam! The tiny bits fly away.",
+null,
+null
+],
+"hs_win": [
+"Ice, water and steam are all the same stuff!",
+null,
+null
+],
+"mt_go": [
+"Is it a solid, a liquid, or a gas?",
+null,
+null
+],
+"mt_solid": [
+"Yes! A solid keeps its shape.",
+null,
+null
+],
+"mt_liquid": [
+"Yes! A liquid can flow and pour.",
+null,
+null
+],
+"mt_gas": [
+"Yes! A gas spreads out everywhere.",
+null,
+null
+],
+"ms_solid": [
+"solid",
+null,
+null
+],
+"ms_liquid": [
+"liquid",
+null,
+null
+],
+"ms_gas": [
+"gas",
+null,
+null
+],
+"vo_1": [
+"Tap to push the hot magma up!",
+null,
+null
+],
+"vo_2": [
+"It is getting hotter and hotter!",
+null,
+null
+],
+"vo_3": [
+"Boom! Now it is called lava!",
+null,
+null
+],
+"vo_4": [
+"Shall we do it again?",
+null,
+null
+],
+"vo_5": [
+"Volcanoes make new land!",
+null,
+null
+],
+"mg_go": [
+"Will the magnet pull it?",
+null,
+null
+],
+"mg_pick": [
+"Which one will the magnet pull?",
+null,
+null
+],
+"mg_yes": [
+"Snap! It has iron in it.",
+null,
+null
+],
+"mg_no": [
+"Nope! It has no iron in it.",
+null,
+null
+],
+"gr_go": [
+"Let's grow a sunflower!",
+null,
+null
+],
+"gr_seed": [
+"What do we need first?",
+null,
+null
+],
+"gr_1": [
+"The seed goes into the soil.",
+null,
+null
+],
+"gr_2": [
+"Water wakes the seed up!",
+null,
+null
+],
+"gr_3": [
+"Sunlight helps it grow.",
+null,
+null
+],
+"gr_4": [
+"More water, please!",
+null,
+null
+],
+"gr_5": [
+"Look, a flower!",
+null,
+null
+],
+"gr_no": [
+"A plant can not eat that!",
+null,
+null
+],
+"gr_win": [
+"Plants need soil, water and sunlight.",
+null,
+null
+],
+"bq_heart": [
+"What pumps your blood?",
+null,
+null
+],
+"bq_brain": [
+"What do you think with?",
+null,
+null
+],
+"bq_lungs": [
+"What do you breathe with?",
+null,
+null
+],
+"bq_stomach": [
+"Where does your food go?",
+null,
+null
+],
+"bq_bone": [
+"What holds you up?",
+null,
+null
+],
+"bq_eye": [
+"What do you see with?",
+null,
+null
+],
+"bn_heart": [
+"Heart!",
+null,
+null
+],
+"bn_brain": [
+"Brain!",
+null,
+null
+],
+"bn_lungs": [
+"Lungs!",
+null,
+null
+],
+"bn_stomach": [
+"Stomach!",
+null,
+null
+],
+"bn_bone": [
+"Bones!",
+null,
+null
+],
+"bn_eye": [
+"An eye!",
+null,
+null
+],
+"bf_heart": [
+"The heart! It beats day and night.",
+null,
+null
+],
+"bf_brain": [
+"The brain! It is the boss of your body.",
+null,
+null
+],
+"bf_lungs": [
+"The lungs! They fill up with air.",
+null,
+null
+],
+"bf_stomach": [
+"The stomach! It mashes up your food.",
+null,
+null
+],
+"bf_bone": [
+"The bones! You have about two hundred.",
+null,
+null
+],
+"bf_eye": [
+"The eyes! They catch the light.",
+null,
+null
+],
+"dn_go": [
+"The Sun shines on one half of the Earth. Turn it!",
+null,
+null
+],
+"dn_day": [
+"Make it day in",
+null,
+null
+],
+"dn_night": [
+"Make it night in",
+null,
+null
+],
+"dn_isday": [
+"Good morning!",
+null,
+null
+],
+"dn_isnight": [
+"Good night!",
+null,
+null
+],
+"dn_why": [
+"The Earth turns, and gives us day and night.",
+null,
+null
+],
+"sd_go": [
+"Move the toy. Make its shadow fit!",
+null,
+null
+],
+"sd_big": [
+"Now make a big shadow!",
+null,
+null
+],
+"sd_small": [
+"Now make a small shadow!",
+null,
+null
+],
+"sd_yes": [
+"It fits!",
+null,
+null
+],
+"sd_why": [
+"Near the light, the shadow is big!",
+null,
+null
+],
+"we_sunny": [
+"Put on your sunglasses!",
+null,
+null
+],
+"we_rainy": [
+"Drip, drop! Take your umbrella!",
+null,
+null
+],
+"we_snowy": [
+"Brrr! Let's build a snowman!",
+null,
+null
+],
+"we_windy": [
+"Whoosh! Hold on to your hat!",
+null,
+null
+],
+"we_stormy": [
+"Crash! Boom! Stay inside!",
+null,
+null
+],
+"wn_sunny": [
+"Sunny weather!",
+null,
+null
+],
+"wn_rainy": [
+"Rainy weather!",
+null,
+null
+],
+"wn_snowy": [
+"Snowy weather!",
+null,
+null
+],
+"wn_windy": [
+"Windy weather!",
+null,
+null
+],
+"wn_stormy": [
+"Stormy weather!",
+null,
+null
+],
+"tq7": [
+"The Dinosaur Time Machine.",
+"[excited]",
+null
+],
+"g1": [
+"Nila and Moss have a time machine!",
+"[excited]",
+null
+],
+"g2": [
+"Back, back, back they go. Millions of years!",
+"[building excitement]",
+null
+],
+"g3": [
+"Crack! An egg opens. Hello, little Dot!",
+"[amazed]",
+null
+],
+"g4": [
+"Here comes Brachiosaurus. So tall!",
+"[in awe]",
+null
+],
+"g5": [
+"Stegosaurus has plates. Ankylosaurus has a club!",
+"[excited]",
+null
+],
+"g6": [
+"Stomp! Stomp! Stomp! It is T-Rex!",
+"[gasps]",
+null
+],
+"g7": [
+"Phew! He only wants a fish.",
+"[giggles]",
+null
+],
+"g8": [
+"Flying reptiles sail across the evening sky.",
+"[in wonder]",
+null
+],
+"g9": [
+"Bye bye, Dot! Time to go home.",
+"[warmly]",
+null
+],
+"g10": [
+"Did you know? Birds are living dinosaurs!",
+"[mischievously]",
+null
+],
+"tq8": [
+"How a Star Is Born.",
+"[excited]",
+null
+],
+"h1": [
+"Far away floats a cloud of gas and dust.",
+"[in wonder]",
+null
+],
+"h2": [
+"The cloud pulls itself in, tighter and tighter.",
+"[building excitement]",
+null
+],
+"h3": [
+"It gets hot, hotter, and whoosh! A star!",
+"[amazed]",
+null
+],
+"h4": [
+"Our Sun is a star. It keeps us warm.",
+"[warmly]",
+null
+],
+"h5": [
+"When a star gets old, it grows huge and red.",
+"[in awe]",
+null
+],
+"h6": [
+"Then it leaves a small white star behind.",
+"[softly]",
+null
+],
+"h7": [
+"The biggest stars can become black holes!",
+"[whispers]",
+null
+],
+"h8": [
+"Billions of stars together make a galaxy!",
+"[in wonder]",
+null
+],
+"tq9": [
+"The Atom Party.",
+"[excited]",
+null
+],
+"i1": [
+"Welcome to the atom party! Atoms are very tiny.",
+"[excited]",
+null
+],
+"i2": [
+"Here are two hydrogens. They love to dance.",
+"[playfully]",
+null
+],
+"i3": [
+"Here comes oxygen, big and red!",
+"[excited]",
+null
+],
+"i4": [
+"They hold hands, and pop! They make water!",
+"[amazed]",
+null
+],
+"i5": [
+"Every drop of water is full of them.",
+"[happily]",
+null
+],
+"i6": [
+"Carbon and two oxygens make fizzy bubbles!",
+"[giggles]",
+null
+],
+"i7": [
+"Sodium and chlorine make salt for your chips.",
+"[playfully]",
+null
+],
+"i8": [
+"You are made of atoms too!",
+"[in wonder]",
+null
+],
+"tq10": [
+"Around the World.",
+"[excited]",
+null
+],
+"j1": [
+"Up we go! Let's fly around the world.",
+"[excited]",
+null
+],
+"j2": [
+"In India we see the shiny white Taj Mahal.",
+"[amazed]",
+null
+],
+"j3": [
+"In China we walk on the Great Wall.",
+"[in awe]",
+null
+],
+"j4": [
+"Boing, boing! Kangaroos hop in Australia.",
+"[playfully]",
+null
+],
+"j5": [
+"In Kenya we meet elephants and lions.",
+"[excited]",
+null
+],
+"j6": [
+"The Pyramids in Egypt are very, very old.",
+"[in wonder]",
+null
+],
+"j7": [
+"In France we climb the Eiffel Tower.",
+"[happily]",
+null
+],
+"j8": [
+"Hello, Statue of Liberty, in the USA!",
+"[excited]",
+null
+],
+"j9": [
+"One big round world, and we all share it.",
+"[warmly]",
+null
+],
+"tq11": [
+"Momo and the Ten Mangoes.",
+"[excited]",
+null
+],
+"k1": [
+"Ten yellow mangoes sit on a shelf.",
+"[playfully]",
+null
+],
+"k2": [
+"Momo takes one. Now there are nine.",
+"[mischievously]",
+null
+],
+"k3": [
+"Momo takes two. Now there are seven.",
+"[giggles]",
+null
+],
+"k4": [
+"Momo takes three. Now there are four!",
+"[surprised]",
+null
+],
+"k5": [
+"Momo takes four. Now there are none!",
+"[gasps]",
+null
+],
+"k6": [
+"Zero mangoes, and one very full tummy.",
+"[laughs]",
+null
+],
+"k7": [
+"Next time, let's share, says Tamu.",
+"[warmly]",
+null
+],
+"k8": [
+"Momo plants a seed. More mangoes for everyone!",
+"[cheering]",
+null
+],
+"tq12": [
+"A Trip Inside Rafi.",
+"[excited]",
+null
+],
+"o1": [
+"Let's get tiny, and look inside Rafi!",
+"[excited]",
+null
+],
+"o2": [
+"Boom, boom! The heart pumps blood all day.",
+"[amazed]",
+null
+],
+"o3": [
+"In and out. The lungs fill up with air.",
+"[softly]",
+null
+],
+"o4": [
+"Squish, squash! The stomach mashes the food.",
+"[giggles]",
+null
+],
+"o5": [
+"The brain thinks, dreams and remembers.",
+"[in wonder]",
+null
+],
+"o6": [
+"Strong bones hold him up.",
+"[playfully]",
+null
+],
+"o7": [
+"All together, they help him run and play!",
+"[excited]",
+null
+],
+"o8": [
+"Your body is amazing. Take good care of it!",
+"[warmly]",
+null
+],
+"tq13": [
+"The Volcano Wakes Up.",
+"[excited]",
+null
+],
+"u1": [
+"This green mountain is a sleeping volcano.",
+"[softly]",
+null
+],
+"u2": [
+"Deep below, the rock is so hot that it melts.",
+"[whispers]",
+null
+],
+"u3": [
+"The hot rock is called magma. Up it comes!",
+"[building excitement]",
+null
+],
+"u4": [
+"Rumble, rumble! The ground shakes.",
+"[worried]",
+null
+],
+"u5": [
+"Boom! Out comes the lava, bright and hot!",
+"[amazed]",
+null
+],
+"u6": [
+"The lava cools down, and turns into new rock.",
+"[softly]",
+null
+],
+"u7": [
+"One day, flowers grow there again.",
+"[happily]",
+null
+]
+}

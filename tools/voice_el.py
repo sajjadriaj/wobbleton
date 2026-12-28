@@ -91,12 +91,18 @@ def mood(who, t):
     return '[' + ACTOR[who][1] + (', excited' if '!' in t else ', curious' if '?' in t else '') + ']'
 ALIAS = {'neela': 'nila', 'nyla': 'nila', 'mos': 'moss', 'raffi': 'rafi', 'rafy': 'rafi', 'tammo': 'tamu', 'tamo': 'tamu', 'tammoo': 'tamu', 'tamoo': 'tamu', 'merk': 'murk', 'hatty': 'hati', 'hattie': 'hati', 'heidi': 'hati', 'mummy': 'mommy', 'colour': 'color', 'colours': 'colors', 'grey': 'gray', 'okay': 'ok'}
 KEY = os.environ.get('ELEVENLABS_API_KEY') or next(l.split('=', 1)[1].strip().strip('"\'') for l in open(os.path.expanduser('~/workspace/nanoclaw/.env')) if l.startswith('ELEVENLABS_API_KEY='))
-used = 0
-def speak(text, voice, model):
-    global used
-    body = json.dumps(dict(text=text, model_id=model, voice_settings=dict(stability=.5, similarity_boost=.75))).encode()
+used = 0; spent = 0; CAP = int(os.environ.get('CAP', 16500)) # credits this run may use
+L7 = json.load(open(R + '/tools/lines7.json')) # version 7: {id: [text, how to say it, who]}; plain lines use the half-price model
+lock2 = threading.Lock()
+def speak(text, voice, model, speed=1):
+    global used, spent
+    body = json.dumps(dict(text=text, model_id=model, voice_settings=dict(stability=.5, similarity_boost=.75, **({'speed': speed} if speed != 1 else {})))).encode()
     for n in range(8):
-        try: mp3 = urllib.request.urlopen(urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{voice}?output_format=mp3_44100_128', data=body, headers={'xi-api-key': KEY, 'Content-Type': 'application/json'}), timeout=60).read(); break
+        if spent > CAP: raise SystemExit(f'stopped at {spent} credits')
+        try:
+            r = urllib.request.urlopen(urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{voice}?output_format=mp3_44100_128', data=body, headers={'xi-api-key': KEY, 'Content-Type': 'application/json'}), timeout=60); mp3 = r.read()
+            with lock2: spent += int(float(r.headers.get('character-cost') or len(text)))
+            break
         except urllib.error.HTTPError as e:
             if e.code not in (429, 500, 502, 503): raise SystemExit(f'ElevenLabs said {e.code}: ' + e.read()[:200].decode('utf8', 'replace'))
             time.sleep(1.5 + n)
@@ -127,7 +133,25 @@ def tell(k, who, text):
     if len(ws) == len(text.split()): e['w'] = [round(max(0, w.start - .5) * z, 2) for w in ws]
     new[k] = e
 bad = []; new = {}; digits = {str(i): norm(num(i)) for i in range(101)}
+NAMES = re.compile('(dn|cn|mk|el|sn|pn|cc|oc|at|ml|ct|an)_') # hard names: Whisper often spells them differently, so one take
+def seven(k):
+    text, note, _ = L7[k]; slow = k[:2] in ('ra', 'rs', 'rk'); note = None if slow else note; h = hashlib.sha1((text + str(note) + ' slow' * slow).encode()).hexdigest()[:10]; f = f'{OUT}/{k}.mp3'
+    if old.get(k, {}).get('h') == h and os.path.exists(f): new[k] = old[k]; return
+    same = lambda s: [ALIAS.get(z, z) for y in norm(s) for z in digits.get(y, [y])]; want = same(text); best = None
+    for _ in range(int(os.environ.get('TAKES', 0)) or (1 if NAMES.match(k) else 2)):
+        a, sr = speak((note + ' ' if note else '') + text, JESS, 'eleven_v3' if note else 'eleven_turbo_v2_5', .75 if slow else 1); a = trim(a); ws = hear(a); heard = ' '.join(w.word.strip() for w in ws); miss = len(set(want) ^ set(same(heard))) + (len(a) / sr > 2.5 + len(text) * .13) * 9
+        if best is None or miss < best[0]: best = (miss, a, sr, ws, heard)
+        if miss <= (0 if k[0] == 'r' else 2 if len(want) > 4 else 1): break
+    miss, a, sr, ws, heard = best; a = a / np.abs(a).max() * .85; e = dict(h=h, d=round(len(a) / sr, 2))
+    if miss: bad.append((k, text, heard))
+    if k[:2] in ('ra', 'rs', 'rk') or k[0] in 'ghijkou':
+        words = text.split()
+        if len(ws) == len(words): e['w'] = [round(max(0, w.start - .5), 2) for w in ws]
+        else: # Whisper split it differently: share the time by word length
+            n = [len(w) + 2 for w in words]; e['w'] = [round(e['d'] * .95 * sum(n[:i]) / sum(n), 2) for i in range(len(n))]; bad.append((k, 'word times guessed', heard))
+    wav = f'/dev/shm/wobel_{k}.wav'; sf.write(wav, a, sr); subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', wav, '-ac', '1', '-ar', '24000', '-b:a', '56k', f], check=True); os.remove(wav); new[k] = e
 def record(k, text):
+    if k in L7: return seven(k)
     if k in SAGA: return tell(k, SAGA[k][0], text)
     mum = k in M; short = not mum and (k[1:2] == '_' and k[0] in 'nlwvcq' or k[0] == 'n' and k[1:].isdigit()); note = '[giggles] [silly voice]' if mum else ACT.get(k, '[cheerfully]'); voice = LAURA if mum else CAST.get(k, JESS)
     h = hashlib.sha1((text + note + voice).encode()).hexdigest()[:10]; f = f'{OUT}/{k}.mp3'
@@ -147,15 +171,16 @@ def record(k, text):
     if miss: bad.append((k, text, heard))
     if k[0] in 'zsafp' and k[1:].isdigit() and len(ws) == len(text.split()): e['w'] = [round(max(0, w.start - .5), 2) for w in ws]
     wav = f'/dev/shm/wobel_{k}.wav'; sf.write(wav, a, sr); subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', wav, '-ac', '1', '-ar', '24000', '-b:a', '64k', f], check=True); os.remove(wav); new[k] = e
-todo = {**L, **M}; only = os.environ.get('ONLY'); todo = {k: v for k, v in todo.items() if not only or k in only.split(',')}
-with cf.ThreadPoolExecutor(2) as pool:
+todo = {**L, **M, **{k: v[0] for k, v in L7.items()}}; only = os.environ.get('ONLY'); todo = {k: v for k, v in todo.items() if not only or k in only.split(',') or only == '7' and k in L7} # ONLY=7: just version 7
+with cf.ThreadPoolExecutor(4) as pool:
     try:
         for n, r in enumerate(cf.as_completed([pool.submit(record, k, t) for k, t in todo.items()])):
             r.result()
             if n % 20 == 19: json.dump({**old, **new}, open(DB, 'w'), indent=0)
-            if n % 40 == 39: print(n + 1, 'done', used, 'characters', flush=True)
+            if n % 40 == 39: print(n + 1, 'done', used, 'characters', spent, 'credits', flush=True)
     except BaseException: pool.shutdown(cancel_futures=True); raise
     finally: json.dump({**old, **new}, open(DB, 'w'), indent=0)
-js = {k: ({'t': todo[k], 'd': new[k]['d'], **({'w': new[k]['w']} if 'w' in new[k] else {})}) for k in todo}
+base = open(R + '/web/lines.js').read(); js = json.loads(base[base.index('{'):base.rindex('}') + 1]) # lines not in this run stay as they are
+js.update({k: ({'t': todo[k], 'd': new[k]['d'], **({'w': new[k]['w']} if 'w' in new[k] else {})}) for k in todo})
 open(TO + '/lines.js', 'w').write('var LINES=' + json.dumps(js, separators=(',', ':')) + ';\n')
-print(len(new), 'lines;', used, 'characters used; heard differently:', len(bad)); [print(' ', *b, sep=' | ') for b in bad]
+print(len(new), 'lines;', used, 'characters used;', spent, 'credits; heard differently:', len(bad)); [print(' ', *b, sep=' | ') for b in bad]

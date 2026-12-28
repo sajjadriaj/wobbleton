@@ -1,6 +1,6 @@
 """Cuts the painted pose sheets (art-src/*.png, six per sheet on magenta) into web/paint/*.webp and writes web/poses.js.
-Run: python3 tools/cut.py"""
-import json, os
+Run: python3 tools/cut.py [only these sheets or backdrops ...]"""
+import json, os, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 from scipy.spatial import ConvexHull
@@ -12,9 +12,12 @@ SHEETS = dict(boing='stand wave squash jump talk think', rafi='stand talk walk c
  planets1='sun earth moon mars jupiter saturn', planets2='mercury venus uranus neptune hive cloud', sea='orange purple teal yellow angler coral',
  animals='turtle dolphin octopus whale squid jellyfish', extras='monkey deer crab bee flower egg', train='engine wagon0 wagon1 wagon2 plate tray',
  friends1='luma bolt murk lumajoy boltjoy murkjoy', friends2='boom fizz keeper boomjoy fizzjoy keeperjoy', friends3='momo olo bina momojoy olojoy binajoy', friends4='kumi hati dolly kumijoy hatijoy dollyjoy',
- props1='p-seed p-rock p-gear p-crystal p-lantern p-toolbox', props2='p-boulder p-log p-raft p-mango p-flute p-lily', ui1='ui-wood ui-label ui-ribbon ui-medal ui-lock ui-tick', ui2='ui-home ui-back ui-next ui-play ui-pause ui-ear', ui3='ui-again ui-book ui-music ui-star ui-cog ui-heart')
-PLAIN = ('smalls', 'things', 'planets1', 'planets2', 'sea', 'animals', 'extras', 'train', 'friends1', 'friends2', 'friends3', 'friends4', 'props1', 'props2', 'ui1', 'ui2', 'ui3')  # sheets whose pictures keep their own names
-TALL = dict(planets1=480, planets2=400, sea=230, things=360, animals=330, extras=330, train=300, props1=260, props2=300, ui1=300, ui2=150, ui3=150)  # tallest pose in the file, in pixels (430 otherwise)
+ props1='p-seed p-rock p-gear p-crystal p-lantern p-toolbox', props2='p-boulder p-log p-raft p-mango p-flute p-lily', ui1='ui-wood ui-label ui-ribbon ui-medal ui-lock ui-tick', ui2='ui-home ui-back ui-next ui-play ui-pause ui-ear', ui3='ui-again ui-book ui-music ui-star ui-cog ui-heart',
+ dino1='trex trike stego brachio raptor ankylo', dino2='spino para ptera dot dotjoy dotegg', bones='b-trex b-trike b-stego ammonite brush dinoegg', animals2='kangaroo panda penguin polarbear elephant llama', marks1='m-eiffel m-pyramid m-taj m-wall m-liberty m-bigben', marks2='m-opera m-colosseum m-christ m-fuji m-parliament plane',
+ atoms='a-h a-o a-c a-n a-na a-cl', lab='l-flask l-beaker l-tube l-sack l-bottle l-burner', nature='magnet can pot sunflower volcano torch', metals='clip nail spoon block rubberduck marble', body='o-heart o-brain o-lungs o-stomach o-bone o-eye', space3='asteroid satellite telescope station rover helmet')
+NEW = ('dino1', 'dino2', 'bones', 'animals2', 'marks1', 'marks2', 'atoms', 'lab', 'nature', 'metals', 'body', 'space3'); ONLY = sys.argv[1:]
+PLAIN = ('smalls', 'things', 'planets1', 'planets2', 'sea', 'animals', 'extras', 'train', 'friends1', 'friends2', 'friends3', 'friends4', 'props1', 'props2', 'ui1', 'ui2', 'ui3') + NEW  # sheets whose pictures keep their own names
+TALL = dict(planets1=480, planets2=400, sea=230, things=360, animals=330, extras=330, train=300, props1=260, props2=300, ui1=300, ui2=150, ui3=150, dino1=380, dino2=300, bones=300, animals2=300, marks1=330, marks2=300, atoms=200, lab=260, nature=290, metals=200, body=260, space3=260)  # tallest pose in the file, in pixels (430 otherwise)
 def key(im, all_pink):
     a = np.asarray(im.convert('RGBA')).astype('float32')
     if a[4, 4, 3] < 40: return a
@@ -76,7 +79,7 @@ def walk(sheet, meta):
         if sheet == 'mumbles':
             for n in range(5): save(im if n == 0 else tint(im, n), f'mumbles-walk{n}{i}', meta, top)
         else: save(im, f'{sheet}-walk{i}', meta, top)
-meta = {}
+meta = json.loads(open(R + '/web/poses.js').read()[10:-2]) if ONLY else {}
 def cut_sheet(item):
     sheet, names = item; meta = {}
     if not os.path.exists(IN + sheet + '.png'): print('no sheet yet:', sheet); return meta
@@ -105,13 +108,20 @@ def cut_sheet(item):
     walk(sheet, meta); return meta
 from concurrent.futures import ProcessPoolExecutor
 with ProcessPoolExecutor(4) as pool:
-    for m in pool.map(cut_sheet, SHEETS.items()): meta.update(m)
-for b in 'forest space ocean hills evening village home mountain shore'.split():
+    for m in pool.map(cut_sheet, [z for z in SHEETS.items() if not ONLY or z[0] in ONLY]): meta.update(m)
+for b in 'forest space ocean hills evening village home mountain shore home2'.split():
+    if ONLY and 'bg-' + b not in ONLY: continue
     if not os.path.exists(IN + 'bg-' + b + '.png'): print('no background yet:', b); continue
     i = Image.open(IN + 'bg-' + b + '.png').convert('RGB'); i.save(OUT + 'bg-' + b + '.webp', quality=84, method=4); meta['bg-' + b] = i.size
 # story backdrops: far-*, loaded only while they are on the screen
-for b in 'moon mars jupiter saturn uranus neptune murk lighthouse canyon honey mud nightwood cave cliffs spring waterfall mapspace mapforest'.split():
+for b in 'moon mars jupiter saturn uranus neptune murk lighthouse canyon honey mud nightwood cave cliffs spring waterfall mapspace mapforest dino dig lab library sky cretaceous garden volcano'.split():
+    if ONLY and 'bg-' + b not in ONLY: continue
     i = Image.open(IN + 'bg-' + b + '.png').convert('RGB'); i.save(OUT + 'far-' + b + '.webp', quality=80, method=4); meta['far-' + b] = i.size
+    if b in ('dino', 'dig', 'lab', 'library', 'sky', 'cretaceous', 'garden', 'volcano'): t = i.resize((480, 320), Image.LANCZOS); t.save(OUT + 'th-' + b + '.webp', quality=82, method=4); meta['th-' + b] = t.size  # small ones for the cards
+# deep space: glowing things on black, laid over the sky with the 'screen' rule
+if not ONLY or 'space2' in ONLY:
+    i = Image.open(IN + 'space2.png').convert('RGB'); w, h = i.width // 3, i.height // 2
+    for n, b in enumerate('s-nebula s-galaxy s-hole s-giant s-dwarf s-cluster'.split()): z = i.crop((n % 3 * w, n // 3 * h, n % 3 * w + w, n // 3 * h + h)); a = np.asarray(z).astype('float32'); yy, xx = np.mgrid[-1:1:h * 1j, -1:1:w * 1j]; a = np.clip(a - 7, 0, 255) * np.clip((1 - np.maximum(abs(xx), abs(yy))) * 12, 0, 1)[..., None]; save(Image.fromarray(a.astype('uint8')).resize((420, round(420 * h / w)), Image.LANCZOS), b, meta)
 a = key(Image.open(IN + 'logo.png'), False); ys, xs = np.where(a[..., 3] > 60); i = Image.fromarray(a[ys.min():ys.max() + 1, xs.min():xs.max() + 1].astype('uint8'), 'RGBA'); i = i.resize((900, round(900 * i.height / i.width)), Image.LANCZOS); i.save(OUT + 'logo.webp', quality=88, method=4); meta['logo'] = i.size
 if os.path.exists(IN + 'bg-space.png'):  # the ground on its own, so other planets can tint it
     i = Image.open(IN + 'bg-space.png').convert('RGB'); a = np.asarray(i).astype('float32'); lum = a[..., 1]; g = lum > 95; g[:int(a.shape[0] * .62)] = False; lab, n = nd.label(g); g = nd.binary_fill_holes(lab == lab[-8, a.shape[1] // 2])
