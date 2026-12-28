@@ -1,7 +1,10 @@
 'use strict';
 /* The painted cast and worlds. Each function here replaces the simple drawing of the same name in cast.js, scenery.js, maths.js or adventures.js, so the games need no changes.
    Pictures: web/paint (cut from art-src by tools/cut.py). POSES holds their sizes. */
-const ART = {}, artReady = Promise.all(Object.keys(POSES).filter(n => n.indexOf('far-')).map(n => new Promise(ok => { const im = ART[n] = new Image(); im.onload = ok; im.onerror = () => { console.error('no painting ' + n); ok(); }; im.src = 'paint/' + n + '.webp'; })));
+/** On the website all paintings come in one file (window.PACK, made by tools/publish.sh). In the app, or if that file fails, each comes by itself. */
+const pack = window.PACK ? fetch(PACK.url).then(r => { if (!r.ok) throw new Error('no pack'); return r.blob(); }).catch(e => { console.error(String(e)); return null; }) : null;
+const painting = (n, im) => { const one = 'paint/' + n + '.webp', p = pack && PACK.at[n]; if (p) pack.then(b => { im.src = b ? URL.createObjectURL(b.slice(p[0], p[1], 'image/webp')) : one; }); else im.src = one; };
+const ART = {}, artReady = Promise.all(Object.keys(POSES).filter(n => n.indexOf('far-')).map(n => new Promise(ok => { const im = ART[n] = new Image(); im.onload = ok; im.onerror = () => { console.error('no painting ' + n); ok(); }; painting(n, im); })));
 /** Eyes closed for a blink, each character at its own times. */
 const seeds = {}, lids = n => { const q = seeds[n] || (seeds[n] = 2.7 + n.split('').reduce((a, ch) => a * 31 + ch.charCodeAt(0) | 0, 7) % 97 / 60), t = time % (q + 2.9); return t < .13 || t > q && t < q + .13; };
 let flap = false; // the character being painted has its mouth shut right now
