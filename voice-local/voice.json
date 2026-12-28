@@ -1,0 +1,7479 @@
+{
+"Sfzj7xs": {
+"t": "Good morning, Juno! Listen to that hum. Sixty years, and never a cough.",
+"d": 5.98,
+"who": "c",
+"miss": 1,
+"heard": "Good morning Juno, listen to that hum, 60 years and never a cough.",
+"w": [
+0.0,
+0.24,
+0.74,
+1.8,
+2.1,
+2.36,
+2.56,
+3.36,
+3.72,
+4.3,
+4.76,
+5.12,
+5.34
+]
+},
+"S1goxy7b": {
+"t": "Ha! Four questions before breakfast. You are a real scientist.",
+"d": 4.37,
+"who": "c",
+"miss": 2,
+"heard": "Ah, four questions before breakfast. You are a real scientist.",
+"w": [
+0.0,
+0.52,
+0.82,
+1.24,
+1.6,
+2.38,
+2.64,
+2.88,
+3.02,
+3.4
+]
+},
+"S1n3n2mi": {
+"t": "Oh dear. In sixty years, it has never been this quiet.",
+"d": 5.24,
+"who": "c",
+"miss": 1,
+"heard": "Oh dear. In 60 years, it has never been this quiet.",
+"w": [
+0.0,
+0.36,
+1.46,
+1.66,
+2.14,
+2.98,
+3.1,
+3.24,
+3.54,
+4.0,
+4.36
+]
+},
+"Sq5io39": {
+"t": "It runs on six sparks. Light, push, water, life, zap and sound. All six have gone out!",
+"d": 8.44,
+"who": "c",
+"miss": 0,
+"heard": "It runs on six sparks. Light, push, water, life, zap and sound. All six have gone out.",
+"w": [
+0.0,
+0.14,
+0.66,
+1.08,
+1.62,
+2.82,
+3.36,
+4.02,
+4.54,
+5.14,
+5.38,
+5.66,
+6.48,
+6.82,
+7.26,
+7.56,
+7.82
+]
+},
+"S1nnpc8s": {
+"t": "Inside? The doors are as small as a button!",
+"d": 3.32,
+"who": "c",
+"miss": 0,
+"heard": "Inside, the doors are as small as a button.",
+"w": [
+0.0,
+1.04,
+1.26,
+1.7,
+1.96,
+2.1,
+2.38,
+2.64,
+2.72
+]
+},
+"Srqbyvd": {
+"t": "But I do have this. My shrinking whistle. It has not been used since I lost my hat.",
+"d": 7.96,
+"who": "c",
+"miss": 0,
+"heard": "but I do have this. My shrinking whistle. It has not been used since I lost my hat.",
+"w": [
+0.0,
+0.24,
+0.62,
+1.12,
+1.8,
+3.04,
+3.32,
+3.86,
+4.9,
+5.06,
+5.2,
+5.42,
+5.68,
+6.16,
+6.52,
+6.72,
+7.08,
+7.36
+]
+},
+"Sqi5nbu": {
+"t": "I do not know. What do we do when we do not know?",
+"d": 3.8,
+"who": "c",
+"miss": 0,
+"heard": "I do not know. What do we do when we do not know?",
+"w": [
+0.0,
+0.14,
+0.36,
+0.62,
+1.34,
+1.58,
+1.8,
+1.94,
+2.3,
+2.6,
+2.8,
+2.98,
+3.22
+]
+},
+"S1mfoiml": {
+"t": "What do you think will happen?",
+"d": 2.06,
+"who": "c",
+"miss": 0,
+"heard": "What do you think will happen?",
+"w": [
+0.0,
+0.2,
+0.48,
+0.72,
+1.1,
+1.38
+]
+},
+"S9rn4iy": {
+"t": "Now we know. That is what a test is for.",
+"d": 4.24,
+"who": "c",
+"miss": 0,
+"heard": "Now we know. That is what a test is for.",
+"w": [
+0.0,
+0.38,
+0.9,
+1.9,
+2.32,
+2.78,
+3.0,
+3.12,
+3.46,
+3.72
+]
+},
+"Stcw9kd": {
+"t": "What do you remember? How many sparks have gone out?",
+"d": 4.01,
+"who": "c",
+"miss": 0,
+"heard": "What do you remember? How many sparks have gone out?",
+"w": [
+0.0,
+0.18,
+0.4,
+0.54,
+1.68,
+1.92,
+2.2,
+2.84,
+3.16,
+3.42
+]
+},
+"S1m4rxdx": {
+"t": "What do you remember? What did we find in the dust?",
+"d": 3.78,
+"who": "c",
+"miss": 0,
+"heard": "What do you remember? What did we find in the dust?",
+"w": [
+0.0,
+0.2,
+0.42,
+0.54,
+1.6,
+1.82,
+2.02,
+2.18,
+2.6,
+2.88,
+3.0
+]
+},
+"S9dxlg2": {
+"t": "You see a thing when light jumps off it, and into your eyes. No light, no nose!",
+"d": 6.35,
+"who": "c",
+"miss": 0,
+"heard": "You see a thing when light jumps off it and into your eyes, no light, no nose.",
+"w": [
+0.0,
+0.22,
+0.62,
+0.82,
+1.14,
+1.46,
+1.78,
+2.14,
+2.52,
+2.72,
+3.02,
+3.3,
+3.5,
+4.36,
+4.58,
+5.28,
+5.52
+]
+},
+"S1c2yvfz": {
+"t": "Science ears on! Listen for what light does when it hits a mirror.",
+"d": 5.12,
+"who": "c",
+"miss": 2,
+"heard": "Science ears on, listen for what like does when it hits a mirror.",
+"w": [
+0.0,
+0.66,
+1.44,
+2.34,
+2.66,
+3.02,
+3.2,
+3.44,
+3.8,
+4.06,
+4.2,
+4.4,
+4.58
+]
+},
+"S2sd9dw": {
+"t": "Light always goes straight on. Until it hits a mirror. Then it bounces off!",
+"d": 7.52,
+"who": "c",
+"miss": 0,
+"heard": "Light always goes straight on, until it hits a mirror, then it bounces off.",
+"w": [
+0.0,
+0.46,
+1.2,
+1.68,
+2.2,
+3.06,
+3.48,
+3.92,
+4.3,
+4.6,
+5.44,
+5.78,
+6.18,
+6.76
+]
+},
+"S19bem3q": {
+"t": "Hee hee! There is a fish on my head, and I am not even wet.",
+"d": 5.99,
+"who": "c",
+"miss": 0,
+"heard": "Hee hee, there is a fish on my head, and I am not even wet.",
+"w": [
+0.0,
+0.26,
+1.3,
+1.56,
+1.76,
+1.88,
+2.26,
+2.48,
+2.76,
+3.56,
+3.72,
+4.04,
+4.24,
+4.6,
+5.12
+]
+},
+"Sq42e25": {
+"t": "Science question! What does light do when it hits a mirror?",
+"d": 4.02,
+"who": "c",
+"miss": 0,
+"heard": "Science question, what does light do when it hits a mirror?",
+"w": [
+0.0,
+0.6,
+1.68,
+1.86,
+2.08,
+2.4,
+2.76,
+2.98,
+3.1,
+3.28,
+3.42
+]
+},
+"S1wedaj4": {
+"t": "What do you remember? What did we find under the window?",
+"d": 3.88,
+"who": "c",
+"miss": 0,
+"heard": "What do you remember? What did we find under the window?",
+"w": [
+0.0,
+0.2,
+0.4,
+0.52,
+1.52,
+1.76,
+1.96,
+2.12,
+2.62,
+3.0,
+3.18
+]
+},
+"Sgarch8": {
+"t": "A push is called a force. That wheel needs a bigger force than one Juno.",
+"d": 5.6,
+"who": "c",
+"miss": 0,
+"heard": "A push is called a force. That wheel needs a bigger force than one Juno.",
+"w": [
+0.0,
+0.12,
+0.52,
+0.82,
+1.18,
+1.38,
+2.3,
+2.44,
+2.74,
+3.26,
+3.44,
+3.7,
+4.26,
+4.52,
+4.78
+]
+},
+"S10i7of8": {
+"t": "Science ears on! Listen for the trick that makes a small push strong.",
+"d": 6.42,
+"who": "c",
+"miss": 0,
+"heard": "Science Ears On Listen for the trick that makes a small push strong.",
+"w": [
+0.0,
+0.66,
+1.54,
+2.0,
+2.84,
+3.24,
+3.42,
+3.78,
+4.12,
+4.34,
+4.58,
+4.94,
+5.36
+]
+},
+"S1iozedl": {
+"t": "A lever! The robot is right. Push far from the middle, and a small push turns into a big one!",
+"d": 7.06,
+"who": "c",
+"miss": 0,
+"heard": "A lever the robot is right push far from the middle and a small push turns into a big one",
+"w": [
+0.0,
+0.16,
+0.54,
+1.14,
+1.52,
+1.8,
+2.12,
+2.76,
+3.24,
+3.5,
+3.64,
+3.96,
+4.38,
+4.52,
+4.86,
+5.26,
+5.62,
+6.0,
+6.24,
+6.56
+]
+},
+"Ssjbw41": {
+"t": "Science question! Where do you push a lever, to make it strong?",
+"d": 4.99,
+"who": "c",
+"miss": 0,
+"heard": "Science question, where do you push a lever to make it strong?",
+"w": [
+0.0,
+0.68,
+1.78,
+2.14,
+2.48,
+2.66,
+3.02,
+3.2,
+3.5,
+3.82,
+4.18,
+4.32
+]
+},
+"S1ox7tg4": {
+"t": "What do you remember? What does Tik look like?",
+"d": 3.61,
+"who": "c",
+"miss": 2,
+"heard": "What do you remember? What does Teek look like?",
+"w": [
+0.0,
+0.22,
+0.52,
+0.82,
+1.86,
+2.0,
+2.32,
+2.8,
+3.04
+]
+},
+"Sbmqadv": {
+"t": "Give me back my oil can, you cheeky magnet!",
+"d": 3.6,
+"who": "c",
+"miss": 0,
+"heard": "Give me back my oil can, you cheeky magnet.",
+"w": [
+0.0,
+0.2,
+0.46,
+0.86,
+1.16,
+1.58,
+2.16,
+2.24,
+2.8
+]
+},
+"Sv43i2b": {
+"t": "Science ears on! Listen for the kind of things that a magnet can pull.",
+"d": 6.0,
+"who": "c",
+"miss": 0,
+"heard": "Science Ears On, listen for the kind of things that a magnet can pull.",
+"w": [
+0.0,
+0.72,
+1.58,
+2.54,
+2.98,
+3.34,
+3.48,
+3.72,
+3.88,
+4.16,
+4.44,
+4.56,
+5.06,
+5.36
+]
+},
+"S5iuor7": {
+"t": "She pulls iron things. Iron, and steel. Not wood, not cloth, not rubber.",
+"d": 6.57,
+"who": "c",
+"miss": 0,
+"heard": "She pulls iron things, iron and steel, not wood, not cloth, not rubber.",
+"w": [
+0.0,
+0.18,
+0.6,
+1.02,
+2.02,
+2.58,
+2.82,
+3.92,
+4.1,
+4.96,
+5.06,
+5.78,
+5.9
+]
+},
+"S1do0wsh": {
+"t": "The nails turn into little magnets, for as long as they hold on. Clever!",
+"d": 5.93,
+"who": "c",
+"miss": 0,
+"heard": "The nails turn into little magnets for as long as they hold on, clever.",
+"w": [
+0.0,
+0.12,
+0.64,
+1.04,
+1.34,
+1.74,
+2.44,
+2.94,
+3.14,
+3.54,
+3.84,
+4.04,
+4.38,
+5.16
+]
+},
+"S1ioocxa": {
+"t": "Science question! What can a magnet pull?",
+"d": 3.29,
+"who": "c",
+"miss": 0,
+"heard": "Science question. What can a magnet pull?",
+"w": [
+0.0,
+0.46,
+1.38,
+1.56,
+1.84,
+1.94,
+2.48
+]
+},
+"Sy5n2k9": {
+"t": "Brr! This was the warm water hall. Who has turned off the heat?",
+"d": 4.81,
+"who": "c",
+"miss": 2,
+"heard": "Brr, this was the warm water hole. Who has turned off the heat?",
+"w": [
+0.0,
+0.66,
+0.98,
+1.26,
+1.44,
+1.88,
+2.28,
+2.92,
+3.14,
+3.46,
+3.76,
+4.06,
+4.3
+]
+},
+"S5sezr8": {
+"t": "What do you remember? What does Magna love to pull?",
+"d": 4.59,
+"who": "c",
+"miss": 0,
+"heard": "What do you remember? What does Magna love to pull?",
+"w": [
+0.0,
+0.22,
+0.64,
+0.94,
+2.14,
+2.38,
+2.64,
+3.2,
+3.56,
+3.88
+]
+},
+"S10qj1w2": {
+"t": "Science ears on! Water can be three things. Listen for all three of them.",
+"d": 6.81,
+"who": "c",
+"miss": 0,
+"heard": "Science ears on. Water can be three things. Listen for all three of them.",
+"w": [
+0.0,
+0.68,
+1.44,
+2.36,
+2.8,
+3.08,
+3.3,
+3.66,
+4.6,
+4.96,
+5.4,
+5.78,
+6.14,
+6.36
+]
+},
+"S1wcocl3": {
+"t": "When water is very cold, it goes hard. That is ice.",
+"d": 5.12,
+"who": "c",
+"miss": 0,
+"heard": "When water is very cold, it goes hard. That is ice.",
+"w": [
+0.0,
+0.14,
+0.54,
+0.84,
+1.22,
+2.08,
+2.18,
+2.48,
+3.48,
+3.82,
+4.28
+]
+},
+"S14o4iof": {
+"t": "When it is warm, it runs and splashes. That is water, as we know it.",
+"d": 5.87,
+"who": "c",
+"miss": 0,
+"heard": "When it is warm, it runs and splashes. That is water as we know it.",
+"w": [
+0.0,
+0.18,
+0.32,
+0.46,
+1.24,
+1.34,
+1.8,
+2.1,
+3.24,
+3.6,
+4.06,
+4.5,
+5.04,
+5.26,
+5.5
+]
+},
+"S1cgghq9": {
+"t": "And when it is very hot, it floats away as steam.",
+"d": 4.68,
+"who": "c",
+"miss": 0,
+"heard": "And when it is very hot, it floats away as steam.",
+"w": [
+0.0,
+0.18,
+0.48,
+0.8,
+0.94,
+1.3,
+2.12,
+2.24,
+2.66,
+3.32,
+3.78
+]
+},
+"S1lrfn8m": {
+"t": "Science question! What is steam?",
+"d": 3.42,
+"who": "c",
+"miss": 0,
+"heard": "Science question, what is steam?",
+"w": [
+0.0,
+0.5,
+1.52,
+1.92,
+2.48
+]
+},
+"S1wj0lj2": {
+"t": "What do you remember? What did the water spark see?",
+"d": 3.54,
+"who": "c",
+"miss": 2,
+"heard": "What do you remember? What did the water spark sea?",
+"w": [
+0.0,
+0.18,
+0.4,
+0.52,
+1.52,
+1.7,
+1.88,
+2.0,
+2.3,
+2.74
+]
+},
+"S1as654r": {
+"t": "Big things can float, if they hold a lot of air. Little stones just go down, plop.",
+"d": 6.53,
+"who": "c",
+"miss": 0,
+"heard": "Big things can float if they hold a lot of air. Little stones just go down, plop.",
+"w": [
+0.0,
+0.24,
+0.72,
+1.02,
+1.42,
+1.78,
+1.96,
+2.3,
+2.52,
+2.68,
+2.82,
+3.62,
+4.02,
+4.58,
+4.9,
+5.14,
+5.92
+]
+},
+"S7dhalx": {
+"t": "My hat? Again?",
+"d": 2.29,
+"who": "c",
+"miss": 0,
+"heard": "My hat again.",
+"w": [
+0.0,
+0.34,
+1.02
+]
+},
+"S105q764": {
+"t": "Science ears on! Listen for where the water goes when the sun warms it.",
+"d": 6.23,
+"who": "c",
+"miss": 0,
+"heard": "Science ears on. Listen for where the water goes when the sun warms it.",
+"w": [
+0.0,
+0.58,
+1.46,
+2.34,
+2.76,
+3.2,
+3.4,
+3.5,
+3.82,
+4.46,
+4.76,
+4.9,
+5.24,
+5.9
+]
+},
+"Sgc5pwp": {
+"t": "Science question! Where does the water go when it gets warm?",
+"d": 4.15,
+"who": "c",
+"miss": 0,
+"heard": "Science question, where does the water go when it gets warm?",
+"w": [
+0.0,
+0.58,
+1.7,
+1.92,
+2.12,
+2.3,
+2.58,
+2.92,
+3.14,
+3.26,
+3.48
+]
+},
+"Sfz74qb": {
+"t": "What do you remember? What does Tik like?",
+"d": 3.53,
+"who": "c",
+"miss": 2,
+"heard": "What do you remember? What does teak like?",
+"w": [
+0.0,
+0.22,
+0.52,
+0.78,
+1.88,
+2.12,
+2.38,
+2.92
+]
+},
+"S1rto9nt": {
+"t": "Science ears on! Listen for how we make a test that is fair.",
+"d": 5.13,
+"who": "c",
+"miss": 0,
+"heard": "Science Ears On! Listen for how we make a test that is fair!",
+"w": [
+0.0,
+0.58,
+1.18,
+2.08,
+2.36,
+2.72,
+2.9,
+3.08,
+3.3,
+3.44,
+3.82,
+4.1,
+4.28
+]
+},
+"S1jl5olx": {
+"t": "Take three pots. Change only one thing. Then you know what made the difference.",
+"d": 6.35,
+"who": "c",
+"miss": 0,
+"heard": "Take three pots. Change only one thing. Then you know what made the difference.",
+"w": [
+0.0,
+0.28,
+0.74,
+1.86,
+2.08,
+2.54,
+2.92,
+3.7,
+4.0,
+4.26,
+4.58,
+4.98,
+5.34,
+5.56
+]
+},
+"S11bmsqj": {
+"t": "Does singing help a plant? What a good question. We could test it!",
+"d": 4.42,
+"who": "c",
+"miss": 0,
+"heard": "Does singing help a plant? What a good question. We could test it.",
+"w": [
+0.0,
+0.14,
+0.56,
+0.92,
+1.08,
+1.78,
+2.0,
+2.12,
+2.3,
+3.18,
+3.38,
+3.62,
+3.94
+]
+},
+"S10q9ywi": {
+"t": "Science question! In a fair test, how many things do you change?",
+"d": 5.37,
+"who": "c",
+"miss": 0,
+"heard": "Science question. In a fair test, how many things do you change?",
+"w": [
+0.0,
+0.56,
+1.6,
+1.78,
+2.02,
+2.2,
+3.06,
+3.26,
+3.6,
+4.08,
+4.3,
+4.58
+]
+},
+"Sy87csi": {
+"t": "What do you remember? What does a plant need?",
+"d": 3.77,
+"who": "c",
+"miss": 0,
+"heard": "What do you remember? What does a plant need?",
+"w": [
+0.0,
+0.22,
+0.5,
+0.82,
+1.92,
+2.16,
+2.38,
+2.5,
+2.9
+]
+},
+"Smefzhz": {
+"t": "Science ears on! Count the legs. An insect always has six of them.",
+"d": 6.84,
+"who": "c",
+"miss": 0,
+"heard": "Science ears on count the legs an insect always has six of them",
+"w": [
+0.0,
+0.58,
+1.14,
+1.8,
+2.52,
+2.9,
+3.36,
+3.94,
+4.48,
+5.16,
+5.64,
+6.1,
+6.36
+]
+},
+"S6oz865": {
+"t": "Science question! How many legs has an insect?",
+"d": 4.52,
+"who": "c",
+"miss": 0,
+"heard": "Science question, how many legs has an insect?",
+"w": [
+0.0,
+0.7,
+1.92,
+2.16,
+2.5,
+3.16,
+3.46,
+3.64
+]
+},
+"S3bi8fr": {
+"t": "What do you remember? Who is missing?",
+"d": 3.47,
+"who": "c",
+"miss": 0,
+"heard": "What do you remember? Who is missing?",
+"w": [
+0.0,
+0.22,
+0.62,
+0.76,
+1.78,
+2.2,
+2.7
+]
+},
+"S1s6wpb5": {
+"t": "Charming. That is no monster. That is Rumbo. He has been asleep for years.",
+"d": 8.62,
+"who": "c",
+"miss": 0,
+"heard": "charming. That is no monster. That is rumbo. He has been asleep for years.",
+"w": [
+0.0,
+1.18,
+1.7,
+2.28,
+2.7,
+4.16,
+4.4,
+4.82,
+6.12,
+6.3,
+6.54,
+6.76,
+7.28,
+7.66
+]
+},
+"Sw1d9de": {
+"t": "Science ears on! Electricity runs in a circle. If there is a gap, it stops.",
+"d": 7.91,
+"who": "c",
+"miss": 0,
+"heard": "Science ears on. Electricity runs in a circle. If there is a gap, it stops.",
+"w": [
+0.0,
+0.68,
+1.44,
+2.46,
+3.3,
+3.72,
+4.16,
+4.34,
+5.32,
+5.44,
+5.66,
+5.92,
+6.06,
+6.9,
+7.04
+]
+},
+"S1bznxha": {
+"t": "Science question! What stops electricity?",
+"d": 3.94,
+"who": "c",
+"miss": 0,
+"heard": "Science Question. What Stops Electricity?",
+"w": [
+0.0,
+0.6,
+1.8,
+1.98,
+2.62
+]
+},
+"S1d591u1": {
+"t": "What do you remember? Who is Tik's big brother?",
+"d": 4.11,
+"who": "c",
+"miss": 2,
+"heard": "What do you remember? Who is Teek's big brother?",
+"w": [
+0.0,
+0.22,
+0.46,
+0.68,
+1.88,
+2.16,
+2.52,
+3.08,
+3.34
+]
+},
+"S10trtpg": {
+"t": "Sixty years I have looked after this machine. And I never asked if it was too loud for you.",
+"d": 7.45,
+"who": "c",
+"miss": 1,
+"heard": "60 years I have looked after this machine, and I never asked if it was too loud for you.",
+"w": [
+0.0,
+0.6,
+1.24,
+1.8,
+2.06,
+2.38,
+2.84,
+3.22,
+4.18,
+4.56,
+4.72,
+5.02,
+5.56,
+5.78,
+5.9,
+6.12,
+6.34,
+6.76,
+7.08
+]
+},
+"Sbia5ki": {
+"t": "I am sorry too, Tik. A good keeper should keep everybody safe.",
+"d": 5.55,
+"who": "c",
+"miss": 2,
+"heard": "I am sorry too, Tick. A good keeper should keep everybody safe.",
+"w": [
+0.0,
+0.3,
+0.5,
+0.9,
+1.66,
+2.56,
+2.74,
+3.08,
+3.52,
+3.76,
+4.04,
+4.68
+]
+},
+"S4j9me8": {
+"t": "Science ears on! Listen for what sound really is. Then we can fix it.",
+"d": 6.72,
+"who": "c",
+"miss": 0,
+"heard": "Science ears on, listen for what sound really is, then we can fix it.",
+"w": [
+0.0,
+0.68,
+1.32,
+2.18,
+2.78,
+3.16,
+3.42,
+3.84,
+4.34,
+5.24,
+5.52,
+5.8,
+6.0,
+6.32
+]
+},
+"S16m9r02": {
+"t": "Sound is a wobble. A thing wobbles, the air wobbles, and then your ear wobbles.",
+"d": 6.84,
+"who": "c",
+"miss": 0,
+"heard": "Sound is a wobble, a thing wobbles, the air wobbles, and then your ear wobbles.",
+"w": [
+0.0,
+0.48,
+1.06,
+1.22,
+2.16,
+2.3,
+2.66,
+3.68,
+3.82,
+4.14,
+5.06,
+5.16,
+5.34,
+5.58,
+5.92
+]
+},
+"S1lphfij": {
+"t": "Science question! What is sound?",
+"d": 3.57,
+"who": "c",
+"miss": 0,
+"heard": "Science question, what is sound?",
+"w": [
+0.0,
+0.48,
+1.5,
+1.9,
+2.52
+]
+},
+"S1qaheox": {
+"t": "What do you remember? What makes sound?",
+"d": 3.28,
+"who": "c",
+"miss": 0,
+"heard": "What do you remember? What makes sound?",
+"w": [
+0.0,
+0.22,
+0.44,
+0.68,
+1.78,
+2.02,
+2.3
+]
+},
+"S1pew7pa": {
+"t": "Science ears on! Which pipe sings low, the long one or the short one?",
+"d": 6.54,
+"who": "c",
+"miss": 0,
+"heard": "Science ears on, which pipe sings low, the long one or the short one?",
+"w": [
+0.0,
+0.68,
+1.56,
+2.68,
+2.86,
+3.2,
+3.62,
+4.52,
+4.58,
+4.92,
+5.28,
+5.62,
+5.74,
+6.08
+]
+},
+"S1y6xxm6": {
+"t": "Science question! Which pipe makes a low sound?",
+"d": 4.64,
+"who": "c",
+"miss": 0,
+"heard": "Science Question. Which pipe makes a low sound?",
+"w": [
+0.0,
+0.6,
+2.02,
+2.38,
+2.8,
+3.32,
+3.54,
+3.78
+]
+},
+"S14f3lwc": {
+"t": "Six sparks! All six are awake! Now, to the heart of the machine!",
+"d": 6.51,
+"who": "c",
+"miss": 0,
+"heard": "Six sparks all six are awake now to the heart of the machine",
+"w": [
+0.0,
+0.54,
+1.24,
+2.04,
+2.44,
+2.74,
+3.06,
+3.88,
+4.52,
+4.68,
+5.14,
+5.48,
+5.58
+]
+},
+"Sk4qpv3": {
+"t": "What do you remember? What did Tik put in the pipe?",
+"d": 4.16,
+"who": "c",
+"miss": 2,
+"heard": "What do you remember? What did Teek put in the pipe?",
+"w": [
+0.0,
+0.22,
+0.48,
+0.66,
+1.78,
+2.04,
+2.38,
+3.0,
+3.24,
+3.46,
+3.56
+]
+},
+"Sr1bh91": {
+"t": "Who bounces off mirrors?",
+"d": 2.07,
+"who": "c",
+"miss": 0,
+"heard": "Who bounces off mirrors?",
+"w": [
+0.0,
+0.16,
+0.72,
+1.18
+]
+},
+"S50okej": {
+"t": "Who can be ice, water and steam?",
+"d": 3.11,
+"who": "c",
+"miss": 0,
+"heard": "Who can be ice, water, and steam?",
+"w": [
+0.0,
+0.22,
+0.5,
+0.7,
+1.48,
+2.24,
+2.24
+]
+},
+"S1l7hedw": {
+"t": "Who runs in a circle, and hates gaps?",
+"d": 3.61,
+"who": "c",
+"miss": 0,
+"heard": "who runs in a circle and hates gaps.",
+"w": [
+0.0,
+0.14,
+0.56,
+0.88,
+1.0,
+1.48,
+2.06,
+2.56
+]
+},
+"Smqhbs": {
+"t": "Tik, will you be the new keeper of quiet? With your own hat?",
+"d": 4.47,
+"who": "c",
+"miss": 2,
+"heard": "Tick, will you be the new keeper of quiet with your own hat?",
+"w": [
+0.0,
+0.54,
+0.84,
+1.1,
+1.34,
+1.5,
+1.78,
+2.18,
+2.4,
+2.9,
+3.4,
+3.6,
+3.88
+]
+},
+"Ssr3ihs": {
+"t": "It can be the woolliest hat in the world.",
+"d": 3.41,
+"who": "c",
+"miss": 0,
+"heard": "It can be the woolliest hat in the world.",
+"w": [
+0.0,
+0.12,
+0.46,
+0.9,
+1.16,
+1.78,
+2.12,
+2.54,
+2.7
+]
+},
+"S1b3awt5": {
+"t": "The last science question. What do we do when we do not know?",
+"d": 5.04,
+"who": "c",
+"miss": 0,
+"heard": "the last science question, what do we do when we do not know?",
+"w": [
+0.0,
+0.16,
+0.56,
+1.1,
+2.06,
+2.36,
+2.62,
+2.8,
+3.16,
+3.56,
+3.76,
+4.0,
+4.32
+]
+},
+"S257sm": {
+"t": "Zap! Crackle! Thank you! I was stuck in front of that gap for ages!",
+"d": 3.98,
+"who": "e",
+"miss": 0,
+"heard": "Zap! Crackle! Thank you! I was stuck in front of that gap for ages.",
+"w": [
+0.0,
+0.58,
+1.18,
+1.38,
+1.74,
+1.82,
+1.98,
+2.18,
+2.36,
+2.5,
+2.62,
+2.76,
+3.02,
+3.28
+]
+},
+"Sza8mtd": {
+"t": "I push and I push! But I have lost my push! Who took it?",
+"d": 3.96,
+"who": "f",
+"miss": 0,
+"heard": "I push and I push, but I have lost my push. Who took it?",
+"w": [
+0.0,
+0.14,
+0.5,
+0.82,
+0.94,
+1.54,
+1.78,
+1.94,
+2.08,
+2.38,
+2.62,
+3.2,
+3.36,
+3.58
+]
+},
+"Skmj1wc": {
+"t": "Ha! I have it! I am pushy again! Who wants a race? Who wants to wrestle?",
+"d": 5.53,
+"who": "f",
+"miss": 0,
+"heard": "Ha! I have it! I am pushy again! Who wants a race? Who wants to wrestle?",
+"w": [
+0.0,
+0.5,
+0.68,
+1.04,
+1.52,
+1.64,
+1.76,
+2.22,
+3.06,
+3.18,
+3.44,
+3.6,
+4.4,
+4.48,
+4.74,
+4.92
+]
+},
+"S1leh97d": {
+"t": "Ha! Got it! Got it! I have got the push!",
+"d": 3.24,
+"who": "g",
+"miss": 0,
+"heard": "Ha! Got it! Got it! I have got the push!",
+"w": [
+0.0,
+0.42,
+0.66,
+1.2,
+1.36,
+1.78,
+1.98,
+2.28,
+2.52,
+2.68
+]
+},
+"Sp22w7j": {
+"t": "I did not steal it. It jumped on me! Things just love me. Well. Some things.",
+"d": 6.99,
+"who": "g",
+"miss": 0,
+"heard": "I did not steal it. It jumped on me. Things just love me. Well, some things.",
+"w": [
+0.0,
+0.16,
+0.32,
+0.56,
+0.96,
+1.66,
+1.8,
+2.04,
+2.32,
+3.3,
+3.54,
+3.82,
+4.2,
+5.16,
+6.04,
+6.36
+]
+},
+"Sjhwzox": {
+"t": "And not gold! I tried it on a ring once. It just sat there. So rude.",
+"d": 7.4,
+"who": "g",
+"miss": 0,
+"heard": "and not gold. I tried it on a ring once. It just sat there, so rude.",
+"w": [
+0.0,
+0.2,
+0.6,
+2.08,
+2.34,
+2.64,
+2.9,
+3.04,
+3.14,
+3.44,
+4.18,
+4.32,
+4.56,
+4.9,
+5.74,
+6.26
+]
+},
+"S1cx5t6v": {
+"t": "Shall I show you my best trick?",
+"d": 1.95,
+"who": "g",
+"miss": 0,
+"heard": "Shall I show you my best trick?",
+"w": [
+0.0,
+0.22,
+0.42,
+0.66,
+0.84,
+1.04,
+1.34
+]
+},
+"S1hv8mvz": {
+"t": "And if another magnet comes the wrong way round, then we push each other away.",
+"d": 5.25,
+"who": "g",
+"miss": 0,
+"heard": "And if another magnet comes the wrong way round, then we push each other away.",
+"w": [
+0.0,
+0.38,
+0.7,
+1.02,
+1.58,
+1.88,
+2.12,
+2.38,
+2.62,
+3.58,
+3.68,
+3.84,
+4.14,
+4.38,
+4.62
+]
+},
+"Siklofi": {
+"t": "Take me with you! It is boring here. Even the spoons are asleep.",
+"d": 4.61,
+"who": "g",
+"miss": 2,
+"heard": "Hit me with you. It is boring here. Even the spoons are asleep.",
+"w": [
+0.0,
+0.14,
+0.32,
+0.58,
+1.3,
+1.6,
+1.72,
+2.14,
+3.06,
+3.32,
+3.5,
+3.82,
+4.04
+]
+},
+"Sxiqk5w": {
+"t": "I will pull her out! Hnnng! No. She is not made of iron.",
+"d": 4.54,
+"who": "g",
+"miss": 1,
+"heard": "I will pull her out. No. She is not made of iron."
+},
+"S13i3k8y": {
+"t": "Help! I am getting rusty! I do not want to be a brown magnet!",
+"d": 4.98,
+"who": "g",
+"miss": 2,
+"heard": "Hope! I am getting rusty! I do not want to be a brown magnet!",
+"w": [
+0.0,
+0.76,
+0.96,
+1.1,
+1.28,
+2.48,
+2.68,
+2.86,
+3.14,
+3.38,
+3.58,
+3.72,
+3.82,
+4.14
+]
+},
+"S7no4r2": {
+"t": "I have seen spoons that are faster.",
+"d": 2.31,
+"who": "g",
+"miss": 0,
+"heard": "I have seen spoons that are faster.",
+"w": [
+0.0,
+0.18,
+0.38,
+0.62,
+1.08,
+1.44,
+1.54
+]
+},
+"S1g9khu4": {
+"t": "Aaah! A monster! Take Cog! He is old!",
+"d": 4.57,
+"who": "g",
+"miss": 2,
+"heard": "Ah! A monster! Take Cog! He is old!",
+"w": [
+0.0,
+1.14,
+1.26,
+2.52,
+2.78,
+3.52,
+3.7,
+3.88
+]
+},
+"Sfl1bm7": {
+"t": "He talks like a very slow train.",
+"d": 2.43,
+"who": "g",
+"miss": 0,
+"heard": "He talks like a very slow train.",
+"w": [
+0.0,
+0.14,
+0.42,
+0.72,
+0.86,
+1.2,
+1.6
+]
+},
+"S1wxpa2n": {
+"t": "Left, right! Left, right! Who has stolen my left foot?",
+"d": 5.0,
+"who": "g",
+"miss": 2,
+"heard": "Left, right, left, right, who have stolen my left foot?",
+"w": [
+0.0,
+0.68,
+1.36,
+2.0,
+2.5,
+3.28,
+3.52,
+3.84,
+4.14,
+4.38
+]
+},
+"S1egrd1s": {
+"t": "It looks like Cog's bottom in winter.",
+"d": 2.31,
+"who": "g",
+"miss": 2,
+"heard": "It looks like cogs bottom in winter.",
+"w": [
+0.0,
+0.14,
+0.44,
+0.72,
+1.16,
+1.5,
+1.7
+]
+},
+"Sws51dl": {
+"t": "I want pyjamas, too!",
+"d": 3.17,
+"who": "g",
+"miss": 0,
+"heard": "I want pyjamas too!",
+"w": [
+0.0,
+0.22,
+0.48,
+1.02
+]
+},
+"S1ixacjh": {
+"t": "Is it morning? Somebody closed the curtains, so I thought that it was night.",
+"d": 4.34,
+"who": "i",
+"miss": 2,
+"heard": "Is it morning somebody closed the curtain so I thought that it was night",
+"w": [
+0.0,
+0.62,
+0.7,
+0.98,
+2.06,
+2.38,
+2.54,
+2.78,
+3.06,
+3.18,
+3.34,
+3.52,
+3.6,
+3.72
+]
+},
+"Sukdc9l": {
+"t": "Then up I get! Up, roots! Up, leaves! Up, worms! Not you, moles. You can sleep.",
+"d": 7.08,
+"who": "i",
+"miss": 0,
+"heard": "Then up I get, up, roots, up, leaves, up, worms, not you moles, you can sleep.",
+"w": [
+0.0,
+0.2,
+0.52,
+0.64,
+1.16,
+1.74,
+2.48,
+3.0,
+3.8,
+4.22,
+5.16,
+5.36,
+5.64,
+6.4,
+6.48,
+6.7
+]
+},
+"S15rhoog": {
+"t": "How does it work, Cog? What is inside? Can I look? Can I touch it?",
+"d": 4.45,
+"who": "j",
+"miss": 0,
+"heard": "How does it work, cog? What is inside? Can I look? Can I touch it?",
+"w": [
+0.0,
+0.18,
+0.36,
+0.48,
+0.8,
+1.4,
+1.64,
+1.84,
+2.68,
+2.84,
+2.98,
+3.56,
+3.72,
+3.86,
+4.12
+]
+},
+"Se6inde": {
+"t": "Is it broken?",
+"d": 1.23,
+"who": "j",
+"miss": 0,
+"heard": "It is it broken?"
+},
+"S6lbqml": {
+"t": "Then somebody must go inside, and wake them up.",
+"d": 2.76,
+"who": "j",
+"miss": 0,
+"heard": "Then somebody must go inside and wake them up.",
+"w": [
+0.0,
+0.26,
+0.76,
+1.04,
+1.24,
+1.74,
+2.02,
+2.2,
+2.44
+]
+},
+"Spkfe08": {
+"t": "Will it work?",
+"d": 1.01,
+"who": "j",
+"miss": 0,
+"heard": "Will it work?",
+"w": [
+0.0,
+0.4,
+0.58
+]
+},
+"S1qkfy3q": {
+"t": "We guess. Then we test it. Then we look what happens!",
+"d": 4.41,
+"who": "j",
+"miss": 0,
+"heard": "We guess, then we test it, then we look what happens.",
+"w": [
+0.0,
+0.18,
+1.16,
+1.42,
+1.58,
+1.92,
+2.54,
+2.74,
+2.94,
+3.34,
+3.58
+]
+},
+"S1p59snz": {
+"t": "I guess that we get small. As small as ants! Let us test it.",
+"d": 3.96,
+"who": "j",
+"miss": 0,
+"heard": "I guess that we get small, as small as ants. Let us test it.",
+"w": [
+0.0,
+0.12,
+0.3,
+0.48,
+0.58,
+0.78,
+1.44,
+1.56,
+2.0,
+2.24,
+2.98,
+3.12,
+3.28,
+3.58
+]
+},
+"S1lcw9nv": {
+"t": "I guess that we get big. As big as elephants! Let us test it.",
+"d": 4.18,
+"who": "j",
+"miss": 0,
+"heard": "I guess that we get big. As big as elephants, let us test it.",
+"w": [
+0.0,
+0.12,
+0.3,
+0.48,
+0.6,
+0.8,
+1.54,
+1.72,
+1.98,
+2.16,
+3.04,
+3.24,
+3.42,
+3.74
+]
+},
+"S19gcalx": {
+"t": "Wow! We are as small as ants! Look at the size of that wheel!",
+"d": 4.36,
+"who": "j",
+"miss": 2,
+"heard": "Oh, we are as small as ants! Look at the size of that wheel!",
+"w": [
+0.0,
+0.64,
+0.92,
+1.12,
+1.24,
+1.6,
+1.84,
+2.66,
+2.88,
+3.0,
+3.1,
+3.36,
+3.52,
+3.64
+]
+},
+"S14s399i": {
+"t": "Cog? Somebody was here before us. Somebody very small.",
+"d": 3.84,
+"who": "j",
+"miss": 0,
+"heard": "Cog? Somebody was here before us. Somebody very small.",
+"w": [
+0.0,
+0.74,
+1.18,
+1.42,
+1.58,
+1.9,
+2.46,
+2.76,
+3.12
+]
+},
+"S1ernm9w": {
+"t": "I can not see the mirrors. I can not even see my own nose!",
+"d": 3.96,
+"who": "j",
+"miss": 3,
+"heard": "I cannot see the mirrors. I cannot even see my own nose."
+},
+"S159rjr4": {
+"t": "There is one thin sunbeam, on the other side of the room. But it is going the wrong way.",
+"d": 5.98,
+"who": "j",
+"miss": 0,
+"heard": "There is one thin sunbeam on the other side of the room, but it is going the wrong way.",
+"w": [
+0.0,
+0.26,
+0.48,
+0.76,
+1.12,
+2.08,
+2.28,
+2.44,
+2.62,
+2.92,
+3.06,
+3.18,
+3.92,
+4.28,
+4.4,
+4.58,
+4.84,
+5.1,
+5.36
+]
+},
+"S8adf2y": {
+"t": "Where did the colours come from? The light was white!",
+"d": 2.91,
+"who": "j",
+"miss": 2,
+"heard": "Where did the colors come from? The light was white!",
+"w": [
+0.0,
+0.2,
+0.34,
+0.42,
+0.68,
+0.98,
+1.52,
+1.68,
+1.94,
+2.18
+]
+},
+"S1f4p0g1": {
+"t": "I want to smell it! Oh. It smells of wall.",
+"d": 4.13,
+"who": "j",
+"miss": 0,
+"heard": "I want to smell it. Oh, it smells of wall.",
+"w": [
+0.0,
+0.28,
+0.52,
+0.74,
+1.16,
+1.76,
+2.4,
+2.56,
+2.94,
+3.34
+]
+},
+"S8tqvrm": {
+"t": "One spark is awake. But who covered the window?",
+"d": 3.05,
+"who": "j",
+"miss": 0,
+"heard": "One spark is awake, but who covered the window?",
+"w": [
+0.0,
+0.24,
+0.58,
+0.86,
+1.64,
+1.74,
+1.88,
+2.18,
+2.38
+]
+},
+"S1oyczjj": {
+"t": "I will push it! Hnnng! It did not move. Not even a little bit.",
+"d": 5.37,
+"who": "j",
+"miss": 1,
+"heard": "I will push it, it did not move, not even a little bit."
+},
+"S9go0a6": {
+"t": "Hello? You can come out. We do not bite. Cog has not even got all his teeth.",
+"d": 5.41,
+"who": "j",
+"miss": 2,
+"heard": "Hello? You can come out. We do not bite. Cog has not even got all his tea.",
+"w": [
+0.0,
+0.72,
+0.94,
+1.16,
+1.36,
+2.02,
+2.22,
+2.38,
+2.58,
+3.28,
+3.54,
+3.76,
+3.98,
+4.16,
+4.42,
+4.68,
+4.88
+]
+},
+"Sbooizr": {
+"t": "Sometimes. But I can be quiet, too. Look. This is my quiet voice.",
+"d": 5.0,
+"who": "j",
+"miss": 0,
+"heard": "Sometimes, but I can be quiet too. Look this is my quiet voice",
+"w": [
+0.0,
+0.88,
+1.16,
+1.28,
+1.46,
+1.56,
+1.9,
+2.54,
+2.92,
+3.44,
+3.66,
+3.84,
+4.18
+]
+},
+"Sasw2o7": {
+"t": "It moved! I lifted a wheel that is a hundred times bigger than me!",
+"d": 4.82,
+"who": "j",
+"miss": 0,
+"heard": "It moved! I lifted a wheel that is a hundred times bigger than me.",
+"w": [
+0.0,
+0.2,
+1.18,
+1.46,
+1.86,
+2.08,
+2.34,
+2.56,
+2.72,
+2.92,
+3.28,
+3.62,
+4.02,
+4.28
+]
+},
+"Sbrv10u": {
+"t": "How should we get over the ramp?",
+"d": 1.72,
+"who": "j",
+"miss": 0,
+"heard": "How should we get over the ramp?",
+"w": [
+0.0,
+0.16,
+0.38,
+0.54,
+0.78,
+1.02,
+1.22
+]
+},
+"Snr3bwl": {
+"t": "The higher it starts, the farther it goes. Let us try it again!",
+"d": 4.96,
+"who": "j",
+"miss": 0,
+"heard": "The higher it starts, the farther it goes. Let us try it again.",
+"w": [
+0.0,
+0.22,
+0.6,
+0.86,
+1.62,
+1.7,
+2.1,
+2.34,
+3.28,
+3.56,
+3.78,
+4.06,
+4.22
+]
+},
+"Sep017c": {
+"t": "A mouse with round feet?",
+"d": 2.39,
+"who": "j",
+"miss": 0,
+"heard": "A mouse with round feet?",
+"w": [
+0.0,
+0.14,
+0.6,
+1.02,
+1.5
+]
+},
+"S9rabyj": {
+"t": "Why some things? What does she pull, and what does she not pull? Let us test it!",
+"d": 5.64,
+"who": "j",
+"miss": 0,
+"heard": "Why some things? What does she pull and what does she not pull? Let us test it.",
+"w": [
+0.0,
+0.28,
+0.66,
+1.52,
+1.8,
+1.96,
+2.16,
+2.46,
+2.88,
+3.08,
+3.24,
+3.42,
+3.66,
+4.52,
+4.62,
+4.84,
+5.16
+]
+},
+"S1o5myy7": {
+"t": "She pulls the clip, and the nail. But not the sock, and not the duck.",
+"d": 4.86,
+"who": "j",
+"miss": 0,
+"heard": "She pulls the clip and the nail, but not the sock and not the duck.",
+"w": [
+0.0,
+0.2,
+0.5,
+0.78,
+1.08,
+1.56,
+1.76,
+2.42,
+2.6,
+2.84,
+3.06,
+3.44,
+3.88,
+4.12,
+4.32
+]
+},
+"S11jew51": {
+"t": "The pull goes right through the paper! Do it again!",
+"d": 3.13,
+"who": "j",
+"miss": 2,
+"heard": "Nepal goes right through the paper. Do it again."
+},
+"Slhyef4": {
+"t": "A push without touching? That is just what the spark has lost!",
+"d": 3.61,
+"who": "j",
+"miss": 0,
+"heard": "A push without touching? That is just what the spark has lost!",
+"w": [
+0.0,
+0.1,
+0.32,
+0.58,
+1.46,
+1.72,
+1.88,
+2.18,
+2.42,
+2.52,
+2.78,
+2.98
+]
+},
+"S1kv4ua6": {
+"t": "Whoa! It is slippery! My boots are going on holiday without me!",
+"d": 4.49,
+"who": "j",
+"miss": 0,
+"heard": "Whoa! It is slippery! My boots are going on holiday without me!",
+"w": [
+0.0,
+0.92,
+1.06,
+1.52,
+2.44,
+2.54,
+2.82,
+2.98,
+3.14,
+3.32,
+3.66,
+3.98
+]
+},
+"S1p4jylj": {
+"t": "Ice, water and steam. Three coats for the same friend!",
+"d": 4.35,
+"who": "j",
+"miss": 0,
+"heard": "ice, water, and steam. Three coats for the same friend.",
+"w": [
+0.0,
+0.64,
+1.2,
+1.32,
+2.48,
+2.72,
+3.04,
+3.3,
+3.4,
+3.64
+]
+},
+"S5llute": {
+"t": "How can we melt the ice?",
+"d": 2.11,
+"who": "j",
+"miss": 0,
+"heard": "How can we melt the ice?",
+"w": [
+0.0,
+0.2,
+0.46,
+0.66,
+1.08,
+1.4
+]
+},
+"Sirvxqc": {
+"t": "I guess that warm works. Light Spark, can you help us from up there?",
+"d": 4.59,
+"who": "j",
+"miss": 0,
+"heard": "I guess that warm works. Light Spark, can you help us from up there?",
+"w": [
+0.0,
+0.16,
+0.4,
+0.68,
+0.98,
+2.02,
+2.34,
+3.02,
+3.14,
+3.3,
+3.52,
+3.74,
+3.94,
+4.1
+]
+},
+"S1qrzd2t": {
+"t": "I guess that hitting works. Tap, tap, tap! Oh. Now it is many small ices.",
+"d": 5.59,
+"who": "j",
+"miss": 0,
+"heard": "I guess that hitting works. Tap, tap, tap. Oh, now it is many small ices.",
+"w": [
+0.0,
+0.12,
+0.32,
+0.54,
+0.78,
+1.6,
+1.94,
+2.24,
+2.66,
+3.34,
+3.62,
+3.82,
+3.96,
+4.18,
+4.58
+]
+},
+"S1j0um9g": {
+"t": "Which things melt when they get warm? And which do not?",
+"d": 3.73,
+"who": "j",
+"miss": 0,
+"heard": "Which things melt when they get warm, and which do not.",
+"w": [
+0.0,
+0.22,
+0.62,
+1.08,
+1.36,
+1.54,
+1.7,
+2.34,
+2.58,
+2.8,
+3.08
+]
+},
+"S16ylv6z": {
+"t": "Three sparks! But who made it so cold in here?",
+"d": 2.45,
+"who": "j",
+"miss": 1,
+"heard": "Sparks, but who made it so cold in here?"
+},
+"Sqgid8n": {
+"t": "We need a boat! What floats, and what sinks? Quick, let us test!",
+"d": 4.64,
+"who": "j",
+"miss": 0,
+"heard": "We need a boat! What floats and what sinks? Quick, let us test!",
+"w": [
+0.0,
+0.18,
+0.4,
+0.5,
+1.28,
+1.54,
+1.92,
+2.28,
+2.48,
+3.24,
+3.78,
+3.9,
+4.04
+]
+},
+"Ssi2e1a": {
+"t": "So we need something wide, and empty inside. Like Cog's hat!",
+"d": 4.83,
+"who": "j",
+"miss": 1,
+"heard": "Ah, so we need something wide and empty inside, like Cog's hat!"
+},
+"S1uagi25": {
+"t": "It is the same water! Up as steam, and down as rain. Round, and round, and round.",
+"d": 6.57,
+"who": "j",
+"miss": 0,
+"heard": "It is the same water, up as steam and down as rain, round and round and round.",
+"w": [
+0.0,
+0.14,
+0.32,
+0.52,
+0.96,
+1.88,
+2.2,
+2.4,
+2.78,
+3.16,
+3.58,
+3.84,
+4.58,
+4.96,
+5.32,
+5.66,
+5.94
+]
+},
+"Ssxjfb5": {
+"t": "Tik? You like quiet things, don't you?",
+"d": 2.96,
+"who": "j",
+"miss": 2,
+"heard": "Chick, you like quiet things, don't you?",
+"w": [
+0.0,
+0.84,
+1.04,
+1.3,
+1.74,
+2.28,
+2.56
+]
+},
+"S1mwnf8q": {
+"t": "Do not worry, little one. We will find out what you need.",
+"d": 3.6,
+"who": "j",
+"miss": 0,
+"heard": "Do not worry little one, we will find out what you need.",
+"w": [
+0.0,
+0.14,
+0.38,
+0.74,
+1.04,
+1.76,
+1.98,
+2.16,
+2.44,
+2.72,
+2.92,
+3.14
+]
+},
+"S137j6rv": {
+"t": "Only one thing! If I change two things, I will not know which one did it.",
+"d": 4.7,
+"who": "j",
+"miss": 0,
+"heard": "only one thing. If I change two things, I will not know which one did it.",
+"w": [
+0.0,
+0.28,
+0.56,
+1.2,
+1.34,
+1.52,
+1.82,
+2.08,
+2.7,
+2.86,
+3.02,
+3.32,
+3.62,
+3.94,
+4.18,
+4.48
+]
+},
+"S1gb1kmo": {
+"t": "And how about cake?",
+"d": 1.7,
+"who": "j",
+"miss": 0,
+"heard": "And how about cake?",
+"w": [
+0.0,
+0.28,
+0.62,
+0.9
+]
+},
+"S1vw78uz": {
+"t": "What did you say, Tik?",
+"d": 1.69,
+"who": "j",
+"miss": 2,
+"heard": "What did you say, Tick?",
+"w": [
+0.0,
+0.34,
+0.6,
+0.76,
+1.22
+]
+},
+"Sk4e88i": {
+"t": "Look at that ant! She is as tall as a horse! Good morning, madam!",
+"d": 4.39,
+"who": "j",
+"miss": 0,
+"heard": "Look at that ant! She is as tall as a horse! Good morning, madam!",
+"w": [
+0.0,
+0.24,
+0.38,
+0.52,
+1.28,
+1.5,
+1.66,
+1.8,
+2.12,
+2.36,
+2.48,
+3.34,
+3.48,
+3.88
+]
+},
+"Siqw2oc": {
+"t": "The ant has six legs. The bee has six legs. The spider has eight. So a spider is not an insect!",
+"d": 8.62,
+"who": "j",
+"miss": 0,
+"heard": "The ant has six legs, the bee has six legs, the spider has eight, so a spider is not an insect.",
+"w": [
+0.0,
+0.2,
+0.6,
+0.92,
+1.24,
+2.24,
+2.36,
+2.7,
+3.06,
+3.38,
+4.34,
+4.48,
+4.92,
+5.44,
+6.16,
+6.38,
+6.54,
+6.9,
+7.26,
+7.54,
+7.82
+]
+},
+"S6ulhdv": {
+"t": "Who shall we follow?",
+"d": 1.46,
+"who": "j",
+"miss": 0,
+"heard": "Who shall we follow?",
+"w": [
+0.0,
+0.18,
+0.48,
+0.66
+]
+},
+"Sgqxrz": {
+"t": "She is drawing a map with her bottom!",
+"d": 2.79,
+"who": "j",
+"miss": 0,
+"heard": "She is drawing a map with her bottom!",
+"w": [
+0.0,
+0.24,
+0.44,
+0.84,
+1.1,
+1.46,
+1.74,
+1.88
+]
+},
+"S1p26zjn": {
+"t": "It is morning now. Look! Everything is green, and everybody is hungry.",
+"d": 5.72,
+"who": "j",
+"miss": 0,
+"heard": "It is morning now! Look! Everything is green and everybody is hungry!",
+"w": [
+0.0,
+0.14,
+0.34,
+0.76,
+1.6,
+2.36,
+2.76,
+3.06,
+3.42,
+3.8,
+4.36,
+4.8
+]
+},
+"S175h0x8": {
+"t": "Tik? Tik! Where are you?",
+"d": 2.01,
+"who": "j",
+"miss": 2,
+"heard": "Tick, tick! Where are you?",
+"w": [
+0.0,
+0.5,
+1.02,
+1.18,
+1.44
+]
+},
+"S1xv8nfp": {
+"t": "He has a window in his chest. And it is empty. He needs a spark!",
+"d": 4.08,
+"who": "j",
+"miss": 0,
+"heard": "He has a window in his chest, and it is empty. He needs a spark.",
+"w": [
+0.0,
+0.12,
+0.3,
+0.42,
+0.7,
+0.92,
+1.04,
+1.76,
+1.9,
+2.06,
+2.18,
+2.88,
+2.96,
+3.2,
+3.34
+]
+},
+"S6dl55m": {
+"t": "So we have to close the gap. But with what? Let us test things!",
+"d": 4.71,
+"who": "j",
+"miss": 0,
+"heard": "So we have to close the gap. But with what? Let us test things.",
+"w": [
+0.0,
+0.14,
+0.32,
+0.52,
+0.7,
+0.98,
+1.18,
+1.7,
+1.92,
+2.18,
+2.94,
+3.24,
+3.46,
+3.86
+]
+},
+"Skrh8zw": {
+"t": "What should we say to Rumbo?",
+"d": 2.03,
+"who": "j",
+"miss": 0,
+"heard": "What should we say to RUMBO?",
+"w": [
+0.0,
+0.32,
+0.6,
+0.8,
+1.06,
+1.24
+]
+},
+"Scy4ybd": {
+"t": "It is Thursday. But a very nice one.",
+"d": 2.95,
+"who": "j",
+"miss": 0,
+"heard": "It is Thursday, but a very nice one.",
+"w": [
+0.0,
+0.14,
+0.34,
+1.28,
+1.44,
+1.76,
+2.06,
+2.42
+]
+},
+"S1yxt0hr": {
+"t": "Your brother? Who is your brother?",
+"d": 2.05,
+"who": "j",
+"miss": 0,
+"heard": "Your brother? Who is your brother?",
+"w": [
+0.0,
+0.16,
+0.86,
+1.1,
+1.3,
+1.44
+]
+},
+"S3cp90z": {
+"t": "Oh. Oh, Tik. It was never a mouse.",
+"d": 3.36,
+"who": "j",
+"miss": 2,
+"heard": "Oh, oh, Tick, it was never a mouse.",
+"w": [
+0.0,
+0.56,
+0.9,
+1.66,
+1.76,
+2.0,
+2.36,
+2.6
+]
+},
+"S1wyt1qq": {
+"t": "Tik. Was it you? Did you put out the sparks?",
+"d": 3.17,
+"who": "j",
+"miss": 2,
+"heard": "Tick, was it you? Did you put out the sparks?",
+"w": [
+0.0,
+0.66,
+0.82,
+1.02,
+1.56,
+1.74,
+1.88,
+2.06,
+2.2,
+2.34
+]
+},
+"Sh0pao4": {
+"t": "Why did you not tell us?",
+"d": 1.85,
+"who": "j",
+"miss": 0,
+"heard": "Why did you not tell us?",
+"w": [
+0.0,
+0.36,
+0.62,
+0.78,
+0.98,
+1.32
+]
+},
+"Sbb4uh4": {
+"t": "Then I am asking now. What does the noise feel like?",
+"d": 3.62,
+"who": "j",
+"miss": 0,
+"heard": "Then I am asking now, what does the noise feel like?",
+"w": [
+0.0,
+0.28,
+0.52,
+0.64,
+0.98,
+1.76,
+2.04,
+2.28,
+2.42,
+2.68,
+3.0
+]
+},
+"Ssn5qqf": {
+"t": "What does Tik need now?",
+"d": 1.84,
+"who": "j",
+"miss": 2,
+"heard": "What does Teak need now?",
+"w": [
+0.0,
+0.28,
+0.58,
+0.98,
+1.2
+]
+},
+"S1plopth": {
+"t": "The town needs the machine. And Tik needs it quiet. Can we do both?",
+"d": 4.38,
+"who": "j",
+"miss": 2,
+"heard": "The town needs the machine and tech needs it quiet. Can we do both?",
+"w": [
+0.0,
+0.16,
+0.48,
+0.78,
+0.94,
+1.3,
+1.7,
+1.98,
+2.32,
+2.4,
+3.12,
+3.38,
+3.58,
+3.76
+]
+},
+"S106uujd": {
+"t": "So if we stop the wobble, we stop the noise! What is soft, and stops a wobble?",
+"d": 5.71,
+"who": "j",
+"miss": 0,
+"heard": "So if we stop the wobble, we stop the noise. What is soft and stops a wobble?",
+"w": [
+0.0,
+0.24,
+0.56,
+0.72,
+1.08,
+1.3,
+1.8,
+1.88,
+2.16,
+2.36,
+3.18,
+3.48,
+3.8,
+4.22,
+4.6,
+4.9,
+5.1
+]
+},
+"S1lqzuvv": {
+"t": "I tested it! Wool is full of tiny holes. The wobble gets lost in there.",
+"d": 5.27,
+"who": "j",
+"miss": 0,
+"heard": "I tested it. Wool is full of tiny holes. The wobble gets lost in there.",
+"w": [
+0.0,
+0.14,
+0.58,
+1.12,
+1.44,
+1.72,
+1.98,
+2.14,
+2.5,
+3.46,
+3.6,
+3.98,
+4.18,
+4.54,
+4.82
+]
+},
+"S1oy8ro": {
+"t": "Shh! Softly, please. Our friend has small ears.",
+"d": 3.27,
+"who": "j",
+"miss": 1,
+"heard": "Softly, please. Our friend has small ears."
+},
+"Sgcdbwi": {
+"t": "Long pipes wobble slowly. That makes a low sound. Short pipes wobble fast. That makes a high one.",
+"d": 8.3,
+"who": "j",
+"miss": 0,
+"heard": "Long pipes wobble slowly. That makes a low sound. Short pipes wobble fast. That makes a high one.",
+"w": [
+0.0,
+0.38,
+0.84,
+1.54,
+2.56,
+2.76,
+3.04,
+3.26,
+3.46,
+4.3,
+4.74,
+5.18,
+5.88,
+6.74,
+7.06,
+7.32,
+7.52,
+7.76
+]
+},
+"S1nc3vd3": {
+"t": "I am a girl! I am only small today.",
+"d": 3.11,
+"who": "j",
+"miss": 0,
+"heard": "I am a girl. I am only small today.",
+"w": [
+0.0,
+0.26,
+0.6,
+0.86,
+1.52,
+1.68,
+1.8,
+2.02,
+2.44
+]
+},
+"Sshwt56": {
+"t": "Then we will stop it, and think again. I promise.",
+"d": 3.68,
+"who": "j",
+"miss": 0,
+"heard": "Then we will stop it and think again, I promise.",
+"w": [
+0.0,
+0.32,
+0.58,
+0.76,
+1.06,
+1.36,
+1.62,
+1.9,
+2.62,
+2.82
+]
+},
+"S18xcpij": {
+"t": "Everybody has a job. Cog has the oil. Magna holds the screws. Rumbo pushes.",
+"d": 6.18,
+"who": "j",
+"miss": 0,
+"heard": "Everybody has a job. Cog has the oil. Magna holds the screws. RUMBO pushes.",
+"w": [
+0.0,
+0.4,
+0.84,
+0.98,
+1.7,
+1.98,
+2.28,
+2.48,
+3.12,
+3.68,
+3.96,
+4.16,
+5.06,
+5.44
+]
+},
+"S1m52ais": {
+"t": "And Tik is the boss of quiet. If it is too loud, he lifts his hand, and we stop.",
+"d": 5.3,
+"who": "j",
+"miss": 2,
+"heard": "and Teek is the boss of Quiet. If it is too loud, he lifts his hand and we stop.",
+"w": [
+0.0,
+0.14,
+0.52,
+0.72,
+0.88,
+1.2,
+1.42,
+2.18,
+2.36,
+2.48,
+2.64,
+2.88,
+3.42,
+3.52,
+3.8,
+4.04,
+4.38,
+4.64,
+4.8
+]
+},
+"Smc4zld": {
+"t": "Too loud. All right, team. We guess, we test, we look, and we try again. What needs more wool?",
+"d": 7.66,
+"who": "j",
+"miss": 0,
+"heard": "Too loud. All right, team. We guess, we test, we look, and we try again. What needs more wool?",
+"w": [
+0.0,
+0.36,
+1.5,
+1.72,
+2.08,
+2.74,
+2.86,
+3.48,
+3.58,
+4.3,
+4.38,
+4.86,
+5.06,
+5.22,
+5.42,
+6.36,
+6.58,
+6.76,
+7.1
+]
+},
+"Sfgwgn4": {
+"t": "What shall we wrap in wool?",
+"d": 1.85,
+"who": "j",
+"miss": 0,
+"heard": "What shall we wrap in wool?",
+"w": [
+0.0,
+0.26,
+0.56,
+0.76,
+1.04,
+1.24
+]
+},
+"S6evonf": {
+"t": "Good night, Tik. Good night, sparks.",
+"d": 2.28,
+"who": "j",
+"miss": 2,
+"heard": "Good night, Tick. Good night, Sparks.",
+"w": [
+0.0,
+0.22,
+0.64,
+1.1,
+1.24,
+1.6
+]
+},
+"S1cs9vfh": {
+"t": "Who is there? Somebody covered my window. I cannot shine without a little light to start me.",
+"d": 6.55,
+"who": "l",
+"miss": 0,
+"heard": "Who is there? Somebody covered my window. I cannot shine without a little light to start me.",
+"w": [
+0.0,
+0.14,
+0.3,
+1.08,
+1.62,
+2.06,
+2.38,
+3.46,
+3.64,
+3.88,
+4.4,
+4.68,
+4.94,
+5.18,
+5.52,
+5.76,
+6.04
+]
+},
+"S1jfl2ye": {
+"t": "Oh! That tickles! I am warm! I am bright! I am back!",
+"d": 6.21,
+"who": "l",
+"miss": 0,
+"heard": "Oh, that tickles. I am warm. I am bright. I am back.",
+"w": [
+0.0,
+0.86,
+1.14,
+2.02,
+2.3,
+2.56,
+3.7,
+3.86,
+4.06,
+5.02,
+5.38,
+5.6
+]
+},
+"S1fgool0": {
+"t": "They were inside all the time. White light is all the colours, holding hands.",
+"d": 5.53,
+"who": "l",
+"miss": 2,
+"heard": "They were inside all the time. White light is all the colors holding hands.",
+"w": [
+0.0,
+0.14,
+0.3,
+0.74,
+1.3,
+1.48,
+2.28,
+2.7,
+3.06,
+3.32,
+3.56,
+3.68,
+4.12,
+4.7
+]
+},
+"S17syjhs": {
+"t": "What shall we paint with light?",
+"d": 1.99,
+"who": "l",
+"miss": 0,
+"heard": "What shall we paint with light?",
+"w": [
+0.0,
+0.22,
+0.52,
+0.7,
+1.0,
+1.28
+]
+},
+"Sf4kps3": {
+"t": "I only heard feet. Tik, tik, tik. Very small, and very quick.",
+"d": 6.16,
+"who": "l",
+"miss": 2,
+"heard": "I only heard feet, tick, tick, tick, very small and very quick.",
+"w": [
+0.0,
+0.2,
+0.62,
+1.02,
+2.04,
+2.6,
+3.06,
+3.92,
+4.22,
+4.64,
+5.2,
+5.56
+]
+},
+"S1adeif5": {
+"t": "The Day the Machine Stopped.",
+"d": 1.55,
+"who": "n",
+"miss": 0,
+"heard": "the day the machine stopped.",
+"w": [
+0.0,
+0.18,
+0.36,
+0.5,
+0.8
+]
+},
+"S1c7kv2r": {
+"t": "Deep under the town of Wobbleton, there was a great machine.",
+"d": 3.56,
+"who": "n",
+"miss": 0,
+"heard": "Deep under the town of Wobbleton, there was a great machine.",
+"w": [
+0.0,
+0.16,
+0.48,
+0.64,
+0.92,
+1.08,
+2.16,
+2.24,
+2.42,
+2.54,
+2.78
+]
+},
+"Snlsemk": {
+"t": "It warmed the baths, and lit the lamps, and turned the merry-go-round. And it never stopped humming.",
+"d": 5.91,
+"who": "n",
+"miss": 0,
+"heard": "It warmed the baths and lit the lamps and turned the merry -go -round and it never stopped humming."
+},
+"S3vqwiv": {
+"t": "And then, the hum went lower. And lower. And stopped.",
+"d": 4.47,
+"who": "n",
+"miss": 0,
+"heard": "And then the hum went lower and lower and stopped.",
+"w": [
+0.0,
+0.18,
+0.46,
+1.06,
+1.28,
+1.64,
+2.02,
+2.82,
+3.08,
+3.82
+]
+},
+"S5rsami": {
+"t": "We get small.",
+"d": 0.86,
+"who": "n",
+"miss": 0,
+"heard": "we get small.",
+"w": [
+0.0,
+0.12,
+0.28
+]
+},
+"Ssyrpqx": {
+"t": "We get big.",
+"d": 0.82,
+"who": "n",
+"miss": 0,
+"heard": "we get big.",
+"w": [
+0.0,
+0.14,
+0.34
+]
+},
+"S1s4vrro": {
+"t": "Cog blew the whistle. Toot! The room grew bigger, and bigger, and bigger!",
+"d": 4.7,
+"who": "n",
+"miss": 2,
+"heard": "Hug blew the whistle. Toot! The room grew bigger and bigger and bigger.",
+"w": [
+0.0,
+0.22,
+0.58,
+0.78,
+1.46,
+2.12,
+2.22,
+2.48,
+2.66,
+2.98,
+3.4,
+3.7,
+4.12
+]
+},
+"Sozfrxs": {
+"t": "They walked under the great wheel. And there, in the dust, was a line of tiny round footprints.",
+"d": 5.93,
+"who": "n",
+"miss": 0,
+"heard": "they walked under the great wheel, and there, in the dust, was a line of tiny round footprints.",
+"w": [
+0.0,
+0.12,
+0.36,
+0.64,
+0.78,
+1.02,
+1.92,
+2.16,
+2.74,
+2.88,
+2.98,
+3.7,
+3.86,
+4.0,
+4.24,
+4.4,
+4.76,
+5.1
+]
+},
+"Siglrpo": {
+"t": "Behind the wheel, a little light blinked. And then it was gone.",
+"d": 3.51,
+"who": "n",
+"miss": 0,
+"heard": "behind the wheel a little light blinked and then it was gone.",
+"w": [
+0.0,
+0.26,
+0.44,
+0.72,
+1.16,
+1.32,
+1.58,
+2.14,
+2.6,
+2.74,
+2.84,
+2.98
+]
+},
+"S1qxieg2": {
+"t": "The Hall of Mirrors.",
+"d": 1.1,
+"who": "n",
+"miss": 0,
+"heard": "the Hall of Mirrors.",
+"w": [
+0.0,
+0.1,
+0.28,
+0.4
+]
+},
+"S18wjxr5": {
+"t": "Footprints.",
+"d": 0.98,
+"who": "n",
+"miss": 0,
+"heard": "Footprints",
+"w": [
+0.0
+]
+},
+"Sct39jv": {
+"t": "A coin.",
+"d": 1.11,
+"who": "n",
+"miss": 1,
+"heard": "Oh, a coin."
+},
+"Sct8fge": {
+"t": "A leaf.",
+"d": 1.09,
+"who": "n",
+"miss": 0,
+"heard": "A leaf.",
+"w": [
+0.0,
+0.48
+]
+},
+"S1itdt2f": {
+"t": "The first hall was made of glass and mirrors. But it was dark, and very still.",
+"d": 4.33,
+"who": "n",
+"miss": 0,
+"heard": "The first hall was made of glass and mirrors, but it was dark and very still.",
+"w": [
+0.0,
+0.12,
+0.36,
+0.66,
+0.84,
+1.04,
+1.16,
+1.44,
+1.74,
+2.46,
+2.64,
+2.72,
+2.84,
+3.14,
+3.52,
+3.76
+]
+},
+"Sb4o7bg": {
+"t": "High up in a corner sat a small round spark. She was hardly glowing at all.",
+"d": 4.3,
+"who": "n",
+"miss": 2,
+"heard": "High up in a corner set a small round spark. She was hardly glowing at all.",
+"w": [
+0.0,
+0.2,
+0.4,
+0.5,
+0.6,
+0.86,
+1.16,
+1.3,
+1.54,
+1.82,
+2.7,
+2.92,
+3.06,
+3.38,
+3.7,
+3.92
+]
+},
+"S4rzwjw": {
+"t": "The sunbeam bounced once. It bounced twice. And it landed right on the little spark.",
+"d": 4.73,
+"who": "n",
+"miss": 0,
+"heard": "The sunbeam bounced once, it bounced twice, and it landed right on the little spark.",
+"w": [
+0.0,
+0.1,
+0.58,
+0.84,
+1.74,
+1.82,
+2.12,
+2.9,
+3.0,
+3.08,
+3.36,
+3.68,
+3.92,
+4.0,
+4.16
+]
+},
+"S116hwcm": {
+"t": "And the whole hall filled with colours. Red, and orange, and yellow, and green, and blue.",
+"d": 5.18,
+"who": "n",
+"miss": 2,
+"heard": "and the whole hall filled with colors, red and orange and yellow and green and blue.",
+"w": [
+0.0,
+0.12,
+0.22,
+0.46,
+0.74,
+1.04,
+1.24,
+2.18,
+2.52,
+2.84,
+3.22,
+3.52,
+3.78,
+4.1,
+4.38,
+4.68
+]
+},
+"St2s1xx": {
+"t": "A flower.",
+"d": 0.93,
+"who": "n",
+"miss": 0,
+"heard": "A flower.",
+"w": [
+0.0,
+0.34
+]
+},
+"Sct7290": {
+"t": "A fish.",
+"d": 0.71,
+"who": "n",
+"miss": 0,
+"heard": "a fish.",
+"w": [
+0.0,
+0.12
+]
+},
+"S1afyog6": {
+"t": "A big flower of light opened on the wall. Its middle was as gold as honey.",
+"d": 4.17,
+"who": "n",
+"miss": 0,
+"heard": "A big flower of light opened on the wall. Its middle was as gold as honey.",
+"w": [
+0.0,
+0.12,
+0.34,
+0.68,
+0.9,
+1.12,
+1.44,
+1.64,
+1.74,
+2.44,
+2.58,
+2.86,
+3.08,
+3.18,
+3.44,
+3.64
+]
+},
+"Sytkvzo": {
+"t": "A big fish of light swam along the wall. It swam right over Cog's bald head.",
+"d": 4.97,
+"who": "n",
+"miss": 0,
+"heard": "A big fish of light swam along the wall. It swam right over Cog's bald head.",
+"w": [
+0.0,
+0.12,
+0.34,
+0.68,
+0.82,
+1.08,
+1.58,
+1.74,
+1.94,
+2.82,
+2.96,
+3.26,
+3.5,
+3.76,
+4.26,
+4.46
+]
+},
+"Skgxds0": {
+"t": "It bounces off.",
+"d": 1.08,
+"who": "n",
+"miss": 0,
+"heard": "It bounces off.",
+"w": [
+0.0,
+0.12,
+0.5
+]
+},
+"S1rwhyvq": {
+"t": "It falls asleep.",
+"d": 1.08,
+"who": "n",
+"miss": 0,
+"heard": "it falls asleep.",
+"w": [
+0.0,
+0.14,
+0.4
+]
+},
+"Sfrxuf7": {
+"t": "It eats cake.",
+"d": 1.03,
+"who": "n",
+"miss": 0,
+"heard": "It eats cake.",
+"w": [
+0.0,
+0.14,
+0.3
+]
+},
+"S1p6eoaf": {
+"t": "And under the window lay a tiny screw. It was still warm.",
+"d": 3.83,
+"who": "n",
+"miss": 0,
+"heard": "and under the window lay a tiny screw. It was still warm.",
+"w": [
+0.0,
+0.12,
+0.4,
+0.54,
+0.88,
+1.26,
+1.38,
+1.7,
+2.54,
+2.78,
+2.92,
+3.22
+]
+},
+"Sic7qqe": {
+"t": "The Door That Would Not Move.",
+"d": 1.52,
+"who": "n",
+"miss": 0,
+"heard": "The door that would not move.",
+"w": [
+0.0,
+0.14,
+0.4,
+0.56,
+0.72,
+0.92
+]
+},
+"S1me8fd6": {
+"t": "A tiny screw.",
+"d": 1.0,
+"who": "n",
+"miss": 0,
+"heard": "a tiny screw.",
+"w": [
+0.0,
+0.12,
+0.36
+]
+},
+"S1kco77r": {
+"t": "A key.",
+"d": 0.71,
+"who": "n",
+"miss": 0,
+"heard": "a key.",
+"w": [
+0.0,
+0.14
+]
+},
+"Scsqy84": {
+"t": "A sock.",
+"d": 1.4,
+"who": "n",
+"miss": 0,
+"heard": "a sock",
+"w": [
+0.0,
+0.32
+]
+},
+"S1q8ucyh": {
+"t": "The next hall was full of ropes and ramps. And in the middle, a giant wheel blocked the way.",
+"d": 5.5,
+"who": "n",
+"miss": 0,
+"heard": "The next hall was full of ropes and ramps, and in the middle, a giant wheel blocked the way.",
+"w": [
+0.0,
+0.1,
+0.32,
+0.66,
+0.88,
+1.08,
+1.2,
+1.5,
+1.74,
+2.54,
+2.8,
+2.94,
+3.02,
+3.64,
+3.78,
+4.1,
+4.48,
+4.8,
+5.06
+]
+},
+"S1hzdyy4": {
+"t": "Something shuffled behind a box.",
+"d": 1.84,
+"who": "n",
+"miss": 0,
+"heard": "Something shuffled behind a box.",
+"w": [
+0.0,
+0.38,
+0.88,
+1.16,
+1.36
+]
+},
+"Sawnbh2": {
+"t": "Out came a tiny robot. He looked like a teapot with a very big worry.",
+"d": 4.55,
+"who": "n",
+"miss": 0,
+"heard": "Out came a tiny robot. He looked like a teapot with a very big worry.",
+"w": [
+0.0,
+0.18,
+0.48,
+0.66,
+0.9,
+2.1,
+2.24,
+2.46,
+2.66,
+2.78,
+3.24,
+3.4,
+3.52,
+3.74,
+3.98
+]
+},
+"S17riylw": {
+"t": "Roll a ball first.",
+"d": 1.31,
+"who": "n",
+"miss": 0,
+"heard": "Roll a ball first.",
+"w": [
+0.0,
+0.26,
+0.42,
+0.66
+]
+},
+"S1n1j43z": {
+"t": "Blow a feather.",
+"d": 0.83,
+"who": "n",
+"miss": 0,
+"heard": "Blow a feather.",
+"w": [
+0.0,
+0.16,
+0.32
+]
+},
+"S1lj3tv": {
+"t": "They let a ball roll down. It rolled and rolled, all the way across the hall.",
+"d": 4.79,
+"who": "n",
+"miss": 0,
+"heard": "They let a ball roll down. It rolled and rolled all the way across the hall.",
+"w": [
+0.0,
+0.12,
+0.3,
+0.38,
+0.64,
+0.88,
+1.78,
+1.92,
+2.3,
+2.54,
+2.9,
+3.56,
+3.72,
+3.86,
+4.12,
+4.38
+]
+},
+"S1r677vv": {
+"t": "Juno blew as hard as she could. The feather went up, and landed on Tik's nose.",
+"d": 4.7,
+"who": "n",
+"miss": 2,
+"heard": "Juno blew as hard as she could. The feather went up and landed on Tick's nose.",
+"w": [
+0.0,
+0.28,
+0.48,
+0.72,
+1.04,
+1.14,
+1.26,
+2.26,
+2.34,
+2.54,
+2.78,
+3.02,
+3.44,
+3.74,
+3.94,
+4.24
+]
+},
+"S1w98gws": {
+"t": "At the bottom of the last ramp sat a red spark. He was pushing at the wall, and nothing happened.",
+"d": 5.46,
+"who": "n",
+"miss": 0,
+"heard": "At the bottom of the last ramp sat a red spark. He was pushing at the wall and nothing happened.",
+"w": [
+0.0,
+0.14,
+0.24,
+0.5,
+0.66,
+0.76,
+1.04,
+1.38,
+1.62,
+1.76,
+2.0,
+2.96,
+3.02,
+3.18,
+3.52,
+3.7,
+3.8,
+4.08,
+4.5,
+4.72
+]
+},
+"S20zd2e": {
+"t": "Far from the middle.",
+"d": 0.89,
+"who": "n",
+"miss": 1,
+"heard": "from the middle."
+},
+"Sfwqj4y": {
+"t": "In the middle.",
+"d": 0.71,
+"who": "n",
+"miss": 0,
+"heard": "in the middle.",
+"w": [
+0.0,
+0.16,
+0.28
+]
+},
+"S1frspmd": {
+"t": "In the air.",
+"d": 1.18,
+"who": "n",
+"miss": 0,
+"heard": "in the air.",
+"w": [
+0.0,
+0.46,
+0.66
+]
+},
+"Scyxgwg": {
+"t": "Tik looked at his feet. He did not say anything at all.",
+"d": 3.19,
+"who": "n",
+"miss": 2,
+"heard": "Tick looked at his feet. He did not say anything at all.",
+"w": [
+0.0,
+0.24,
+0.4,
+0.56,
+0.68,
+1.58,
+1.72,
+1.82,
+2.0,
+2.24,
+2.64,
+2.82
+]
+},
+"S1nyhiw5": {
+"t": "The Cheeky Magnet.",
+"d": 1.33,
+"who": "n",
+"miss": 0,
+"heard": "The Cheeky Magnet.",
+"w": [
+0.0,
+0.16,
+0.66
+]
+},
+"Seqpnpn": {
+"t": "A teapot.",
+"d": 0.81,
+"who": "n",
+"miss": 0,
+"heard": "a teapot.",
+"w": [
+0.0,
+0.12
+]
+},
+"S4u23h4": {
+"t": "A big robot.",
+"d": 1.64,
+"who": "n",
+"miss": 1,
+"heard": "Huh, a big robot."
+},
+"S1wyni1w": {
+"t": "On top of a box stood a red magnet. She had a spanner, two spoons, and Cog's oil can.",
+"d": 5.56,
+"who": "n",
+"miss": 2,
+"heard": "On top of a box stood a red magnet. She had a spanner, two spoons, and Cogs oil can.",
+"w": [
+0.0,
+0.14,
+0.34,
+0.48,
+0.56,
+0.84,
+1.2,
+1.34,
+1.56,
+2.74,
+2.82,
+2.96,
+3.04,
+3.68,
+3.8,
+4.42,
+4.52,
+4.9,
+5.02
+]
+},
+"S1bpdlvd": {
+"t": "Pull through paper.",
+"d": 1.12,
+"who": "n",
+"miss": 1,
+"heard": "through paper."
+},
+"S1vpuhh1": {
+"t": "Make a long chain.",
+"d": 1.52,
+"who": "n",
+"miss": 0,
+"heard": "Make a long chain.",
+"w": [
+0.0,
+0.24,
+0.48,
+0.8
+]
+},
+"Snuik0r": {
+"t": "Magna held a nail under a sheet of paper. And the nail danced on the other side!",
+"d": 4.44,
+"who": "n",
+"miss": 0,
+"heard": "Magna held a nail under a sheet of paper, and the nail danced on the other side.",
+"w": [
+0.0,
+0.38,
+0.6,
+0.72,
+0.94,
+1.28,
+1.42,
+1.56,
+1.68,
+2.4,
+2.68,
+2.78,
+3.0,
+3.4,
+3.62,
+3.72,
+3.84
+]
+},
+"S121r7lp": {
+"t": "One nail stuck to Magna. A second nail stuck to the first. And a third one to the second!",
+"d": 4.59,
+"who": "n",
+"miss": 2,
+"heard": "One nail stuck to Madna, a second nail stuck to the first, and the third one to the second.",
+"w": [
+0.0,
+0.22,
+0.46,
+0.7,
+0.86,
+1.56,
+1.66,
+1.92,
+2.2,
+2.38,
+2.56,
+2.62,
+3.2,
+3.3,
+3.4,
+3.64,
+3.84,
+3.98,
+4.08
+]
+},
+"Syidsjm": {
+"t": "Magna turned around. And whoosh! She pushed the magic push right back to the red spark.",
+"d": 4.48,
+"who": "n",
+"miss": 0,
+"heard": "Magna turned around, and whoosh, she pushed the magic push right back to the red spark.",
+"w": [
+0.0,
+0.36,
+0.56,
+1.34,
+1.48,
+2.16,
+2.32,
+2.52,
+2.7,
+2.92,
+3.16,
+3.4,
+3.62,
+3.74,
+3.84,
+3.96
+]
+},
+"Sg057at": {
+"t": "And Tik put both his little hands over his ears.",
+"d": 2.46,
+"who": "n",
+"miss": 2,
+"heard": "and Teet put both his little hands over his ears.",
+"w": [
+0.0,
+0.14,
+0.42,
+0.56,
+0.82,
+1.0,
+1.18,
+1.48,
+1.72,
+1.9
+]
+},
+"Syphgo4": {
+"t": "Iron things.",
+"d": 1.37,
+"who": "n",
+"miss": 0,
+"heard": "Iron things.",
+"w": [
+0.0,
+0.64
+]
+},
+"S1k1lvna": {
+"t": "Socks.",
+"d": 0.65,
+"who": "n",
+"miss": 2,
+"heard": "Wilds.",
+"w": [
+0.0
+]
+},
+"Sl2zt15": {
+"t": "Leaves.",
+"d": 0.65,
+"who": "n",
+"miss": 0,
+"heard": "leaves.",
+"w": [
+0.0
+]
+},
+"Scv9xbf": {
+"t": "So then there were four of them. But when they opened the next door, their breath turned to clouds.",
+"d": 5.09,
+"who": "n",
+"miss": 0,
+"heard": "So then there were four of them, but when they opened the next door, their breath turned to clouds.",
+"w": [
+0.0,
+0.24,
+0.5,
+0.7,
+0.86,
+1.08,
+1.24,
+1.8,
+2.02,
+2.14,
+2.26,
+2.52,
+2.7,
+2.9,
+3.6,
+3.72,
+3.96,
+4.32,
+4.48
+]
+},
+"Sndv0fx": {
+"t": "The Frozen Pipes.",
+"d": 1.03,
+"who": "n",
+"miss": 0,
+"heard": "the frozen pipes.",
+"w": [
+0.0,
+0.1,
+0.38
+]
+},
+"Stp0x9n": {
+"t": "Iron.",
+"d": 1.5,
+"who": "n",
+"miss": 1,
+"heard": "Ooh, ooh, iron."
+},
+"Stotjb1": {
+"t": "Cake.",
+"d": 1.63,
+"who": "n",
+"miss": 1,
+"heard": "Boos. Cake."
+},
+"Spmqfx3": {
+"t": "All the pipes were frozen. Ice hung from the roof like long white teeth.",
+"d": 4.17,
+"who": "n",
+"miss": 0,
+"heard": "All the pipes were frozen, ice hung from the roof like long white teeth.",
+"w": [
+0.0,
+0.18,
+0.3,
+0.58,
+0.8,
+1.64,
+1.86,
+2.14,
+2.34,
+2.48,
+2.7,
+2.96,
+3.28,
+3.54
+]
+},
+"Stwhkh0": {
+"t": "In the middle of the hall, inside a block of ice, somebody was knocking.",
+"d": 3.78,
+"who": "n",
+"miss": 0,
+"heard": "In the middle of the hall, inside a block of ice, somebody was knocking.",
+"w": [
+0.0,
+0.12,
+0.24,
+0.48,
+0.68,
+0.8,
+1.26,
+1.54,
+1.72,
+1.9,
+2.1,
+2.72,
+3.0,
+3.2
+]
+},
+"Sj7si8w": {
+"t": "Warm it up.",
+"d": 0.72,
+"who": "n",
+"miss": 0,
+"heard": "Warm it up.",
+"w": [
+0.0,
+0.16,
+0.3
+]
+},
+"S1pd6bk6": {
+"t": "Hit it hard.",
+"d": 1.23,
+"who": "n",
+"miss": 0,
+"heard": "Hit it hard.",
+"w": [
+0.0,
+0.64,
+0.74
+]
+},
+"Sjdelm9": {
+"t": "A warm beam came through the wall. Drip. Drip. Drip, went the ice.",
+"d": 4.7,
+"who": "n",
+"miss": 0,
+"heard": "A warm beam came through the wall, drip, drip, drip, went the ice.",
+"w": [
+0.0,
+0.1,
+0.36,
+0.66,
+0.96,
+1.18,
+1.3,
+1.92,
+2.66,
+3.3,
+3.92,
+4.0,
+4.18
+]
+},
+"S19fqhjk": {
+"t": "They were still frozen. So they tried something warm. Drip. Drip. Drip, went the ice.",
+"d": 5.96,
+"who": "n",
+"miss": 0,
+"heard": "They were still frozen, so they tried something warm. Drip, drip, drip, went the ice.",
+"w": [
+0.0,
+0.12,
+0.24,
+0.46,
+1.38,
+1.64,
+1.78,
+2.0,
+2.28,
+3.24,
+4.02,
+4.64,
+5.26,
+5.34,
+5.5
+]
+},
+"Stskq7": {
+"t": "Splash! Out jumped the water spark, and she hugged everybody. Now everybody was wet.",
+"d": 6.09,
+"who": "n",
+"miss": 0,
+"heard": "Splash! Out jumped the water spark and she hugged everybody. Now everybody was wet.",
+"w": [
+0.0,
+1.0,
+1.22,
+1.5,
+1.74,
+1.96,
+2.34,
+2.92,
+3.1,
+3.52,
+4.58,
+4.78,
+5.32,
+5.62
+]
+},
+"S1kqlnhl": {
+"t": "Tik's little light went dim. A drop ran down his face. It was only ice water. Or maybe it was not.",
+"d": 6.32,
+"who": "n",
+"miss": 2,
+"heard": "Tick's little light went dim, a drop ran down his face, it was only ice water, or maybe it was not.",
+"w": [
+0.0,
+0.32,
+0.5,
+0.74,
+0.9,
+1.68,
+1.86,
+2.08,
+2.32,
+2.48,
+2.66,
+3.44,
+3.56,
+3.7,
+3.98,
+4.26,
+5.04,
+5.2,
+5.48,
+5.72,
+5.84
+]
+},
+"Svsx1xr": {
+"t": "Very hot water.",
+"d": 1.12,
+"who": "n",
+"miss": 0,
+"heard": "Very hot water.",
+"w": [
+0.0,
+0.38,
+0.58
+]
+},
+"S1wo0ahk": {
+"t": "Very cold water.",
+"d": 1.13,
+"who": "n",
+"miss": 1,
+"heard": "the very cold water."
+},
+"Sx0f2xu": {
+"t": "A wet sock.",
+"d": 0.9,
+"who": "n",
+"miss": 1,
+"heard": "wet sock."
+},
+"S1liuy2i": {
+"t": "Everybody looked at Tik. But Tik was looking at the floor.",
+"d": 3.22,
+"who": "n",
+"miss": 2,
+"heard": "Everybody looked at Tick, but Tick was looking at the floor.",
+"w": [
+0.0,
+0.38,
+0.62,
+0.78,
+1.52,
+1.78,
+2.08,
+2.24,
+2.46,
+2.64,
+2.74
+]
+},
+"S1vcr900": {
+"t": "The Upside Down Rain.",
+"d": 1.81,
+"who": "n",
+"miss": 0,
+"heard": "The upside down rain.",
+"w": [
+0.0,
+0.62,
+0.94,
+1.28
+]
+},
+"S5fr036": {
+"t": "A bent antenna.",
+"d": 1.88,
+"who": "n",
+"miss": 0,
+"heard": "a bent antenna",
+"w": [
+0.0,
+0.26,
+1.14
+]
+},
+"S1kco34d": {
+"t": "A hat.",
+"d": 1.37,
+"who": "n",
+"miss": 1,
+"heard": "or a hat."
+},
+"S1kco0ee": {
+"t": "A cat.",
+"d": 1.09,
+"who": "n",
+"miss": 0,
+"heard": "a cat.",
+"w": [
+0.0,
+0.3
+]
+},
+"Suwljss": {
+"t": "Now the ice was melting. Drip, drip, splash! The water came up to their knees.",
+"d": 5.96,
+"who": "n",
+"miss": 0,
+"heard": "Now the ice was melting. Drip, drip, splash! The water came up to their knees.",
+"w": [
+0.0,
+0.3,
+0.52,
+0.78,
+0.9,
+1.8,
+2.34,
+2.9,
+4.4,
+4.56,
+4.78,
+5.02,
+5.16,
+5.28,
+5.4
+]
+},
+"Sfaaln": {
+"t": "They all climbed in. And the warm light made the water steam. Up, up, up it went.",
+"d": 5.43,
+"who": "n",
+"miss": 0,
+"heard": "they all climbed in, and the warm light made the water steam, up, up, up it went.",
+"w": [
+0.0,
+0.12,
+0.36,
+0.68,
+1.34,
+1.7,
+1.82,
+2.06,
+2.32,
+2.56,
+2.68,
+2.9,
+3.82,
+4.32,
+4.64,
+4.8,
+4.92
+]
+},
+"S1xt8bwt": {
+"t": "High up under the cold roof, the steam turned back into drops. And it rained, inside!",
+"d": 5.44,
+"who": "n",
+"miss": 0,
+"heard": "High up under the cold roof, the steam turned back into drops, and it rained inside!",
+"w": [
+0.0,
+0.18,
+0.38,
+0.54,
+0.68,
+0.86,
+1.56,
+1.66,
+1.94,
+2.2,
+2.44,
+2.62,
+3.56,
+3.78,
+3.9,
+4.32
+]
+},
+"S1nkvshq": {
+"t": "A small cloud.",
+"d": 0.95,
+"who": "n",
+"miss": 0,
+"heard": "a small cloud.",
+"w": [
+0.0,
+0.12,
+0.36
+]
+},
+"Skxwmb4": {
+"t": "A snowflake.",
+"d": 0.88,
+"who": "n",
+"miss": 0,
+"heard": "a snowflake.",
+"w": [
+0.0,
+0.1
+]
+},
+"S14g5vz7": {
+"t": "A tiny cloud floated over to Tik. It rained on his head, but only a little bit.",
+"d": 4.92,
+"who": "n",
+"miss": 2,
+"heard": "A tiny cloud floated over to tick. It rained on his head, but only a little bit.",
+"w": [
+0.0,
+0.12,
+0.42,
+0.8,
+1.26,
+1.52,
+1.7,
+2.48,
+2.58,
+2.84,
+3.04,
+3.18,
+3.68,
+3.78,
+4.06,
+4.24,
+4.42
+]
+},
+"S1d88eeh": {
+"t": "A snowflake landed on Tik's hand. It had six points, like a star.",
+"d": 4.12,
+"who": "n",
+"miss": 2,
+"heard": "A snowflake landed on Tick's hand. It had six points, like a star.",
+"w": [
+0.0,
+0.12,
+0.62,
+0.88,
+1.06,
+1.34,
+2.16,
+2.32,
+2.48,
+2.74,
+3.36,
+3.54,
+3.62
+]
+},
+"S1g97mzv": {
+"t": "Up into the air.",
+"d": 1.0,
+"who": "n",
+"miss": 0,
+"heard": "up into the air.",
+"w": [
+0.0,
+0.18,
+0.44,
+0.62
+]
+},
+"Sq7x9fc": {
+"t": "Into a sock.",
+"d": 0.97,
+"who": "n",
+"miss": 0,
+"heard": "into a sock.",
+"w": [
+0.0,
+0.22,
+0.4
+]
+},
+"S5pl83t": {
+"t": "To bed.",
+"d": 0.61,
+"who": "n",
+"miss": 1,
+"heard": "bed."
+},
+"S5oaj72": {
+"t": "Juno wanted to ask one more question. But then she smelled something. Dry leaves.",
+"d": 4.97,
+"who": "n",
+"miss": 0,
+"heard": "Juno wanted to ask one more question, but then she smelled something. Dry leaves.",
+"w": [
+0.0,
+0.3,
+0.52,
+0.74,
+0.96,
+1.26,
+1.44,
+2.26,
+2.44,
+2.68,
+2.88,
+3.16,
+4.06,
+4.32
+]
+},
+"Srzb4vw": {
+"t": "The Sleeping Garden.",
+"d": 1.23,
+"who": "n",
+"miss": 0,
+"heard": "The Sleeping Garden.",
+"w": [
+0.0,
+0.12,
+0.5
+]
+},
+"S4lngwy": {
+"t": "Quiet things.",
+"d": 0.92,
+"who": "n",
+"miss": 0,
+"heard": "Quiet things.",
+"w": [
+0.0,
+0.22
+]
+},
+"S1urppxo": {
+"t": "Loud things.",
+"d": 1.99,
+"who": "n",
+"miss": 1,
+"heard": "to loud things."
+},
+"S1ithosh": {
+"t": "Hard things.",
+"d": 1.45,
+"who": "n",
+"miss": 0,
+"heard": "Hard things.",
+"w": [
+0.0,
+0.7
+]
+},
+"Szwucai": {
+"t": "The glass garden was all brown. In the last pot, one small seedling was still awake.",
+"d": 5.05,
+"who": "n",
+"miss": 0,
+"heard": "The glass garden was all brown. In the last pot, one small seedling was still awake.",
+"w": [
+0.0,
+0.1,
+0.32,
+0.7,
+0.94,
+1.08,
+1.92,
+2.1,
+2.2,
+2.46,
+3.22,
+3.44,
+3.74,
+4.18,
+4.38,
+4.54
+]
+},
+"S144372b": {
+"t": "The pot with water and light grew tall. The dark one went pale. The dry one went flop.",
+"d": 5.2,
+"who": "n",
+"miss": 0,
+"heard": "The pot with water and light grew tall, the dark one went pale, the dry one went flop.",
+"w": [
+0.0,
+0.1,
+0.28,
+0.44,
+0.76,
+1.02,
+1.3,
+1.54,
+2.16,
+2.52,
+2.78,
+2.92,
+3.1,
+3.96,
+4.04,
+4.24,
+4.46,
+4.64
+]
+},
+"S1643jf5": {
+"t": "Sing to me.",
+"d": 1.73,
+"who": "n",
+"miss": 1,
+"heard": "Key. Sing to me."
+},
+"S9kq82n": {
+"t": "Give me a drink.",
+"d": 0.85,
+"who": "n",
+"miss": 0,
+"heard": "Give me a drink.",
+"w": [
+0.0,
+0.08,
+0.2,
+0.28
+]
+},
+"Sqv0dwd": {
+"t": "Juno sang a song about a snail. The seedling did not grow, but it danced.",
+"d": 4.38,
+"who": "n",
+"miss": 0,
+"heard": "Juno sang a song about a snail. The seedling did not grow, but it danced.",
+"w": [
+0.0,
+0.32,
+0.5,
+0.6,
+0.88,
+1.06,
+1.2,
+2.04,
+2.16,
+2.54,
+2.72,
+2.88,
+3.54,
+3.66,
+3.76
+]
+},
+"Smotagy": {
+"t": "Tik took the spoon, and gave it a drink. He did it so gently that not one drop fell.",
+"d": 5.18,
+"who": "n",
+"miss": 2,
+"heard": "Tick took the spoon and gave it a drink. He did it so gently that not one drop fell.",
+"w": [
+0.0,
+0.22,
+0.4,
+0.56,
+0.84,
+1.26,
+1.46,
+1.56,
+1.62,
+2.46,
+2.58,
+2.74,
+2.84,
+3.04,
+3.38,
+3.74,
+3.92,
+4.24,
+4.54
+]
+},
+"S1qyp3ep": {
+"t": "Only one.",
+"d": 1.73,
+"who": "n",
+"miss": 0,
+"heard": "Only one.",
+"w": [
+0.0,
+1.08
+]
+},
+"Soqwy20": {
+"t": "Green leaves came out, all over the garden. But the life spark was nowhere to be seen.",
+"d": 4.63,
+"who": "n",
+"miss": 0,
+"heard": "Green leaves came out all over the garden, but the life spark was nowhere to be seen.",
+"w": [
+0.0,
+0.18,
+0.48,
+0.74,
+1.02,
+1.52,
+1.72,
+1.84,
+2.56,
+2.82,
+2.92,
+3.1,
+3.36,
+3.54,
+3.78,
+3.98,
+4.1
+]
+},
+"S1wrvab0": {
+"t": "The Smallest Forest.",
+"d": 1.3,
+"who": "n",
+"miss": 1,
+"heard": "It's the smallest forest."
+},
+"Sg5bpch": {
+"t": "Light and water.",
+"d": 1.14,
+"who": "n",
+"miss": 0,
+"heard": "light and water.",
+"w": [
+0.0,
+0.4,
+0.62
+]
+},
+"S1hslbzp": {
+"t": "Cake and milk.",
+"d": 1.12,
+"who": "n",
+"miss": 2,
+"heard": "gait and milk.",
+"w": [
+0.0,
+0.26,
+0.48
+]
+},
+"Sf4bosj": {
+"t": "They went down between the roots. For somebody as small as an ant, grass is a forest.",
+"d": 4.74,
+"who": "n",
+"miss": 0,
+"heard": "They went down between the roots. For somebody as small as an ant, grass is a forest.",
+"w": [
+0.0,
+0.12,
+0.3,
+0.52,
+0.76,
+0.96,
+1.62,
+1.84,
+2.22,
+2.42,
+2.64,
+2.82,
+2.94,
+3.52,
+3.8,
+4.08,
+4.18
+]
+},
+"S4icikg": {
+"t": "The bee flew from flower to flower. And yellow dust stuck to her tummy.",
+"d": 3.87,
+"who": "n",
+"miss": 0,
+"heard": "The bee flew from flower to flower, and yellow dust stuck to her tummy.",
+"w": [
+0.0,
+0.08,
+0.32,
+0.64,
+0.88,
+1.2,
+1.38,
+2.04,
+2.28,
+2.52,
+2.82,
+3.06,
+3.26,
+3.36
+]
+},
+"S1c610lm": {
+"t": "The bee.",
+"d": 1.13,
+"who": "n",
+"miss": 2,
+"heard": "The B.",
+"w": [
+0.0,
+0.66
+]
+},
+"Sxtzmvl": {
+"t": "The snail.",
+"d": 1.02,
+"who": "n",
+"miss": 0,
+"heard": "The snail.",
+"w": [
+0.0,
+0.46
+]
+},
+"S8blzcd": {
+"t": "They followed the bee. She danced in a circle, to tell her sisters where the flowers are.",
+"d": 4.29,
+"who": "n",
+"miss": 0,
+"heard": "they followed the bee, she danced in a circle to tell her sisters where the flowers are.",
+"w": [
+0.0,
+0.12,
+0.44,
+0.64,
+1.42,
+1.54,
+1.78,
+2.0,
+2.08,
+2.38,
+2.6,
+2.76,
+2.9,
+3.16,
+3.46,
+3.56,
+3.84
+]
+},
+"S3l2o4l": {
+"t": "They followed the snail. It took a very, very, very long time.",
+"d": 4.28,
+"who": "n",
+"miss": 0,
+"heard": "they followed the snail. It took a very, very, very long time.",
+"w": [
+0.0,
+0.18,
+0.5,
+0.72,
+1.34,
+1.56,
+1.78,
+1.98,
+2.4,
+2.92,
+3.34,
+3.66
+]
+},
+"S1i0mmhd": {
+"t": "Under the biggest root lay the life spark. He had a leaf for a blanket.",
+"d": 4.29,
+"who": "n",
+"miss": 2,
+"heard": "Under the biggest route lay the life -spark. He had a leaf for a blanket.",
+"w": [
+0.0,
+0.22,
+0.4,
+0.66,
+1.1,
+1.44,
+1.56,
+1.78,
+2.54,
+2.9,
+3.06,
+3.16,
+3.34,
+3.6,
+3.68
+]
+},
+"S1kgxabq": {
+"t": "Eight.",
+"d": 1.2,
+"who": "n",
+"miss": 1,
+"heard": "Mmm. Eight."
+},
+"S1edru99": {
+"t": "Four sparks were awake. Only two were left.",
+"d": 2.84,
+"who": "n",
+"miss": 0,
+"heard": "Four sparks were awake, only two were left.",
+"w": [
+0.0,
+0.24,
+0.62,
+0.92,
+1.66,
+1.88,
+2.16,
+2.3
+]
+},
+"Su3123q": {
+"t": "But when they looked around, somebody was missing. The little teapot robot was gone.",
+"d": 5.21,
+"who": "n",
+"miss": 0,
+"heard": "But when they looked around, somebody was missing. The little teapot robot was gone.",
+"w": [
+0.0,
+0.12,
+0.32,
+0.5,
+0.64,
+1.56,
+2.0,
+2.3,
+3.32,
+3.4,
+3.62,
+4.16,
+4.42,
+4.7
+]
+},
+"S1vokaxl": {
+"t": "And far away in the dark, they heard a very small sound. Somebody was crying.",
+"d": 5.1,
+"who": "n",
+"miss": 0,
+"heard": "and far away in the dark, they heard a very small sound. Somebody was crying.",
+"w": [
+0.0,
+0.14,
+0.44,
+0.72,
+0.92,
+1.0,
+1.72,
+1.86,
+2.08,
+2.18,
+2.42,
+2.74,
+3.88,
+4.22,
+4.46
+]
+},
+"Ssh2ejj": {
+"t": "The Giant in the Dark.",
+"d": 1.43,
+"who": "n",
+"miss": 0,
+"heard": "The Giant in the Dark.",
+"w": [
+0.0,
+0.08,
+0.46,
+0.8,
+0.9
+]
+},
+"S1c93qg7": {
+"t": "Tik.",
+"d": 0.69,
+"who": "n",
+"miss": 2,
+"heard": "Tick.",
+"w": [
+0.0
+]
+},
+"S1c93zui": {
+"t": "Cog.",
+"d": 0.56,
+"who": "n",
+"miss": 2,
+"heard": "Kiru.",
+"w": [
+0.0
+]
+},
+"Sdfqvkn": {
+"t": "The next hall was as dark as a pocket. And in the middle stood a giant.",
+"d": 4.1,
+"who": "n",
+"miss": 0,
+"heard": "The next hall was as dark as a pocket and in the middle stood a giant.",
+"w": [
+0.0,
+0.1,
+0.34,
+0.62,
+0.86,
+0.96,
+1.22,
+1.38,
+1.46,
+1.72,
+2.46,
+2.56,
+2.66,
+2.88,
+3.18,
+3.38
+]
+},
+"S381o8g": {
+"t": "The spark jumped! It fizzed, it crackled, and up it went, right into Rumbo's window.",
+"d": 5.18,
+"who": "n",
+"miss": 2,
+"heard": "The spark jumped, it fizzed, it crackled, and up it went right into Rumba's window.",
+"w": [
+0.0,
+0.1,
+0.32,
+1.14,
+1.24,
+1.96,
+2.02,
+2.8,
+2.86,
+3.1,
+3.2,
+3.4,
+3.86,
+4.18,
+4.66
+]
+},
+"S1n61i19": {
+"t": "Good morning!",
+"d": 0.94,
+"who": "n",
+"miss": 1,
+"heard": "Morning."
+},
+"Syeluz9": {
+"t": "Sorry to wake you!",
+"d": 1.35,
+"who": "n",
+"miss": 1,
+"heard": "Who's sorry to wake you?"
+},
+"S8hiolz": {
+"t": "Rumbo stood up. He was as tall as a teapot on top of a teapot on top of a teapot.",
+"d": 5.01,
+"who": "n",
+"miss": 2,
+"heard": "Rumbos stood up. He was as tall as a teapot on top of a teapot on top of a teapot.",
+"w": [
+0.0,
+0.38,
+0.56,
+1.24,
+1.38,
+1.56,
+1.72,
+2.0,
+2.18,
+2.28,
+2.72,
+2.88,
+3.12,
+3.28,
+3.34,
+3.8,
+3.98,
+4.18,
+4.34,
+4.42
+]
+},
+"S1kco3ra": {
+"t": "A gap.",
+"d": 0.56,
+"who": "n",
+"miss": 0,
+"heard": "a gap.",
+"w": [
+0.0,
+0.12
+]
+},
+"Sct1z7i": {
+"t": "A drum.",
+"d": 0.87,
+"who": "n",
+"miss": 1,
+"heard": "drum"
+},
+"S1q1nltl": {
+"t": "Then Rumbo told them a story. He told it slowly, so it took a while.",
+"d": 3.75,
+"who": "n",
+"miss": 2,
+"heard": "Then Rumba told them a story. He told it slowly, so it took a while.",
+"w": [
+0.0,
+0.22,
+0.5,
+0.76,
+0.94,
+0.98,
+1.74,
+1.86,
+2.08,
+2.22,
+2.82,
+2.96,
+3.1,
+3.2,
+3.32
+]
+},
+"S17dtmrg": {
+"t": "The One Who Was Hiding.",
+"d": 1.3,
+"who": "n",
+"miss": 0,
+"heard": "the one who was hiding.",
+"w": [
+0.0,
+0.1,
+0.32,
+0.58,
+0.72
+]
+},
+"S1jfuoae": {
+"t": "Rumbo.",
+"d": 0.53,
+"who": "n",
+"miss": 2,
+"heard": "rumble.",
+"w": [
+0.0
+]
+},
+"S1k1awqd": {
+"t": "Magna.",
+"d": 0.76,
+"who": "n",
+"miss": 0,
+"heard": "Magna.",
+"w": [
+0.0
+]
+},
+"Sl48ul": {
+"t": "They found him behind the great wheel. He was so small that they nearly walked past him.",
+"d": 4.88,
+"who": "n",
+"miss": 0,
+"heard": "They found him behind the Great Wheel. He was so small that they nearly walked past him.",
+"w": [
+0.0,
+0.12,
+0.42,
+0.58,
+0.84,
+1.06,
+1.24,
+2.06,
+2.22,
+2.38,
+2.6,
+3.0,
+3.4,
+3.54,
+3.78,
+4.12,
+4.38
+]
+},
+"S1txku7l": {
+"t": "Nobody was angry. It is hard to be angry with a crying teapot.",
+"d": 3.73,
+"who": "n",
+"miss": 0,
+"heard": "Nobody was angry. It is hard to be angry with a crying teapot.",
+"w": [
+0.0,
+0.3,
+0.64,
+1.42,
+1.54,
+1.66,
+1.88,
+2.04,
+2.16,
+2.46,
+2.64,
+2.74,
+3.06
+]
+},
+"S1kco2tm": {
+"t": "A hug.",
+"d": 0.57,
+"who": "n",
+"miss": 0,
+"heard": "a hug.",
+"w": [
+0.0,
+0.18
+]
+},
+"S1pbofwn": {
+"t": "Somebody to listen.",
+"d": 1.49,
+"who": "n",
+"miss": 0,
+"heard": "Somebody to listen.",
+"w": [
+0.0,
+0.68,
+0.94
+]
+},
+"S10tcfkp": {
+"t": "Juno gave him a hug. She was careful, because of the antenna.",
+"d": 3.42,
+"who": "n",
+"miss": 0,
+"heard": "Juno gave him a hug. She was careful because of the antenna.",
+"w": [
+0.0,
+0.3,
+0.5,
+0.66,
+0.72,
+1.46,
+1.58,
+1.72,
+2.1,
+2.52,
+2.7,
+2.82
+]
+},
+"S15qhyyj": {
+"t": "So Juno sat down next to him, and listened. She did not say one word.",
+"d": 3.97,
+"who": "n",
+"miss": 0,
+"heard": "So Juno sat down next to him and listened. She did not say one word.",
+"w": [
+0.0,
+0.18,
+0.48,
+0.66,
+0.88,
+1.08,
+1.26,
+1.4,
+1.66,
+2.54,
+2.62,
+2.74,
+2.92,
+3.2,
+3.46
+]
+},
+"Sl5jxy0": {
+"t": "They tried a tin lid. Much too clangy! They tried a wooden spoon. Still too noisy.",
+"d": 5.4,
+"who": "n",
+"miss": 0,
+"heard": "They tried a tin lid, much too clangy, they tried a wooden spoon, still too noisy.",
+"w": [
+0.0,
+0.18,
+0.42,
+0.58,
+0.78,
+1.48,
+1.72,
+1.92,
+2.7,
+2.86,
+3.06,
+3.16,
+3.34,
+4.26,
+4.56,
+4.78
+]
+},
+"Serjla5": {
+"t": "And then Juno took off her two woolly socks. Soft, thick, warm, stripy socks.",
+"d": 5.53,
+"who": "n",
+"miss": 0,
+"heard": "and then Juno took off her two woolly socks. Soft, thick, warm, stripy socks.",
+"w": [
+0.0,
+0.2,
+0.38,
+0.76,
+0.94,
+1.18,
+1.36,
+1.58,
+1.9,
+2.92,
+3.38,
+4.06,
+4.5,
+4.82
+]
+},
+"Si0rb35": {
+"t": "A wobble.",
+"d": 0.6,
+"who": "n",
+"miss": 0,
+"heard": "a wobble.",
+"w": [
+0.0,
+0.12
+]
+},
+"S1v7exmb": {
+"t": "A stone.",
+"d": 1.49,
+"who": "n",
+"miss": 1,
+"heard": "Ooh, a stone."
+},
+"Sumzo54": {
+"t": "The Hall of Sounds.",
+"d": 1.76,
+"who": "n",
+"miss": 0,
+"heard": "The Hall of Sounds",
+"w": [
+0.0,
+0.56,
+0.86,
+1.02
+]
+},
+"S1c61cow": {
+"t": "The sun.",
+"d": 1.42,
+"who": "n",
+"miss": 1,
+"heard": "Oh, the sun."
+},
+"Stp41ci": {
+"t": "Milk.",
+"d": 0.6,
+"who": "n",
+"miss": 1,
+"heard": "a milk."
+},
+"S1gvv7dv": {
+"t": "The last hall was full of golden pipes. Some were as short as a finger. Some were as tall as a tower.",
+"d": 5.57,
+"who": "n",
+"miss": 0,
+"heard": "The last hall was full of golden pipes, some were as short as a finger, some were as tall as a tower.",
+"w": [
+0.0,
+0.12,
+0.38,
+0.62,
+0.84,
+1.1,
+1.2,
+1.48,
+2.4,
+2.68,
+2.84,
+2.96,
+3.12,
+3.28,
+3.34,
+4.06,
+4.28,
+4.42,
+4.54,
+4.78,
+4.96,
+5.04
+]
+},
+"S13ht46n": {
+"t": "Pop! Out flew the sock, and out flew the sound spark, singing at the top of his voice.",
+"d": 4.72,
+"who": "n",
+"miss": 2,
+"heard": "Up out flew the sock and out flew the sound spark singing at the top of his voice.",
+"w": [
+0.0,
+0.24,
+0.68,
+0.9,
+1.04,
+1.32,
+1.76,
+2.02,
+2.22,
+2.38,
+2.62,
+2.9,
+3.44,
+3.68,
+3.76,
+4.0,
+4.12,
+4.22
+]
+},
+"S1jylij4": {
+"t": "And he sang so quietly that you could hear the dust dance.",
+"d": 3.19,
+"who": "n",
+"miss": 0,
+"heard": "and he sang so quietly that you could hear the dust dance.",
+"w": [
+0.0,
+0.12,
+0.22,
+0.42,
+0.68,
+1.12,
+1.62,
+1.76,
+1.88,
+2.14,
+2.3,
+2.56
+]
+},
+"Sp521zn": {
+"t": "A sleepy song.",
+"d": 1.01,
+"who": "n",
+"miss": 0,
+"heard": "a sleepy song.",
+"w": [
+0.0,
+0.08,
+0.38
+]
+},
+"S1fu45hs": {
+"t": "A marching song.",
+"d": 1.33,
+"who": "n",
+"miss": 0,
+"heard": "A marching song.",
+"w": [
+0.0,
+0.48,
+0.76
+]
+},
+"S1ernm61": {
+"t": "They sang a sleepy song. Rumbo nearly went back to bed.",
+"d": 3.75,
+"who": "n",
+"miss": 2,
+"heard": "They sang a sleepy song. Rumble nearly went back to bed.",
+"w": [
+0.0,
+0.2,
+0.52,
+0.7,
+1.02,
+2.1,
+2.36,
+2.66,
+2.96,
+3.16,
+3.32
+]
+},
+"S83hjw9": {
+"t": "They sang a marching song. But on tiptoe, and in a whisper.",
+"d": 3.59,
+"who": "n",
+"miss": 0,
+"heard": "They sang a marching song, but on tiptoe and in a whisper.",
+"w": [
+0.0,
+0.18,
+0.44,
+0.58,
+0.86,
+1.62,
+1.86,
+1.98,
+2.68,
+2.82,
+3.0,
+3.08
+]
+},
+"S8oyp8m": {
+"t": "The long one.",
+"d": 1.39,
+"who": "n",
+"miss": 1,
+"heard": "Yeah, the long one."
+},
+"S1cwqf9a": {
+"t": "The short one.",
+"d": 0.96,
+"who": "n",
+"miss": 0,
+"heard": "The short one.",
+"w": [
+0.0,
+0.32,
+0.54
+]
+},
+"Squro4c": {
+"t": "The sock.",
+"d": 1.4,
+"who": "n",
+"miss": 1,
+"heard": "Oh, the sock."
+},
+"Sbvqw9k": {
+"t": "But Tik stood still. His little lamp was blinking very fast.",
+"d": 3.58,
+"who": "n",
+"miss": 2,
+"heard": "But Tick stood still, his little lamp was blinking very fast.",
+"w": [
+0.0,
+0.14,
+0.36,
+0.58,
+1.4,
+1.54,
+1.74,
+2.06,
+2.2,
+2.52,
+2.86
+]
+},
+"Susokz5": {
+"t": "The Quiet Machine.",
+"d": 2.33,
+"who": "n",
+"miss": 1,
+"heard": "E. The Quiet Machine"
+},
+"Sx9ijrj": {
+"t": "They stood in front of the heart of the machine. It was dark, and cold, and very big.",
+"d": 5.27,
+"who": "n",
+"miss": 0,
+"heard": "they stood in front of the heart of the machine. It was dark and cold and very big.",
+"w": [
+0.0,
+0.16,
+0.42,
+0.68,
+0.84,
+1.0,
+1.1,
+1.32,
+1.52,
+1.62,
+2.44,
+2.66,
+2.82,
+3.12,
+3.58,
+3.98,
+4.38,
+4.7
+]
+},
+"S1k0cfxr": {
+"t": "Light.",
+"d": 0.59,
+"who": "n",
+"miss": 0,
+"heard": "light.",
+"w": [
+0.0
+]
+},
+"S1jj1f5w": {
+"t": "Water.",
+"d": 0.51,
+"who": "n",
+"miss": 0,
+"heard": "water.",
+"w": [
+0.0
+]
+},
+"Stog5g7": {
+"t": "Life.",
+"d": 0.86,
+"who": "n",
+"miss": 1,
+"heard": "to life."
+},
+"S1c93s1m": {
+"t": "Zap.",
+"d": 0.65,
+"who": "n",
+"miss": 0,
+"heard": "Zap.",
+"w": [
+0.0
+]
+},
+"S1jgchgy": {
+"t": "Sound.",
+"d": 0.67,
+"who": "n",
+"miss": 1,
+"heard": ""
+},
+"Stnv8fj": {
+"t": "Push.",
+"d": 0.3,
+"who": "n",
+"miss": 2,
+"heard": "You",
+"w": [
+0.0
+]
+},
+"Sd4nbf1": {
+"t": "And one by one, the sparks jumped in. Light! Push! Water! Life! Zap! Sound!",
+"d": 6.53,
+"who": "n",
+"miss": 0,
+"heard": "and one by one, the sparks jumped in. Light, push, water, life, zap, sound.",
+"w": [
+0.0,
+0.12,
+0.3,
+0.48,
+0.94,
+1.14,
+1.4,
+1.78,
+2.4,
+3.04,
+3.64,
+4.28,
+4.92,
+5.78
+]
+},
+"Shi6p0c": {
+"t": "The great wheel creaked. It groaned. And then it turned. Clank! Clang! Bang!",
+"d": 6.06,
+"who": "n",
+"miss": 0,
+"heard": "The great wheel creaked, it groaned, and then it turned, clank, clang, bang!",
+"w": [
+0.0,
+0.14,
+0.4,
+0.68,
+1.7,
+1.84,
+2.8,
+2.92,
+3.06,
+3.24,
+4.04,
+4.74,
+5.46
+]
+},
+"S11mv3bn": {
+"t": "Tik lifted his hand. And everybody stopped. At once.",
+"d": 3.71,
+"who": "n",
+"miss": 2,
+"heard": "Tick lifted his hand, and everybody stopped at once.",
+"w": [
+0.0,
+0.24,
+0.5,
+0.7,
+1.44,
+1.78,
+2.16,
+2.58,
+3.1
+]
+},
+"S149qayf": {
+"t": "The big wheel.",
+"d": 0.78,
+"who": "n",
+"miss": 1,
+"heard": "Big Wheel"
+},
+"S1q0iyd1": {
+"t": "The noisy pipes.",
+"d": 1.23,
+"who": "n",
+"miss": 0,
+"heard": "the noisy pipes.",
+"w": [
+0.0,
+0.16,
+0.52
+]
+},
+"Sc1yb58": {
+"t": "They wrapped the big wheel in wool. It looked like a giant with a scarf.",
+"d": 4.05,
+"who": "n",
+"miss": 0,
+"heard": "They wrapped the big wheel in wool. It looked like a giant with a scarf.",
+"w": [
+0.0,
+0.16,
+0.48,
+0.68,
+0.92,
+1.16,
+1.38,
+2.14,
+2.3,
+2.54,
+2.82,
+2.9,
+3.16,
+3.38,
+3.48
+]
+},
+"Scj6cq7": {
+"t": "They wrapped the noisy pipes in wool. They looked like stripy snakes in pyjamas.",
+"d": 4.17,
+"who": "n",
+"miss": 2,
+"heard": "They wrapped the noisy pipes in wool. They looked like stripy snakes in pajamas.",
+"w": [
+0.0,
+0.12,
+0.38,
+0.6,
+0.9,
+1.22,
+1.42,
+2.14,
+2.22,
+2.4,
+2.56,
+2.94,
+3.26,
+3.46
+]
+},
+"Srq3arq": {
+"t": "And then, very softly, the machine began to hum. Not a roar. A purr, like a big, happy cat.",
+"d": 6.86,
+"who": "n",
+"miss": 0,
+"heard": "And then, very softly, the machine began to hum, not a roar, a purr like a big happy cat.",
+"w": [
+0.0,
+0.2,
+0.72,
+1.04,
+1.9,
+1.98,
+2.3,
+2.64,
+2.84,
+3.48,
+3.72,
+3.86,
+4.66,
+4.78,
+5.3,
+5.52,
+5.7,
+5.94,
+6.24
+]
+},
+"Sa1icqb": {
+"t": "Up in the town, the lamps came on. The baths got warm. The merry-go-round went round.",
+"d": 4.76,
+"who": "n",
+"miss": 0,
+"heard": "Up in the town the lamps came on, the baths got warm, the merry -go -round went round."
+},
+"Shqbgyj": {
+"t": "Guess and test.",
+"d": 1.25,
+"who": "n",
+"miss": 0,
+"heard": "Guess and test.",
+"w": [
+0.0,
+0.28,
+0.64
+]
+},
+"Svxqh7l": {
+"t": "Go to bed.",
+"d": 0.85,
+"who": "n",
+"miss": 0,
+"heard": "Go to bed.",
+"w": [
+0.0,
+0.3,
+0.4
+]
+},
+"Sds5v49": {
+"t": "Give up.",
+"d": 0.62,
+"who": "n",
+"miss": 2,
+"heard": "it up.",
+"w": [
+0.0,
+0.16
+]
+},
+"Sjinarj": {
+"t": "Toot! The whistle blew, and they were big again. But sometimes, Juno puts her ear to the wall.",
+"d": 5.49,
+"who": "n",
+"miss": 1,
+"heard": "The whistle blew and they were big again, but sometimes Juno puts her ear to the wall."
+},
+"S1vi5xt9": {
+"t": "And if you are very quiet, you can hear it. Hmmmm. That is the machine, saying good night to you.",
+"d": 5.32,
+"who": "n",
+"miss": 2,
+"heard": "And if you are very quiet, you can hear it. Hmm, that is the machine saying good night to you.",
+"w": [
+0.0,
+0.18,
+0.36,
+0.46,
+0.56,
+0.76,
+1.36,
+1.5,
+1.66,
+1.88,
+2.36,
+3.36,
+3.52,
+3.64,
+3.76,
+4.08,
+4.48,
+4.68,
+4.82,
+5.06
+]
+},
+"S16xac1e": {
+"t": "Light woke up.",
+"d": 0.77,
+"who": "n",
+"miss": 1,
+"heard": "Woke up."
+},
+"S1wyb4id": {
+"t": "We met Magna.",
+"d": 1.01,
+"who": "n",
+"miss": 0,
+"heard": "We met Magna.",
+"w": [
+0.0,
+0.12,
+0.38
+]
+},
+"Siy4hzs": {
+"t": "The ice melted.",
+"d": 1.46,
+"who": "n",
+"miss": 0,
+"heard": "The ice melted",
+"w": [
+0.0,
+0.5,
+0.76
+]
+},
+"Smryasa": {
+"t": "The seedling grew.",
+"d": 1.19,
+"who": "n",
+"miss": 0,
+"heard": "The seedling grew.",
+"w": [
+0.0,
+0.18,
+0.62
+]
+},
+"S3vkjpn": {
+"t": "Rumbo woke up.",
+"d": 0.74,
+"who": "n",
+"miss": 2,
+"heard": "Umbo woke up.",
+"w": [
+0.0,
+0.28,
+0.5
+]
+},
+"Suj2nv1": {
+"t": "We found Tik.",
+"d": 1.74,
+"who": "n",
+"miss": 2,
+"heard": "We found tick.",
+"w": [
+0.0,
+0.74,
+1.08
+]
+},
+"S14iis2": {
+"t": "We used a mirror.",
+"d": 1.28,
+"who": "n",
+"miss": 0,
+"heard": "We used a mirror.",
+"w": [
+0.0,
+0.34,
+0.62,
+0.76
+]
+},
+"S19gkz6r": {
+"t": "We used a lever.",
+"d": 1.11,
+"who": "n",
+"miss": 1,
+"heard": "used a lever."
+},
+"Shchm4w": {
+"t": "We closed the gap.",
+"d": 1.25,
+"who": "n",
+"miss": 0,
+"heard": "We closed the gap.",
+"w": [
+0.0,
+0.16,
+0.5,
+0.8
+]
+},
+"Sdl3ziw": {
+"t": "Tik wanted quiet.",
+"d": 1.24,
+"who": "n",
+"miss": 2,
+"heard": "Hick wanted quiet.",
+"w": [
+0.0,
+0.2,
+0.44
+]
+},
+"S1iltbj4": {
+"t": "Now it is soft.",
+"d": 1.18,
+"who": "n",
+"miss": 0,
+"heard": "Now it is soft.",
+"w": [
+0.0,
+0.28,
+0.54,
+0.64
+]
+},
+"st_machine": {
+"t": "The Day the Machine Stopped!",
+"d": 1.45,
+"who": "n",
+"miss": 0,
+"heard": "The day the machine stopped.",
+"w": [
+0.0,
+0.16,
+0.36,
+0.48,
+0.8
+]
+},
+"bm_go": {
+"t": "Turn the mirrors! Tap them, and see where the light goes.",
+"d": 2.92,
+"who": "n",
+"miss": 0,
+"heard": "Turn the mirrors, tap them, and see where the light goes.",
+"w": [
+0.0,
+0.14,
+0.24,
+0.86,
+1.04,
+1.54,
+1.68,
+1.92,
+2.08,
+2.18,
+2.36
+]
+},
+"bm_yes": {
+"t": "The light found its way!",
+"d": 1.55,
+"who": "n",
+"miss": 0,
+"heard": "The light found its way.",
+"w": [
+0.0,
+0.4,
+0.62,
+0.9,
+1.08
+]
+},
+"lv_go": {
+"t": "Where should Juno stand, to lift the wheels? Guess, and test it!",
+"d": 3.69,
+"who": "n",
+"miss": 0,
+"heard": "Where should Juno stand to lift the wheels? Guess and test it.",
+"w": [
+0.0,
+0.16,
+0.38,
+0.74,
+1.04,
+1.38,
+1.58,
+1.72,
+2.32,
+2.68,
+2.98,
+3.26
+]
+},
+"lv_again": {
+"t": "New wheels! Where should Juno stand now?",
+"d": 2.73,
+"who": "n",
+"miss": 0,
+"heard": "New wheels. Where should Juno stand now?",
+"w": [
+0.0,
+0.22,
+1.04,
+1.4,
+1.6,
+1.92,
+2.08
+]
+},
+"lv_more": {
+"t": "Hmm, not enough push. What if she stands farther out?",
+"d": 3.38,
+"who": "n",
+"miss": 0,
+"heard": "Hmm, not enough push. What if she stands farther out?",
+"w": [
+0.0,
+0.58,
+0.7,
+0.92,
+1.68,
+1.94,
+2.06,
+2.18,
+2.48,
+2.8
+]
+},
+"lv_even": {
+"t": "Look, now both sides are the same! A tiny bit farther.",
+"d": 3.6,
+"who": "n",
+"miss": 0,
+"heard": "Look, now both sides are the same, a tiny bit farther.",
+"w": [
+0.0,
+0.6,
+0.72,
+0.94,
+1.24,
+1.38,
+1.48,
+2.4,
+2.58,
+2.84,
+3.04
+]
+},
+"lv_yes": {
+"t": "Up it goes!",
+"d": 1.14,
+"who": "n",
+"miss": 1,
+"heard": "and up it goes!"
+},
+"cc_go": {
+"t": "There is a gap in the wire. What can close it? Test something!",
+"d": 4.14,
+"who": "n",
+"miss": 0,
+"heard": "There is a gap in the wire. What can close it? Test something.",
+"w": [
+0.0,
+0.16,
+0.28,
+0.38,
+0.6,
+0.8,
+0.88,
+1.54,
+1.82,
+2.04,
+2.3,
+3.16,
+3.4
+]
+},
+"cc_again": {
+"t": "A new gap! What shall we try?",
+"d": 2.36,
+"who": "n",
+"miss": 0,
+"heard": "a new gap. What shall we try?",
+"w": [
+0.0,
+0.14,
+0.36,
+1.18,
+1.42,
+1.64,
+1.76
+]
+},
+"cc_yes": {
+"t": "It is metal! The electricity can run through.",
+"d": 2.61,
+"who": "n",
+"miss": 0,
+"heard": "It is metal. The electricity can run through.",
+"w": [
+0.0,
+0.12,
+0.24,
+1.02,
+1.1,
+1.52,
+1.8,
+2.0
+]
+},
+"cc_no": {
+"t": "Hee hee! Nothing happened. Electricity can not run through that. Try something else!",
+"d": 5.31,
+"who": "n",
+"miss": 3,
+"heard": "Hee hee, nothing happened. Electricity cannot run through that. Try something else."
+},
+"gw_go": {
+"t": "Three pots, and only one thing is different.",
+"d": 2.89,
+"who": "n",
+"miss": 0,
+"heard": "Three pots and only one thing is different.",
+"w": [
+0.0,
+0.24,
+0.64,
+1.28,
+1.58,
+1.8,
+2.04,
+2.28
+]
+},
+"gw_water": {
+"t": "Which one will grow best? Look at the water.",
+"d": 2.86,
+"who": "n",
+"miss": 0,
+"heard": "Which one will grow best? Look at the water.",
+"w": [
+0.0,
+0.16,
+0.42,
+0.58,
+0.74,
+1.64,
+1.96,
+2.18,
+2.32
+]
+},
+"gw_light": {
+"t": "Which one will grow best? Look at the light.",
+"d": 2.46,
+"who": "n",
+"miss": 0,
+"heard": "Which one will grow best? Look at the light.",
+"w": [
+0.0,
+0.18,
+0.38,
+0.54,
+0.7,
+1.5,
+1.72,
+1.86,
+1.96
+]
+},
+"gw_both": {
+"t": "Which one will grow best? Look at the water and the light.",
+"d": 3.44,
+"who": "n",
+"miss": 0,
+"heard": "Which one will grow best? Look at the water and the light.",
+"w": [
+0.0,
+0.22,
+0.48,
+0.64,
+0.84,
+1.68,
+2.04,
+2.2,
+2.3,
+2.56,
+2.82,
+2.94
+]
+},
+"gw_wait": {
+"t": "Good guess! Now we wait a few days.",
+"d": 2.47,
+"who": "n",
+"miss": 0,
+"heard": "Good guess, now we wait a few days.",
+"w": [
+0.0,
+0.16,
+0.96,
+1.18,
+1.38,
+1.6,
+1.74,
+1.9
+]
+},
+"gw_yes": {
+"t": "You guessed it!",
+"d": 1.13,
+"who": "n",
+"miss": 0,
+"heard": "You guessed it.",
+"w": [
+0.0,
+0.26,
+0.58
+]
+},
+"gw_look": {
+"t": "Oh, look! It was another one. It had water and light. Now we know!",
+"d": 4.87,
+"who": "n",
+"miss": 0,
+"heard": "Oh look, it was another one. It had water and light. Now we know.",
+"w": [
+0.0,
+0.28,
+0.92,
+1.02,
+1.14,
+1.38,
+1.94,
+2.02,
+2.18,
+2.5,
+2.76,
+3.78,
+4.06,
+4.3
+]
+},
+"pp_low": {
+"t": "Start with the lowest sound. Tap the pipes from low to high.",
+"d": 4.08,
+"who": "n",
+"miss": 0,
+"heard": "Start with the lowest sound. Tap the pipes from low to high.",
+"w": [
+0.0,
+0.28,
+0.52,
+0.66,
+0.88,
+2.0,
+2.36,
+2.6,
+2.84,
+3.08,
+3.34,
+3.58
+]
+},
+"pp_high": {
+"t": "Now start with the highest sound. Tap from high to low.",
+"d": 3.89,
+"who": "n",
+"miss": 0,
+"heard": "Now start with the highest sound. Tap from high to low.",
+"w": [
+0.0,
+0.26,
+0.6,
+0.82,
+0.94,
+1.14,
+2.12,
+2.42,
+2.76,
+3.08,
+3.34
+]
+},
+"pp_longer": {
+"t": "Listen. We need a lower one. Look for a longer pipe.",
+"d": 3.31,
+"who": "n",
+"miss": 0,
+"heard": "Listen, we need a lower one. Look for a longer pipe.",
+"w": [
+0.0,
+0.76,
+0.9,
+1.08,
+1.16,
+1.34,
+2.18,
+2.28,
+2.46,
+2.56,
+2.78
+]
+},
+"pp_shorter": {
+"t": "Listen. We need a higher one. Look for a shorter pipe.",
+"d": 3.74,
+"who": "n",
+"miss": 0,
+"heard": "Listen. We need a higher one. Look for a shorter pipe.",
+"w": [
+0.0,
+0.92,
+1.16,
+1.34,
+1.42,
+1.66,
+2.44,
+2.62,
+2.82,
+2.94,
+3.12
+]
+},
+"S1u1r3fa": {
+"t": "La la la! I have been singing into a sock for three days! It tasted of foot!",
+"d": 6.02,
+"who": "o",
+"miss": 1,
+"heard": "La la la! I have been singing into a sock for three days! It tasted a foot!",
+"w": [
+0.0,
+0.3,
+0.56,
+1.36,
+1.64,
+1.82,
+1.98,
+2.3,
+2.58,
+2.72,
+2.94,
+3.12,
+3.46,
+4.52,
+4.66,
+5.14,
+5.34
+]
+},
+"Swrcvz3": {
+"t": "Oh! I can sing softly. Listen. This is my moonlight voice.",
+"d": 6.57,
+"who": "o",
+"miss": 2,
+"heard": "Ho -ho -ho! I can sing softly. Listen. This is my moonlight voice."
+},
+"Sllwdwc": {
+"t": "Which song shall we sing?",
+"d": 1.54,
+"who": "o",
+"miss": 0,
+"heard": "Which song shall we sing?",
+"w": [
+0.0,
+0.16,
+0.56,
+0.84,
+1.0
+]
+},
+"S6s7wt6": {
+"t": "You are a clever ant.",
+"d": 1.43,
+"who": "o",
+"miss": 0,
+"heard": "you are a clever ant.",
+"w": [
+0.0,
+0.14,
+0.28,
+0.4,
+0.76
+]
+},
+"Sbvf112": {
+"t": "Water. Please. Or is it light that I need? I forget. I am only three days old.",
+"d": 7.61,
+"who": "p",
+"miss": 0,
+"heard": "Water. Please. Or is it light that I need? I forget. I am only three days old.",
+"w": [
+0.0,
+1.04,
+2.2,
+2.54,
+2.9,
+3.08,
+3.38,
+3.68,
+3.86,
+4.56,
+4.76,
+5.74,
+5.98,
+6.1,
+6.38,
+6.72,
+6.94
+]
+},
+"S1l8iech": {
+"t": "I need both! Water and light! Now I remember. And a bit of air, please.",
+"d": 7.41,
+"who": "p",
+"miss": 0,
+"heard": "I need both water and light, now I remember, and a bit of air please.",
+"w": [
+0.0,
+0.26,
+0.48,
+1.0,
+1.94,
+2.5,
+3.42,
+3.84,
+4.16,
+5.26,
+5.66,
+5.9,
+6.08,
+6.24,
+6.6
+]
+},
+"Sx9pnzt": {
+"t": "No, thank you. I make my own food, out of light. I am a leaf. It is what we do.",
+"d": 7.76,
+"who": "p",
+"miss": 0,
+"heard": "No, thank you. I make my own food out of light. I am a leaf. It is what we do.",
+"w": [
+0.0,
+0.44,
+0.76,
+1.66,
+1.88,
+2.14,
+2.4,
+2.7,
+3.18,
+3.7,
+3.9,
+4.82,
+5.14,
+5.4,
+5.54,
+6.36,
+6.52,
+6.68,
+6.92,
+7.16
+]
+},
+"S44kw7x": {
+"t": "Will you do something for me?",
+"d": 1.73,
+"who": "p",
+"miss": 0,
+"heard": "Will you do something for me?",
+"w": [
+0.0,
+0.14,
+0.3,
+0.5,
+0.88,
+1.28
+]
+},
+"S30am75": {
+"t": "You are a good gardener, little teapot.",
+"d": 3.2,
+"who": "p",
+"miss": 0,
+"heard": "You are a good gardener, little teapot.",
+"w": [
+0.0,
+0.26,
+0.58,
+0.74,
+1.1,
+2.08,
+2.18
+]
+},
+"S1flz0s2": {
+"t": "He is sleeping under the big root. He was sad, because somebody closed the curtains.",
+"d": 7.64,
+"who": "p",
+"miss": 0,
+"heard": "He is sleeping under the big root. He was sad because somebody closed the curtains.",
+"w": [
+0.0,
+0.2,
+0.42,
+1.06,
+1.74,
+2.06,
+2.46,
+3.56,
+3.78,
+4.04,
+4.62,
+5.22,
+5.92,
+6.44,
+6.78
+]
+},
+"Sy75adc": {
+"t": "She is carrying my dust to the next flower. That is how we make seeds. She is our post lady!",
+"d": 7.62,
+"who": "p",
+"miss": 0,
+"heard": "She is carrying my dust to the next flower. That is how we make seeds. She is our post lady.",
+"w": [
+0.0,
+0.26,
+0.46,
+1.02,
+1.4,
+1.86,
+2.12,
+2.24,
+2.58,
+3.64,
+3.96,
+4.18,
+4.38,
+4.56,
+4.86,
+5.84,
+6.18,
+6.4,
+6.56,
+6.9
+]
+},
+"S3vlxtu": {
+"t": "My name is Tik. I live behind the big wheel. Are you very loud people?",
+"d": 8.35,
+"who": "t",
+"miss": 2,
+"heard": "My name is Teek. I live behind the big wheel. Are you very loud people?",
+"w": [
+0.0,
+0.34,
+0.72,
+1.2,
+2.32,
+2.54,
+2.86,
+3.5,
+3.88,
+4.24,
+5.9,
+6.36,
+6.66,
+7.1,
+7.58
+]
+},
+"S1x4yn25": {
+"t": "If you want to lift something heavy, you need a long stick. I think.",
+"d": 5.76,
+"who": "t",
+"miss": 0,
+"heard": "If you want to lift something heavy, you need a long stick, I think.",
+"w": [
+0.0,
+0.22,
+0.42,
+0.66,
+0.9,
+1.24,
+1.64,
+2.66,
+2.78,
+3.04,
+3.22,
+3.62,
+4.94,
+5.06
+]
+},
+"S1bn5of": {
+"t": "I liked that. It was strong, but it was not loud.",
+"d": 5.13,
+"who": "t",
+"miss": 0,
+"heard": "I liked that. It was strong, but it was not loud.\"",
+"w": [
+0.0,
+0.2,
+0.62,
+1.66,
+1.86,
+2.1,
+3.2,
+3.54,
+3.7,
+3.96,
+4.32
+]
+},
+"S1r1gbfw": {
+"t": "A, a, atchoo! That was a very small push. But I felt it.",
+"d": 5.98,
+"who": "t",
+"miss": 2,
+"heard": "Hey! Ah! Atchoo! That was a very small push, but I felt it.",
+"w": [
+0.0,
+0.58,
+1.06,
+2.02,
+2.24,
+2.44,
+2.62,
+3.08,
+3.52,
+4.56,
+4.72,
+5.12,
+5.52
+]
+},
+"Sj1gxzj": {
+"t": "Maybe it was a mouse.",
+"d": 1.93,
+"who": "t",
+"miss": 0,
+"heard": "Maybe it was a mouse.",
+"w": [
+0.0,
+0.36,
+0.78,
+1.0,
+1.16
+]
+},
+"S1vzufwc": {
+"t": "Not so loud, please.",
+"d": 1.87,
+"who": "t",
+"miss": 0,
+"heard": "Not so loud, please?",
+"w": [
+0.0,
+0.2,
+0.42,
+1.0
+]
+},
+"Sq90i0r": {
+"t": "Did it hurt?",
+"d": 1.83,
+"who": "t",
+"miss": 0,
+"heard": "Did it hurt?",
+"w": [
+0.0,
+0.92,
+1.2
+]
+},
+"Sbd9q1r": {
+"t": "Hee hee! That tickles. It is a very quiet cloud.",
+"d": 4.53,
+"who": "t",
+"miss": 0,
+"heard": "Hee -hee! That tickles! It is a very quiet cloud.",
+"w": [
+0.0,
+0.18,
+1.16,
+1.46,
+2.54,
+2.68,
+2.84,
+2.96,
+3.34,
+3.84
+]
+},
+"S1u3s0g2": {
+"t": "It is so pretty. And it makes no noise at all.",
+"d": 4.58,
+"who": "t",
+"miss": 0,
+"heard": "It is so pretty, and it makes no noise at all.",
+"w": [
+0.0,
+0.14,
+0.32,
+0.78,
+2.12,
+2.44,
+2.6,
+2.88,
+3.34,
+3.78,
+4.02
+]
+},
+"S17o54yr": {
+"t": "Yes. Loud things make my head go all crackly.",
+"d": 5.44,
+"who": "t",
+"miss": 0,
+"heard": "Yes. Loud things make my head go all crackly.",
+"w": [
+0.0,
+1.72,
+2.32,
+2.96,
+3.48,
+3.68,
+4.0,
+4.26,
+4.58
+]
+},
+"S1sqfbnx": {
+"t": "I did not know that plants need light. I really did not know.",
+"d": 4.92,
+"who": "t",
+"miss": 0,
+"heard": "I did not know that plants need light. I really did not know.",
+"w": [
+0.0,
+0.16,
+0.34,
+0.58,
+0.94,
+1.22,
+1.68,
+2.08,
+3.02,
+3.28,
+3.7,
+4.0,
+4.26
+]
+},
+"S1rou8e5": {
+"t": "Nothing. I said nothing.",
+"d": 3.25,
+"who": "t",
+"miss": 0,
+"heard": "Nothing. I said nothing.",
+"w": [
+0.0,
+1.48,
+1.84,
+2.24
+]
+},
+"Sw5nwt6": {
+"t": "Please do not turn it on. It is so loud. I am scared.",
+"d": 5.83,
+"who": "t",
+"miss": 0,
+"heard": "Please do not turn it on. It is so loud. I am scared.",
+"w": [
+0.0,
+0.28,
+0.64,
+0.94,
+1.32,
+1.48,
+2.52,
+2.68,
+2.88,
+3.26,
+4.42,
+4.76,
+4.94
+]
+},
+"S16t7awu": {
+"t": "Yes. I only wanted it to be quiet. Only for one day. I did not know that things would freeze.",
+"d": 7.51,
+"who": "t",
+"miss": 0,
+"heard": "Yes. I only wanted it to be quiet, only for one day. I did not know that things would freeze.",
+"w": [
+0.0,
+1.12,
+1.34,
+1.66,
+2.02,
+2.2,
+2.34,
+2.44,
+3.36,
+3.78,
+4.02,
+4.34,
+5.34,
+5.52,
+5.68,
+5.86,
+6.1,
+6.28,
+6.52,
+6.74
+]
+},
+"S1tembqo": {
+"t": "I did not know that the plants would get sad. I am sorry. I am so sorry.",
+"d": 6.14,
+"who": "t",
+"miss": 0,
+"heard": "I did not know that the plants would get sad. I am sorry. I am so sorry.",
+"w": [
+0.0,
+0.16,
+0.32,
+0.56,
+0.92,
+1.1,
+1.26,
+1.58,
+1.74,
+1.94,
+2.92,
+3.28,
+3.44,
+4.42,
+4.68,
+4.84,
+5.28
+]
+},
+"Sb6rnu7": {
+"t": "Nobody ever asked me why I was hiding.",
+"d": 2.94,
+"who": "t",
+"miss": 0,
+"heard": "Nobody ever asked me why I was hiding.",
+"w": [
+0.0,
+0.48,
+0.92,
+1.38,
+1.64,
+1.9,
+2.1,
+2.26
+]
+},
+"S1bpgnls": {
+"t": "Like a hundred spoons falling down the stairs. Inside my head. All day long.",
+"d": 8.3,
+"who": "t",
+"miss": 0,
+"heard": "like a hundred spoons falling down the stairs, inside my head, all day long.",
+"w": [
+0.0,
+0.2,
+0.36,
+0.84,
+1.46,
+2.1,
+2.5,
+2.76,
+4.0,
+4.92,
+5.44,
+6.76,
+7.14,
+7.52
+]
+},
+"S1lsh2vk": {
+"t": "You are warm. Like a good engine.",
+"d": 3.59,
+"who": "t",
+"miss": 0,
+"heard": "You are warm, like a good engine.",
+"w": [
+0.0,
+0.32,
+0.74,
+1.92,
+2.24,
+2.42,
+2.72
+]
+},
+"Se3kn8x": {
+"t": "Thank you. That was the best quiet of all.",
+"d": 3.67,
+"who": "t",
+"miss": 0,
+"heard": "Thank you. That was the best quiet of all.",
+"w": [
+0.0,
+0.2,
+1.2,
+1.62,
+1.8,
+1.98,
+2.42,
+2.88,
+3.14
+]
+},
+"S18u9abx": {
+"t": "Oh. Oh! It is quiet. But I can still hear you. How did you do that?",
+"d": 6.92,
+"who": "t",
+"miss": 0,
+"heard": "Oh! Oh! It is quiet, but I can still hear you. How did you do that?",
+"w": [
+0.0,
+0.74,
+1.66,
+1.88,
+2.02,
+3.16,
+3.4,
+3.56,
+3.76,
+4.1,
+4.44,
+5.42,
+5.72,
+5.9,
+6.04,
+6.28
+]
+},
+"S1eyfknj": {
+"t": "Then I want to help. I know where the last spark is. I hid him. I will show you.",
+"d": 8.43,
+"who": "t",
+"miss": 0,
+"heard": "then I want to help. I know where the last spark is. I hid him. I will show you.",
+"w": [
+0.0,
+0.26,
+0.74,
+1.02,
+1.32,
+2.18,
+2.56,
+2.8,
+3.08,
+3.28,
+3.7,
+4.12,
+5.2,
+5.48,
+5.82,
+6.76,
+7.18,
+7.52,
+7.9
+]
+},
+"Sas57dn": {
+"t": "He is in the longest pipe. I put a sock in it. I am sorry about that.",
+"d": 7.07,
+"who": "t",
+"miss": 0,
+"heard": "He is in the longest pipe! I put a sock in it. I am sorry about that.",
+"w": [
+0.0,
+0.24,
+0.44,
+0.64,
+0.78,
+1.46,
+2.66,
+2.94,
+3.24,
+3.42,
+3.84,
+4.12,
+5.0,
+5.28,
+5.48,
+6.0,
+6.36
+]
+},
+"Swe4tou": {
+"t": "That is beautiful. I did not know that sound can be soft.",
+"d": 5.41,
+"who": "t",
+"miss": 0,
+"heard": "That is beautiful. I did not know that sound can be soft.",
+"w": [
+0.0,
+0.2,
+0.44,
+2.18,
+2.5,
+2.7,
+2.98,
+3.34,
+3.66,
+4.12,
+4.4,
+4.62
+]
+},
+"Scmjxs": {
+"t": "What if it is too loud again?",
+"d": 2.58,
+"who": "t",
+"miss": 0,
+"heard": "What if it is too loud again?",
+"w": [
+0.0,
+0.2,
+0.46,
+0.96,
+1.18,
+1.46,
+1.84
+]
+},
+"S1ozmz93": {
+"t": "Me? The boss?",
+"d": 1.73,
+"who": "t",
+"miss": 0,
+"heard": "Me? The boss?",
+"w": [
+0.0,
+0.76,
+1.0
+]
+},
+"S1h1i67c": {
+"t": "I did it! I did it! I made the light come on! And it does not hurt!",
+"d": 5.7,
+"who": "t",
+"miss": 0,
+"heard": "I did it! I did it! I made the light come on! And it does not hurt!",
+"w": [
+0.0,
+0.16,
+0.5,
+1.1,
+1.36,
+1.7,
+2.32,
+2.5,
+2.76,
+2.96,
+3.2,
+3.5,
+4.28,
+4.56,
+4.68,
+4.82,
+5.04
+]
+},
+"S1g91v80": {
+"t": "Can it be a woolly hat?",
+"d": 1.81,
+"who": "t",
+"miss": 0,
+"heard": "Can it be a woolly hat?",
+"w": [
+0.0,
+0.24,
+0.42,
+0.68,
+0.82,
+1.22
+]
+},
+"Smbs2ga": {
+"t": "Good. Morning. Is it. Tuesday?",
+"d": 2.53,
+"who": "u",
+"miss": 0,
+"heard": "Good morning. Is it Tuesday?",
+"w": [
+0.0,
+0.2,
+1.02,
+1.32,
+1.54
+]
+},
+"Se29gam": {
+"t": "No. Problem. Rumbo. Had. A long. Nap.",
+"d": 3.49,
+"who": "u",
+"miss": 0,
+"heard": "No problem. RUMBO. HAD. A LONG. NAP.",
+"w": [
+0.0,
+0.3,
+1.28,
+1.92,
+2.48,
+2.62,
+3.04
+]
+},
+"S17tzo4u": {
+"t": "Where. Is. My. Little. Brother?",
+"d": 3.12,
+"who": "u",
+"miss": 0,
+"heard": "Where is my little brother?",
+"w": [
+0.0,
+0.3,
+1.06,
+1.66,
+2.32
+]
+},
+"Soz305f": {
+"t": "Small. Round. Shy. Tik.",
+"d": 2.58,
+"who": "u",
+"miss": 2,
+"heard": "Small. Round. Shy. Tick.",
+"w": [
+0.0,
+0.66,
+1.42,
+2.14
+]
+},
+"Sfwct8r": {
+"t": "Machine. Got. Louder. Every. Year. Tik. Has. Small. Ears. It. Hurts. Him.",
+"d": 6.58,
+"who": "u",
+"miss": 2,
+"heard": "machine got louder every year tick has small ears it hurts him",
+"w": [
+0.0,
+0.38,
+1.0,
+1.66,
+2.32,
+2.88,
+3.28,
+3.74,
+4.32,
+4.86,
+5.38,
+5.82
+]
+},
+"Smd7fq0": {
+"t": "Rumbo. Is. Not. Zzz.",
+"d": 2.77,
+"who": "u",
+"miss": 2,
+"heard": "RUMBO is not Z's.",
+"w": [
+0.0,
+0.34,
+1.1,
+1.78
+]
+},
+"Swwzl83": {
+"t": "Hello? It is me, the water spark! I am a bit stiff today!",
+"d": 6.02,
+"who": "w",
+"miss": 0,
+"heard": "Hello? It is me, the water spark. I am a bit stiff today.",
+"w": [
+0.0,
+1.08,
+1.28,
+1.52,
+2.3,
+2.44,
+2.74,
+3.78,
+4.1,
+4.3,
+4.42,
+4.72,
+5.26
+]
+},
+"S1y0o230": {
+"t": "I was ice for one whole day! I could not even wiggle a toe!",
+"d": 5.75,
+"who": "w",
+"miss": 0,
+"heard": "I was ice for one whole day. I could not even wiggle a toe.",
+"w": [
+0.0,
+0.2,
+0.44,
+0.76,
+1.06,
+1.44,
+2.08,
+3.66,
+3.9,
+4.06,
+4.24,
+4.4,
+4.72,
+4.96
+]
+},
+"S155unrz": {
+"t": "No. But it was lonely. Nobody can hear you very well through ice.",
+"d": 5.38,
+"who": "w",
+"miss": 0,
+"heard": "No, but it was lonely. Nobody can hear you very well through ice.",
+"w": [
+0.0,
+0.96,
+1.36,
+1.46,
+1.64,
+2.84,
+3.18,
+3.44,
+3.72,
+3.88,
+4.16,
+4.44,
+4.62
+]
+},
+"S12ok8br": {
+"t": "Somebody closed the big warm tap. I saw a bent antenna, with a little lamp on it.",
+"d": 6.3,
+"who": "w",
+"miss": 0,
+"heard": "Somebody closed the big warm tap. I saw a bent antenna with a little lamp on it",
+"w": [
+0.0,
+0.46,
+0.96,
+1.34,
+1.58,
+2.0,
+2.9,
+3.18,
+3.46,
+3.6,
+3.86,
+4.38,
+4.98,
+5.16,
+5.34,
+5.74,
+6.0
+]
+},
+"S18dbbcb": {
+"t": "Watch! When I get warm, I fly up. When I get cold, I come down as rain.",
+"d": 5.63,
+"who": "w",
+"miss": 0,
+"heard": "Watch! When I get warm, I fly up. When I get cold, I come down as rain.",
+"w": [
+0.0,
+0.68,
+0.92,
+1.08,
+1.26,
+1.84,
+1.98,
+2.26,
+3.0,
+3.14,
+3.28,
+3.44,
+4.12,
+4.2,
+4.44,
+4.68,
+4.96
+]
+},
+"S1d8il47": {
+"t": "What should I make for you?",
+"d": 1.32,
+"who": "w",
+"miss": 0,
+"heard": "What should I make for you?",
+"w": [
+0.0,
+0.16,
+0.38,
+0.52,
+0.74,
+0.98
+]
+},
+"S1346lsu": {
+"t": "Juno used her socks.",
+"d": 2.02,
+"who": "n",
+"miss": 0,
+"heard": "Juno used her socks.",
+"w": [
+0.0,
+1.04,
+1.28,
+1.44
+]
+}
+}

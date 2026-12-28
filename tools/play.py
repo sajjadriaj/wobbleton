@@ -132,6 +132,9 @@ async def main():
         only = os.environ.get('ONLY')
         if only == 'speed': await speed(b)
         elif only == 'lampgames': await asyncio.gather(*[lim(game(b, f'{k}-{t}', v, limit=70, tier=[k, t])) for t in (0, 1, 2) for k, v in dict(gone='Gone(0)', jars='Jars(1)', password='Password(0)', pegs='Pegs', steps='Steps(1)').items()])
+        elif only == 'machinegames': await asyncio.gather(*[lim(game(b, f'{k}-{t}', v, limit=70, tier=[k, t])) for t in (0, 1, 2) for k, v in dict(beam='Beam', lever='Lever', circuit='Circuit', grow='Grow', pipes='Pipes').items() if k != 'grow' or not t])
+        elif only and only.startswith('machine'):  # machine0 to machine7, like lamp0 to lamp7
+            k = int(only[7:]); await asyncio.gather(*[chapter(b, 'machine', c + k % 4 * 3, k // 4) for c in range(3)])
         elif only and only.startswith('lamp'):  # lamp0 to lamp7: three chapters each; from lamp4 on with the other choice
             k = int(only[4:]); await asyncio.gather(*[chapter(b, 'lamp', c + k % 4 * 3, k // 4) for c in range(3)])
         elif only and only.startswith('saga'):  # saga0 to saga3: five chapters each

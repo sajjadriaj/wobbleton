@@ -6,7 +6,7 @@ An offline learning app for a five-year-old, for Amazon Fire and other Android 5
   `core.js` engine and sound, `cast.js` and `scenery.js` characters and worlds, `maths.js`, `words.js`, `explore.js` space, ocean, forest and science games, `shows.js` and `adventures.js` cartoons, `main.js` home, worlds and free play.
 - `tools/voice.py`: records every spoken line and checks it with a speech recogniser. Edit a line, run it, rebuild.
 - `tools/play.py`: a robot plays every game to its star. `tools/icon.py` draws the icon.
-- `VERSION=8 android/build.sh`: builds and signs `Wobbleton.apk`. Raise VERSION for each update.
+- `VERSION=9 android/build.sh`: builds and signs `Wobbleton.apk`. Raise VERSION for each update.
 - `android/wobbleton.keystore`: keep it safe. Updates must be signed with the same key, or the tablet refuses them.
 
 Pictures: Microsoft Fluent Emoji (MIT). Font: Fredoka (OFL). Voice: Kokoro (Apache-2.0). Licences are in `licenses/`.
@@ -53,3 +53,9 @@ Pictures: Microsoft Fluent Emoji (MIT). Font: Fredoka (OFL). Voice: Kokoro (Apac
 - Pictures: `tools/paint8.py`. Tune: `tools/tune8.py` (MusicGen). Voices: in `tools/voice_el.py` characters use the expressive model (0.4 credits a letter), the narrator the plain one (0.2).
 - Record only new lines: `ONLY=<ids, comma between> CAP=<credits> OUT=<folder> python3 tools/voice_el.py`.
 - Tests: `ONLY=lamp0..lamp3` (three chapters each), `lamp4..lamp7` (the same with the other choice), `lampgames`. `python3 tools/scenes.py lamp <folder>` photographs every scene. `ONLY=levels0 PART=0` and `PART=1` split a level run.
+
+## Version 9: Machine Quest
+- `web/tales3.js`: "The Day the Machine Stopped", 12 science chapters with new characters. `web/machine.js`: Mirrors (Beam), Lever, Circuit, Fair test (Grow), Organ pipes. A wrong guess shows what happens.
+- **Voices are made on this computer**: `tools/voice_local.py` (steps at its top). Qwen3-TTS designs a character once, Chatterbox speaks the lines, Whisper checks the words. Clips of version 8 and before are never recorded again. The tools live in `~/.cache/wobbleton-tts`.
+- Pictures: `tools/paint9.py`. In borrowed games `quests.js` swaps Nila, Rafi, Moss, Tamu, Bolt and Olo for the machine's friends.
+- Tests: `ONLY=machine0..machine7`, `machinegames`. `python3 tools/scenes.py machine <folder>`.
