@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>A whole learning world for one five-year-old.</b><br>
+  <b>A whole learning world for curious kids.</b><br>
   No subscription. No ads. No accounts. No internet.
 </p>
 

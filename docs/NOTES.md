@@ -1,6 +1,6 @@
 # Wobbleton: working notes
 
-An offline learning app for a five-year-old, for Amazon Fire and other Android 5.1+ tablets. Original characters: Boing, Zip and the Mumbles; Nila, Moss and Pip (space); Rafi and Tamu (forest); Plink (water).
+An offline learning app for young children, for Amazon Fire and other Android 5.1+ tablets. Original characters: Boing, Zip and the Mumbles; Nila, Moss and Pip (space); Rafi and Tamu (forest); Plink (water).
 
 - `web/`: the app (plain JavaScript on one canvas). Open it through any local web server to try it in a browser.
   `core.js` engine and sound, `cast.js` and `scenery.js` characters and worlds, `maths.js`, `words.js`, `explore.js` space, ocean, forest and science games, `shows.js` and `adventures.js` cartoons, `main.js` home, worlds and free play.
