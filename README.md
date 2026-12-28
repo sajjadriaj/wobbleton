@@ -6,7 +6,7 @@ An offline learning app for a five-year-old, for Amazon Fire and other Android 5
   `core.js` engine and sound, `cast.js` and `scenery.js` characters and worlds, `maths.js`, `words.js`, `explore.js` space, ocean, forest and science games, `shows.js` and `adventures.js` cartoons, `main.js` home, worlds and free play.
 - `tools/voice.py`: records every spoken line and checks it with a speech recogniser. Edit a line, run it, rebuild.
 - `tools/play.py`: a robot plays every game to its star. `tools/icon.py` draws the icon.
-- `VERSION=9 android/build.sh`: builds and signs `Wobbleton.apk`. Raise VERSION for each update.
+- `VERSION=10 android/build.sh`: builds and signs `Wobbleton.apk`. Raise VERSION for each update.
 - `android/wobbleton.keystore`: keep it safe. Updates must be signed with the same key, or the tablet refuses them.
 
 Pictures: Microsoft Fluent Emoji (MIT). Font: Fredoka (OFL). Voice: Kokoro (Apache-2.0). Licences are in `licenses/`.
@@ -59,3 +59,9 @@ Pictures: Microsoft Fluent Emoji (MIT). Font: Fredoka (OFL). Voice: Kokoro (Apac
 - **Voices are made on this computer**: `tools/voice_local.py` (steps at its top). Qwen3-TTS designs a character once, Chatterbox speaks the lines, Whisper checks the words. Clips of version 8 and before are never recorded again. The tools live in `~/.cache/wobbleton-tts`.
 - Pictures: `tools/paint9.py`. In borrowed games `quests.js` swaps Nila, Rafi, Moss, Tamu, Bolt and Olo for the machine's friends.
 - Tests: `ONLY=machine0..machine7`, `machinegames`. `python3 tools/scenes.py machine <folder>`.
+
+## Version 10: Festival Quest
+- `web/tales4.js`: "The Great Festival Parade", 12 chapters through one real year: Bangladesh, Egypt, Japan, Peru, Kenya, Brazil. The checked customs are listed at the top of the file. `web/fest.js`: Masks, Glyphs, Beats, Weave, Friends.
+- Speaker letters are shared by all quests: look at every `Object.assign(WHO, ...)` before choosing one. Picture names too: `nest` was already taken.
+- `tools/voice_local.py` has a `SAY` table: how the English voice should say foreign words. `REDO="id id" SEED=n` records lines again.
+- Pictures: `tools/paint10.py`. Music: `tools/tune10.py`. Tests: `ONLY=fest0..fest7`, `festgames`.
