@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="app.wobbleton">
+  <!-- No permissions at all: the app cannot reach the internet. -->
+  <application android:label="Wobbleton" android:icon="@mipmap/icon" android:allowBackup="true" android:hardwareAccelerated="true" android:theme="@style/Full">
+    <activity android:name=".Main" android:exported="true" android:screenOrientation="sensorLandscape" android:launchMode="singleTask"
+        android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|density|uiMode">
+      <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+    </activity>
+  </application>
+</manifest>

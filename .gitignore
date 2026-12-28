@@ -1,0 +1,4 @@
+*.apk
+*.idsig
+android/wobbleton.keystore
+__pycache__/
