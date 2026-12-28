@@ -7,6 +7,7 @@ An offline learning app for young children, for Amazon Fire and other Android 5.
 - `tools/voice.py`: records every spoken line and checks it with a speech recogniser. Edit a line, run it, rebuild.
 - `tools/play.py`: a robot plays every game to its star. `tools/icon.py` draws the icon.
 - `VERSION=10 android/build.sh`: builds and signs `Wobbleton.apk`. Raise VERSION for each update.
+- `bash tools/publish.sh`: puts the committed `web/` on https://sajjadriaj.github.io/wobbleton/ (branch `gh-pages`).
 - `android/wobbleton.keystore`: keep it safe. Updates must be signed with the same key, or the tablet refuses them.
 
 Pictures: Microsoft Fluent Emoji (MIT). Font: Fredoka (OFL). Voice: Kokoro (Apache-2.0). Licences are in `licenses/`.

@@ -7,6 +7,8 @@
   No subscription. No ads. No accounts. No internet.
 </p>
 
+<h3 align="center"><a href="https://sajjadriaj.github.io/wobbleton/">▶ Play it now</a></h3>
+
 <table>
   <tr>
     <td><img src="docs/home.webp" alt="Home map with places to visit"></td>
