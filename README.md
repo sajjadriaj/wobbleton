@@ -6,7 +6,7 @@ An offline learning app for a five-year-old, for Amazon Fire and other Android 5
   `core.js` engine and sound, `cast.js` and `scenery.js` characters and worlds, `maths.js`, `words.js`, `explore.js` space, ocean, forest and science games, `shows.js` and `adventures.js` cartoons, `main.js` home, worlds and free play.
 - `tools/voice.py`: records every spoken line and checks it with a speech recogniser. Edit a line, run it, rebuild.
 - `tools/play.py`: a robot plays every game to its star. `tools/icon.py` draws the icon.
-- `VERSION=7 android/build.sh`: builds and signs `Wobbleton.apk`. Raise VERSION for each update.
+- `VERSION=8 android/build.sh`: builds and signs `Wobbleton.apk`. Raise VERSION for each update.
 - `android/wobbleton.keystore`: keep it safe. Updates must be signed with the same key, or the tablet refuses them.
 
 Pictures: Microsoft Fluent Emoji (MIT). Font: Fredoka (OFL). Voice: Kokoro (Apache-2.0). Licences are in `licenses/`.
@@ -44,3 +44,12 @@ Pictures: Microsoft Fluent Emoji (MIT). Font: Fredoka (OFL). Voice: Kokoro (Apac
 - Big backdrops are `far-*` (loaded when needed); cards use the small `th-*` copies.
 - New spoken lines live in `tools/lines7.json`. Record: `OUT=<folder> ONLY=7 CAP=<credits> python3 tools/voice_el.py`, then copy `voice/*.mp3` and `lines.js` into `web/`.
 - Tests: `ONLY=` `rooms`, `new0`, `new1`, `smart`, `films`, `levels0..2` (with `GAMES=`), `saga0..3`, `speed`. `tools/sheet.py` puts screenshots on one page.
+
+## Version 8: Lantern Quest
+- `web/tales2.js`: six tales from the Arabian Nights in 12 chapters. The rows are those of `tales.js` plus memory questions (`?`), choices (`=`) and lines that belong to one choice (`1 X:` or `2 X:`). The choice is kept in `save.quest.lamp.pick`.
+- `web/lamp.js`: five games for looking, listening and remembering: What is gone?, Jars, Magic words, Pegs, What happened first?
+- `web/quests.js`: `question()` shows the cards; `item()` draws any picture by name; `TALL2`, `THING`, `PRIZE` and `STOPS` list the new cast, things, prizes and map places.
+- A new quest needs: an entry in `QUEST`, `STOPS`, the list in `Quests`, a card and a realm entry in `main.js`, a map picture and a tune.
+- Pictures: `tools/paint8.py`. Tune: `tools/tune8.py` (MusicGen). Voices: in `tools/voice_el.py` characters use the expressive model (0.4 credits a letter), the narrator the plain one (0.2).
+- Record only new lines: `ONLY=<ids, comma between> CAP=<credits> OUT=<folder> python3 tools/voice_el.py`.
+- Tests: `ONLY=lamp0..lamp3` (three chapters each), `lamp4..lamp7` (the same with the other choice), `lampgames`. `python3 tools/scenes.py lamp <folder>` photographs every scene. `ONLY=levels0 PART=0` and `PART=1` split a level run.

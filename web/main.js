@@ -53,6 +53,7 @@ Object.assign(CARD, {
   gap: ['Finish it', '#d3e4ff', 'g_gap', () => Gap, () => { rr(-94, -52, 188, 58, 18, '#fff'); text('I see a', -26, -23, 32, INK); rr(34, -42, 50, 38, 10, '#ffe27a'); text('?', 59, -23, 34, '#ff7a59'); pic('cat', 0, 46, 80); }],
   silly: ['Real or silly', '#fff0a8', 'g_silly', () => Silly, () => { pic('fish', 0, -6, 130); pic('sock', -20, 58, 44); pic('sock', 26, 58, 44); }],
   doit: ['Read & do', '#e6d2ff', 'g_doit', () => DoIt, () => { circle(-40, -20, 34, '#ff5d6e'); circle(44, 26, 24, '#2f9bff'); starShape(38, -44, 24, '#ffc42e'); mumble(-40, 74, .5, 2, { open: .6 }); }],
+  qlamp: ['Lantern Quest', '', 'st_lamp', () => QuestMap('lamp'), sceneCard('qlamp', () => still('th-nightsky'), () => { item('carpet', -14, 70, 190); friend('zaya', -34, 72, .5, { joy: 1 }); rafi(16, 72, .42, { arms: .4 }); item('starlamp', 78, -20, 74); })],
   shelf: ['Story books', '', 'rd_shelf', () => Shelf, sceneCard('lib', () => still('th-library'), () => badge('ui-book', 0, 4, 140, sin(time * 1.5) * .05))],
   park: ['Dino park', '', 'vv_dino', () => Park, sceneCard('dpark', () => still('th-dino'), () => { dino('brachio', 24, 72, .42, {}); dino('trike', -54, 84, .42, {}); })],
   dig: ['Fossil dig', '', 'dg_go', () => Dig, sceneCard('ddig', () => still('th-dig'), () => { rr(-88, -20, 176, 84, 28, '#d9a566'); at(0, 54, 1, () => put('b-trex', 130 / POSES['b-trex'][0])); at(58, -30 + float(time, 3, 5), 1, () => put('brush', 80 / POSES.brush[1], .5, .5), .5); })],
@@ -81,7 +82,7 @@ const REALMS = [
   ['Ocean', 'v_ocean', ['dive', 'shoals', 'sail', 't6'], t => { sea(t, .04, 0); reef(0, t); }, () => { inSea(); submarine(-4, 4, .56, time, {}); }],
   ['Forest', 'v_forest', ['qwood', 'tracks', 'homes', 'plant', 'run', 't5'], t => { forest(t, 0); fireflies(t, 8); }, () => { inForest(); tamu(-2, 66, .56, { look: 0, open: .3 }); }],
   ['Science', 'v_science', ['volcano', 'magnetq', 'plant', 'bodyq', 'weather', 'daynight', 'shade', 'sink', 'ramp', 'mix', 'jump', 'tracks', 't12', 't13'], t => hills(0, 'warm'), () => { inWarm(); c.beginPath(); c.moveTo(-116, -34); c.lineTo(66, 62); c.lineTo(-116, 62); c.fillStyle = '#d9813a'; c.fill(); redBall(-60 + (time * 44) % 100, -42 + ((time * 44) % 100) * .53, 25, time * 3); }],
-  ['Stories', 'v_stories', ['qstar', 'qwood', 't4', 't5', 't6', 't1', 't2', 'train'], t => { space(t, t * 6, 'teal'); }, () => { inDusk(); rafi(-54, 72, .58, { look: 1, open: .5 }); pip(40, -44, .56, { tail: .35, dir: -.5 }); moss(58, 66, .5, { helmet: false, open: .6 }); }],
+  ['Stories', 'v_stories', ['qlamp', 'qstar', 'qwood', 't4', 't5', 't6', 't1', 't2', 'train'], t => { space(t, t * 6, 'teal'); }, () => { inDusk(); rafi(-54, 72, .58, { look: 1, open: .5 }); pip(40, -44, .56, { tail: .35, dir: -.5 }); moss(58, 66, .5, { helmet: false, open: .6 }); }],
   ['Puzzles', 'v_puzzles', ['shapes', 'pattern', 'series', 'odd', 'grid', 'shadow', 'build', 'jigsaw', 'maze'], t => hills(0, 'day')],
   ['Play', 'v_play', ['band', 'draw', 'hats', 'echo'], t => hills(0, 'night'), () => { mini('night', () => hills(0, 'night'))(); mumble(-66, 58, .72, 2, { open: Math.abs(sin(time * 4)) }); mumble(66, 58, .72, 3, { open: Math.abs(Math.cos(time * 4)) }); pic('drum', 0, 34, 96); }],
   ['Dino Land', 'vv_dino', ['park', 'dig', 'bones', 'eats', 'dsize', 'dshadow', 'dinorun', 't7'], t => { tuneFor('forest'); still('bg-dino'); }],
@@ -147,7 +148,7 @@ const Hats = s => {
 /** Behind a long press, for parents. */
 const Grownups = s => {
   homeButton(s); let sure = false; const row = (y, label, col, fn) => button(s, { x: W / 2, y, w: 640, h: 96, fn, draw: () => { rr(-320, -48, 640, 96, 48, col()); text(label(), 0, 0, 42, '#fff'); } });
-  row(300, () => 'Music: ' + (save.music ? 'on' : 'off'), () => '#2f9bff', () => { save.music = !save.music; keep(); }); row(430, () => 'Open all story chapters', () => '#19b5a5', () => { ['star', 'wood'].forEach(q => { mark(q).open = chapters(q).length; }); keep(); sfx.good(); });
+  row(300, () => 'Music: ' + (save.music ? 'on' : 'off'), () => '#2f9bff', () => { save.music = !save.music; keep(); }); row(430, () => 'Open all story chapters', () => '#19b5a5', () => { Object.keys(QUEST).forEach(q => { mark(q).open = chapters(q).length; }); keep(); sfx.good(); });
   row(560, () => sure ? 'Tap again to delete all stars' : 'Start over', () => sure ? '#e0364c' : '#8b6cf6', () => { if (!sure) { sure = true; after(4, () => { sure = false; }); return; } save = { stars: 0, hat: -1, music: save.music, level: {} }; keep(); go(Home); });
   return { draw() { c.fillStyle = '#eef4ff'; c.fillRect(0, 0, W, H); plate('For grown-ups', W / 2, 110, 60, 'ui-wood'); text('Works offline. No ads, no purchases, nothing is collected.', W / 2, 200, 32, INK); text('Pictures: Microsoft Fluent Emoji (MIT). Font: Fredoka (OFL). Voices: ElevenLabs. Music: MusicGen.', W / 2, 704, 26, '#6b6f9c'); text('Maps: Natural Earth. Flags: flag-icons (MIT).', W / 2, 744, 26, '#6b6f9c'); } };
 };

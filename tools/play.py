@@ -63,17 +63,17 @@ async def walk(b, part):
             await p.evaluate('coming=null;wipe=0;back()'); await p.wait_for_function('scene.isWorld&&!coming', timeout=5000); await p.wait_for_timeout(330)
         await p.evaluate('coming=null;wipe=0;back()'); await p.wait_for_function('scene.isHome&&!coming', timeout=5000); await p.wait_for_timeout(330)
     await p.close(); return opened, leveled, n, p.errs
-async def chapter(b, q, ch):
+async def chapter(b, q, ch, pick=0):
     """One whole story chapter: every line, every game, up to the prize. Stories run 12 times faster, games 4 times (Word Run 2)."""
-    p = await page(b); await p.evaluate(f"(()=>{{window.T=0;const old=step;step=function(d){{T+=d;old(d)}};mark('{q}').open={ch};FAST=12;enter(Saga('{q}',{ch},0))}})()"); t = time.time(); seen = {}; talk = 0; n = 0
+    p = await page(b); await p.evaluate(f"(()=>{{window.T=0;window.PICK={pick};const old=step;step=function(d){{T+=d;old(d)}};mark('{q}').open={ch};FAST=12;enter(Saga('{q}',{ch},0))}})()"); t = time.time(); seen = {}; talk = 0; n = 0
     try:
         while time.time() - t < 210:
-            z = await p.evaluate("(()=>{const h=!coming&&!scene.won&&scene.hint&&scene.hint(),g=saga&&!scene.isSaga?chapters(saga.q)[saga.ch].beats[saga.i].game:'';FAST=scene.isSaga?12:g==='run'?2:4;return{h:h?{x:h.x,y:h.y}:null,g,T,i:scene.isSaga?scene.at():-1,end:!scene.isSaga&&!saga&&!coming}})()"); key = z['g'] or 'story'; seen.setdefault(key + (str(sum(k.startswith(key) for k in seen)) if False else ''), [z['T'], z['T']])[1] = z['T']
+            z = await p.evaluate("(()=>{const h=!coming&&!scene.won&&scene.hint&&scene.hint(),b=saga?saga.i:-1,g=saga&&!scene.isSaga?chapters(saga.q)[saga.ch].beats[saga.i].game:'';FAST=scene.isSaga?12:g==='run'?2:4;return{h:h?{x:h.x,y:h.y}:null,g,b,T,i:scene.isSaga?scene.at():-1,end:!scene.isSaga&&!saga&&!coming}})()"); key = z['g'] + '@' + str(z['b']) if z['g'] else 'story'; seen.setdefault(key + (str(sum(k.startswith(key) for k in seen)) if False else ''), [z['T'], z['T']])[1] = z['T']
             if z['end']: break
             if z['h']: await tapv(p, z['h']['x'], z['h']['y'])
-            n += 1; await p.wait_for_timeout(60 if key == 'run' else 110)
-        end = z['end']; await p.wait_for_timeout(600); await shot(p, f'saga-{q}-{ch + 1}-prize'); m = await p.evaluate(f"mark('{q}').open"); games = len([k for k in seen if k != 'story']); want = await p.evaluate(f"chapters('{q}')[{ch}].beats.filter(b=>b.game).length"); spoken = await p.evaluate(f"chapters('{q}')[{ch}].beats.filter(b=>b.text).every(b=>heard.includes(b.id))")
-        ok = end and m == ch + 1 and games == want and spoken and not p.errs; print('ok  ' if ok else 'FAIL', q, ch + 1, f"{z['T'] / 60:.1f} minutes of play, {games}/{want} games, all lines spoken: {spoken}", 'last:', key if not end else '', p.errs[:3], flush=True)
+            n += 1; await p.wait_for_timeout(60 if z['g'] == 'run' else 110)
+        end = z['end']; await p.wait_for_timeout(600); await shot(p, f'saga-{q}-{ch + 1}-prize'); m = await p.evaluate(f"mark('{q}').open"); games = len([k for k in seen if k != 'story']); want = await p.evaluate(f"chapters('{q}')[{ch}].beats.filter(b=>b.game).length"); spoken = await p.evaluate(f"chapters('{q}')[{ch}].beats.filter(b=>b.text&&(!b.only||b.only===mark('{q}').pick)).every(b=>heard.includes(b.id))"); missed = await p.evaluate(f"chapters('{q}')[{ch}].beats.filter(b=>b.text&&(!b.only||b.only===mark('{q}').pick)&&!heard.includes(b.id)).map(b=>b.text)")
+        ok = end and m == ch + 1 and games == want and spoken and not p.errs; print('ok  ' if ok else 'FAIL', q, ch + 1, f"{z['T'] / 60:.1f} minutes of play, {games}/{want} games, all lines spoken: {spoken}", 'last:', key if not end else '', missed[:2], p.errs[:3], flush=True)
         if not ok: fails.append(f'{q} {ch + 1}'); await shot(p, f'saga-{q}-{ch + 1}-fail')
     except Exception as e: fails.append(f'{q} {ch + 1}'); print('FAIL', q, ch + 1, str(e)[:200], p.errs[:3], flush=True)
     await p.close()
@@ -107,7 +107,7 @@ async def small(b):
 async def speed(b):
     """Frames per second with the processor slowed down 4 times and no graphics chip."""
     p = await page(b, fast=1); cdp = await p.context.new_cdp_session(p); await cdp.send('Emulation.setCPUThrottlingRate', {'rate': 4}); res = {}
-    for n, j in (('home', 'Home'), ('science', 'World(5)'), ('space', 'Planets'), ('dive', 'Dive'), ('forest', "s=>({draw(t){TALES.t5.draw[4](t)}})"), ('comet', "s=>({draw(t){TALES.t4.draw[9](t,t)}})"), ('train', 'Train(10)'), ('shoal', "(save.tier={shoals:2},Shoals)"), ('levels', "Levels('hop','Hop','g_hop',()=>Hop(2))"), ('maths', 'World(0)'), ('globe', 'Globe'), ('map', 'Where'), ('puzzle', 'Conts'), ('trip', 'Trip'), ('dinos', 'Park'), ('scope', 'Scope'), ('atoms', "s=>({draw(t){TALES.t9.draw[4](t)}})"), ('volcano', "s=>({draw(t){TALES.t13.draw[4](t)}})"), ('dinoland', 'World(9)'), ('world', 'World(10)')):
+    for n, j in (('home', 'Home'), ('science', 'World(5)'), ('space', 'Planets'), ('dive', 'Dive'), ('forest', "s=>({draw(t){TALES.t5.draw[4](t)}})"), ('comet', "s=>({draw(t){TALES.t4.draw[9](t,t)}})"), ('train', 'Train(10)'), ('shoal', "(save.tier={shoals:2},Shoals)"), ('levels', "Levels('hop','Hop','g_hop',()=>Hop(2))"), ('maths', 'World(0)'), ('globe', 'Globe'), ('map', 'Where'), ('puzzle', 'Conts'), ('trip', 'Trip'), ('dinos', 'Park'), ('scope', 'Scope'), ('atoms', "s=>({draw(t){TALES.t9.draw[4](t)}})"), ('volcano', "s=>({draw(t){TALES.t13.draw[4](t)}})"), ('dinoland', 'World(9)'), ('lampmap', "QuestMap('lamp')"), ('lampstory', "Saga('lamp',11,26)"), ('jars', 'Jars(1)'), ('gone', 'Gone(0)'), ('quests', 'Quests'), ('world', 'World(10)')):
         res[n] = round(await p.evaluate(f"new Promise(r=>{{enter({j});setTimeout(()=>{{let n=0,t=performance.now();(function f(){{n++;performance.now()-t<2000?requestAnimationFrame(f):r(n/2)}})()}},900)}})"))
     print('speed, 4x slower processor, frames per second:', res, p.errs[:3], flush=True); await p.close()
 async def story_shots(b, ids):
@@ -131,9 +131,12 @@ async def main():
         pick = os.environ.get('GAMES'); levels = lambda ts: [game(b, f'{k}-{t}', v, QUIZ if k in QUIZZES or k in ('clock', 'shapes', 'share', 'pattern', 'vowel', 'rhyme', 'sentence', 'series', 'odd', 'grid', 'shadow') else None, tier=[k, t], limit=70) for t in ts for k, v in LVG.items() if not pick or k in pick.split(',')]
         only = os.environ.get('ONLY')
         if only == 'speed': await speed(b)
+        elif only == 'lampgames': await asyncio.gather(*[lim(game(b, f'{k}-{t}', v, limit=70, tier=[k, t])) for t in (0, 1, 2) for k, v in dict(gone='Gone(0)', jars='Jars(1)', password='Password(0)', pegs='Pegs', steps='Steps(1)').items()])
+        elif only and only.startswith('lamp'):  # lamp0 to lamp7: three chapters each; from lamp4 on with the other choice
+            k = int(only[4:]); await asyncio.gather(*[chapter(b, 'lamp', c + k % 4 * 3, k // 4) for c in range(3)])
         elif only and only.startswith('saga'):  # saga0 to saga3: five chapters each
             k = int(only[4:]); await asyncio.gather(*[chapter(b, ('star', 'wood')[k // 2], c + k % 2 * 5) for c in range(5)])
-        elif only and only.startswith('levels'): await asyncio.gather(*map(lim, levels([int(only[6:])])))
+        elif only and only.startswith('levels'): js = levels([int(only[6:])]); half = os.environ.get('PART'); keep = js if half is None else js[int(half)::2]; [z.close() for z in js if z not in keep]; await asyncio.gather(*map(lim, keep))  # PART=0 or 1: every second game
         elif only == 'smart': await asyncio.gather(*[lim(smart(b, k, LVG[k])) for k in 'rocket nest thief hopline storysum balance spell listen gap flags where mole'.split()])
         elif only and only.startswith('new'):  # games without levels, and the cartoons; new0 and new1 are halves
             k = [x for x in FREE if not pick or x in pick.split(',')]; k = k[int(only[3:])::2] if only[3:] else k; await asyncio.gather(*[lim(game(b, n, FREE[n], limit=100)) for n in k])
